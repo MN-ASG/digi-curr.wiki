@@ -2,4 +2,6 @@
 
 * https://www.acm.org/education/curricula/IT2008%20Curriculum.pdf[IT 2008, IT curricula developed by ACM and IEEE]
 
+* http://www4.ncsu.edu/~tjmenzie/cs510/pdf/SWEBOKv3.pdf[Software Engineering Body of Knowledge v3]
+
 * http://ais-siged.org/[Association for Information Systems - Special Interest Group on Education]
