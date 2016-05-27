@@ -1,1 +1,2 @@
-Welcome to the digi-curr wiki!
+= Digital Curriculum Project
+== Advance-IT, Minnesota State Colleges and Universities
