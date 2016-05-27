@@ -1,0 +1,1 @@
+https://www.acm.org/education/curricula/IS%202010%20ACM%20final.pdf[IS 2010, joint curricula developed by ACM and AIS]
