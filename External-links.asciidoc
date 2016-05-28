@@ -1,9 +1,9 @@
-* http://www.acm.org/education/curricula-recommendations[ACM overview recommendations]
-
-* https://www.acm.org/education/curricula/IS%202010%20ACM%20final.pdf[IS 2010, joint curricula developed by ACM and AIS]
-
-* https://www.acm.org/education/curricula/IT2008%20Curriculum.pdf[IT 2008, IT curricula developed by ACM and IEEE]
+* http://www.acm.org/education/curricula-recommendations[ACM overview recommendations - see IS 2010, IT 2008, community college sections]
 
 * http://www4.ncsu.edu/~tjmenzie/cs510/pdf/SWEBOKv3.pdf[Software Engineering Body of Knowledge v3]
 
 * http://ais-siged.org/[Association for Information Systems - Special Interest Group on Education]
+
+* http://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-computing-programs-2016-2017/#objectives[ABET accreditation standards]
+
+* http://www.aacsb.edu/~/media/AACSB/Docs/Accreditation/Standards/2013-bus-standards-update.ashx[AACSB accreditation standards]
