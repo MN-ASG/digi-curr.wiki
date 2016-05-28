@@ -1,4 +1,4 @@
-* http://www.acm.org/education/curricula-recommendations[ACM overview recommendations - see SE2104, IS 2010, IT 2008, community college sections]
+* http://www.acm.org/education/curricula-recommendations[ACM overview recommendations - see SE2014, IS 2010, IT 2008, community college sections]
 
 * http://www4.ncsu.edu/~tjmenzie/cs510/pdf/SWEBOKv3.pdf[Software Engineering Body of Knowledge v3]
 
