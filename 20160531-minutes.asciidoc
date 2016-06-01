@@ -1,4 +1,4 @@
-Attendees:
+== Attendees
 
 * Svetlana
 * Patrick
@@ -19,18 +19,19 @@ Followup w/others from conference
 
 Time commitment
 
-Approach
+== Approach
 Deliverables (tangible)
 New discipline?
 New/elaborated KAs for existing? 
 Paper discussion
 
-Tangible deliverables
-Survey
-Curricula recommendations
-Lab envisioning
-Faculty training/seminar
-Survey 
+== Deliverables
+* Survey
+* Curricula recommendations
+* Lab envisioning
+* Faculty training/seminar
+
+=== Survey 
 1st draft questions done
 Ask: please review/critique survey by next week
 Logistics: how to publicize – New Directions attendees?
@@ -39,28 +40,36 @@ Advisory committee –
 DevOps  & other meetups –
 Finalize this week, then do distribution strategy.  
 
+=== Curricula recommendations
 
-Curricula recommendations
-People take to higher level goals/objectives
-Stick to what vs how
-Faculty have specific learning environments
-First half of current working paper is more suitable
+The curricula discussion started to open up some critical themes but was interrupted by the clock. 
+
+There was interest in keeping the goals & objectives at a higher level - leaving local autonomy for faculty to adapt to their specific situation. "What, not how." 
+
+The first half of the working paper (the analysis of current ACM curricula) was seen as more useful/appropriate than the second half which focuses more on pedagogy. 
 
 Questions – what is applicable to programming vs. infrastructure students? 
+
 What is applicable to general business students? 
-HTML?
-Javascript as common denominator? 
+
+(Discussion of particular technologies, HTML, Javascript, shell)
+
 What are the things that are common vs more specialized? 
-Bash, test-driven Javascript? 
 
-Infrastructure as code
-Test-driven approach
-MIS (undergrad) mandates app dev (formerly VBasic, now C#)
-Grad: current visual programming requirement
+How to teach infrastructure as code?
+
+Winona MIS (undergrad) mandates app dev (formerly VBasic, now C#)
+
+Graduate students: currently have visual programming requirement
+
 Recommendation: expand this with test-driven, full collaborative pipeline, w/ source & automated build, pkg mgmt & deployment
-Testing is hard to teach at early levels of programming
-When can it be taught??
 
-Higher order techniques/principles? When to teach? 
-Project? Analysis & design? QA? 
-Limited # credit hours… Gen eds? 
+Testing/test-driven is hard to teach at early levels of programming. When/how can it be taught??
+
+Concerns about breadth of scope of potential curriculum. What can be reduced in terms of requirements? 
+Discussion of limiting hours devoted to project management, analysis & design, quality assurance requirements.  
+
+Limited # credit hours… 
+
+Gen eds? 
+
