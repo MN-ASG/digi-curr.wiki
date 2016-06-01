@@ -1,0 +1,63 @@
+Attendees:
+
+Svetlana
+Patrick
+Justin Paterny
+Mary M
+Charlie
+Halbana (Bemidji)
+David Bahn
+Firasat
+
+Topics: 
+
+Who’s in? 
+Current attendees yes
+Followup w/others from conference
+Time commitment
+
+Approach
+Deliverables (tangible)
+New discipline?
+New/elaborated KAs for existing? 
+Paper discussion
+
+Tangible deliverables
+Survey
+Curricula recommendations
+Lab envisioning
+Faculty training/seminar
+Survey 
+1st draft questions done
+Ask: please review/critique survey by next week
+Logistics: how to publicize – New Directions attendees?
+CIOs – Pat can send – 
+Advisory committee – 
+DevOps  & other meetups –
+Finalize this week, then do distribution strategy.  
+
+
+Curricula recommendations
+People take to higher level goals/objectives
+Stick to what vs how
+Faculty have specific learning environments
+First half of current working paper is more suitable
+
+Questions – what is applicable to programming vs. infrastructure students? 
+What is applicable to general business students? 
+HTML?
+Javascript as common denominator? 
+What are the things that are common vs more specialized? 
+Bash, test-driven Javascript? 
+
+Infrastructure as code
+Test-driven approach
+MIS (undergrad) mandates app dev (formerly VBasic, now C#)
+Grad: current visual programming requirement
+Recommendation: expand this with test-driven, full collaborative pipeline, w/ source & automated build, pkg mgmt & deployment
+Testing is hard to teach at early levels of programming
+When can it be taught??
+
+Higher order techniques/principles? When to teach? 
+Project? Analysis & design? QA? 
+Limited # credit hours… Gen eds? 
