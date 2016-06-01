@@ -1,19 +1,22 @@
 Attendees:
 
-Svetlana
-Patrick
-Justin Paterny
-Mary M
-Charlie
-Halbana (Bemidji)
-David Bahn
-Firasat
+* Svetlana
+* Patrick
+* Justin Paterny
+* Mary M
+* Charlie
+* Halbana (Bemidji)
+* David Bahn
+* Firasat
 
-Topics: 
+== Topics: 
 
 Who’s in? 
+
 Current attendees yes
+
 Followup w/others from conference
+
 Time commitment
 
 Approach
