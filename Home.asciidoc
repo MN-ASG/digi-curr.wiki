@@ -14,9 +14,7 @@
 * Grant Spencer, Metropolitan State University
 * Amos Olagunju, St. Cloud State University
 * Justin Opatrny, Minneapolis Technical College
-
-
-htarmizi@bemidjistate.edu,   
+* Halbana Tarmizi, Bemidji State University
 
 === Advisory group
 David Levitt, Metropolitan State University
