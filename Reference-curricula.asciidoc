@@ -20,8 +20,6 @@ There is increasing evidence that these topics are significant to employers, and
 == Introduction
 
 == Current Agile trends
-xref:testCite[testCite]
-
 
 == Issues and opportunities in current curricula
 
