@@ -34,6 +34,13 @@ We see issues and opportunities for computing and IT curricula updates in the fo
 * Culture
 
 === Product management
+* Despite the creation of perhaps hundreds of thousands of “product owners” via the popular Scrum methodology, there is a lack of guidance on product management, beyond the concepts of “requirements” and “business models.” 
+
+* There is a need for better recognition for the central importance of fast product feedback in development processes
+* There is a need for better coverage in the technical disciplines (SE, IT) for the organizational context driving the development investment.
+* Strictly speaking in traditional curricula, product mgmt. lives in the business schools, perhaps as part of marketing. However, the disciplines as scoped seem to encourage a “business/IT” divide not supportive of fast feedback. 
+* The topic of design thinking may have reached a tipping point for inclusion into curricula
+* Existing to build on: usability, UX courses, but increasing understanding of business models is important. 
 === Full lifecycle (DevOps)
 === Next generation infrastructure
 === Organization & execution
