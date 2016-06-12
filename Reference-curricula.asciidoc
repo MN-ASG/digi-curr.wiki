@@ -52,13 +52,18 @@ We see issues and opportunities for computing and IT curricula updates in the fo
 ** When employed comprehensively, version control is the structured, unambiguous digital representation of the complete, complex socio-technical system as it moves through the state changes of its lifecycle. 
 
 === Next generation infrastructure
-More attention to infrastructure engineering, infrastructure services, and technical operations, would prepare student better for a world of Cloud-scale computing defined by “infrastructure as code.”
-Security hardening, antifragility
-Relationship to current commercial certs
-Free cloud availability- how to publicize?
-Azure
-Amazon
-Can we leverage? For this work?
+* More attention to infrastructure engineering, infrastructure services, and technical operations, would prepare student better for a world of Cloud-scale computing defined by “infrastructure as code.”
+* Virtualization makes simulation of complex IT systems for educational purposes financially feasible. 
+** However there are still questions regarding faculty effort required to build and sustain realistic simulations. 
+* Security hardening and antifragility are important practical topics. 
+
+Additionally, vendor relationship strategies are especially important for this topic. Vendors such as Amazon and Microsoft see early student exposure as a marketing strategy, and therefore offer Cloud capacity at reduced or even no cost. Academic institutions should take advantage, but with eyes open, as the vendors are not doing this for entirely altruistic reasons. 
+
+* Relationship to current commercial certifications
+* How to take advantage of free cloud availability  
+** Publicizing
+** Supporting
+** Concerns about lock-in
 
 === Organization & execution
 More attention to questions of demand and work management in the context of complex, stressed digital organizations (e.g. applied queuing theory)
