@@ -19,6 +19,7 @@ There is increasing evidence that these topics are significant to employers, and
 == Introduction
 
 == Current Agile trends
+<<testCite>>
 
 == Issues and opportunities in current curricula
 
@@ -26,5 +27,6 @@ There is increasing evidence that these topics are significant to employers, and
 
 == Programmatic considerations
 
-
+== References 
+[[[testCite]]]
 
