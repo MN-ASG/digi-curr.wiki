@@ -14,7 +14,7 @@ In particular, working group members are aware of and interested in the followin
 * DevOps
 * Digital transformation
 
-There is increasing evidence that these topics are significant to employers, and call for some educational response. This document examines these trends, current curricula guidance, and makes recommendations in terms of learning objectives, current courses, and programmatic initiatives. 
+There is increasing evidence that these topics are significant to employers, and call for some educational response. This document examines these trends in light of current curricula, and makes recommendations in terms of learning objectives, current courses, and programmatic initiatives. 
 
 == Introduction
 
