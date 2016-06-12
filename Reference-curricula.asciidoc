@@ -66,11 +66,11 @@ Additionally, vendor relationship strategies are especially important for this t
 ** Concerns about lock-in
 
 === Organization & execution
-More attention to questions of demand and work management in the context of complex, stressed digital organizations (e.g. applied queuing theory)
-Teach a scalable approach to IS/IT management concerns such as process management, governance, and resource management.
-Incorporate well researched insights from operations management, human factors, systems theory, and other established domains.
-A more objective, critical approach to industry frameworks (ITIL, PMBOK, etc) as the basis for curricula guidance. 
-Question of IS management – 2 year vs 4 yr
+* More attention is needed to questions of demand and work management in the context of complex, stressed digital organizations (e.g. applied queuing theory)
+* Courses teaching IT management should consider insights from operations management, human factors, systems theory, and other established domains.
+* In the interests of supporting organizations of all sizes, courses shoud teach a scalable (down as well as up) approach to IS/IT management concerns such as process management, governance, and resource management.
+* A more objective, critical approach to industry frameworks (ITIL, PMBOK, etc) as the basis for curricula guidance is needed. 
+
 
 
 === Culture
@@ -86,6 +86,8 @@ Under-represented
 == Course-specific recommendations
 
 == Programmatic considerations
+
+* Question of IS management – 2 year vs 4 yr
 
 == References 
 anchor:testCite[]: testCite
