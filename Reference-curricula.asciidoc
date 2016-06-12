@@ -71,15 +71,15 @@ Additionally, vendor relationship strategies are especially important for this t
 * In the interests of supporting organizations of all sizes, courses shoud teach a scalable (down as well as up) approach to IS/IT management concerns such as process management, governance, and resource management.
 * A more objective, critical approach to industry frameworks (ITIL, PMBOK, etc) as the basis for curricula guidance is needed. 
 
-
-
 === Culture
-Questions of collaboration and culture. How are product-centric teams including business analysts, developers and engineers to be managed? 
-Cultural typologies
-Collaboration & communication 
+Questions of collaboration and culture are becoming more and more critical. How are product-centric teams including business analysts, developers and engineers to be managed? Recent research by Google indicates that certain cultural factors, including psychological safety, are common across high-performing teams. 
 
-“Engineering culture?” – problematic?
-Under-represented 
+More attention to cultural factors is also likely key to resolving current under-representation of women and minorities in computing careers. 
+
+* Cultural typologies (e.g. Westrum)
+* Collaboration & communication 
+
+
 
 
 
