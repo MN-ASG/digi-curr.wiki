@@ -1,7 +1,6 @@
 == Summary
 This reference curricula represents a broad set of guidance that faculty and their institutions may wish to consider in light of current trends in IT. 
 
-A statement.footnote:[Clarification about this statement.]
 
 == Background of this document
 The Minnesota State Colleges and Universities system is the 6th-largest educational system in the United States, with an annual budget approaching $2 billion. It represents http://www.mnscu.edu/colleges/campuses.html[31 institutions based on 54 campuses], from Winona State in the southeast to Thief River Falls in the northwest.  
