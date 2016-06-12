@@ -52,8 +52,30 @@ We see issues and opportunities for computing and IT curricula updates in the fo
 ** When employed comprehensively, version control is the structured, unambiguous digital representation of the complete, complex socio-technical system as it moves through the state changes of its lifecycle. 
 
 === Next generation infrastructure
+More attention to infrastructure engineering, infrastructure services, and technical operations, would prepare student better for a world of Cloud-scale computing defined by “infrastructure as code.”
+Security hardening, antifragility
+Relationship to current commercial certs
+Free cloud availability- how to publicize?
+Azure
+Amazon
+Can we leverage? For this work?
+
 === Organization & execution
+More attention to questions of demand and work management in the context of complex, stressed digital organizations (e.g. applied queuing theory)
+Teach a scalable approach to IS/IT management concerns such as process management, governance, and resource management.
+Incorporate well researched insights from operations management, human factors, systems theory, and other established domains.
+A more objective, critical approach to industry frameworks (ITIL, PMBOK, etc) as the basis for curricula guidance. 
+Question of IS management – 2 year vs 4 yr
+
+
 === Culture
+Questions of collaboration and culture. How are product-centric teams including business analysts, developers and engineers to be managed? 
+Cultural typologies
+Collaboration & communication 
+
+“Engineering culture?” – problematic?
+Under-represented 
+
 
 
 == Course-specific recommendations
