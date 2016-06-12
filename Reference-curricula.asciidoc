@@ -25,6 +25,20 @@ There is increasing evidence that these topics are significant to employers, and
 
 == Issues and opportunities in current curricula
 
+We see issues and opportunities for computing and IT curricula updates in the following areas:
+
+* Product management
+* Full lifecycle (DevOps)
+* Next generation infrastructure
+* Organization & execution
+* Culture
+
+=== Product management
+=== Full lifecycle (DevOps)
+=== Next generation infrastructure
+=== Organization & execution
+=== Culture
+
 
 == Course-specific recommendations
 
