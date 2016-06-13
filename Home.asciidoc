@@ -17,4 +17,5 @@
 * Halbana Tarmizi, Bemidji State University
 
 === Advisory group
+* Aric Aune, Target Corporation & University of St. Thomas
 * David Levitt, Metropolitan State University
