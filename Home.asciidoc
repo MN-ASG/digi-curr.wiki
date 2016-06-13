@@ -11,9 +11,9 @@
 * Mary Lebens, Anoka Technical College
 * Mary Mosman, Hennepin Technical College
 * Patrick Paulson, Winona State University
-* Grant Spencer, Metropolitan State University
 * Amos Olagunju, St. Cloud State University
 * Justin Opatrny, Minneapolis Technical College
+* Grant Spencer, Metropolitan State University
 * Halbana Tarmizi, Bemidji State University
 
 === Advisory group
