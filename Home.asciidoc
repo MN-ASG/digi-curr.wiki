@@ -6,7 +6,7 @@
 
 * David Bahn, Metropolitan State University
 * Charles Betz, University of St. Thomas
-* Svetlana Gluhova, Henneping Technical College
+* Svetlana Gluhova, Hennepin Technical College
 * Firasat Khan, Metropolitan State University
 * Mary Lebens, Anoka Technical College
 * Mary Mosman, Hennepin Technical College
