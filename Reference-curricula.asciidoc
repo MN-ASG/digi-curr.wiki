@@ -52,7 +52,7 @@ We see issues and opportunities for computing and IT curricula updates in the fo
 === Next generation infrastructure
 * More attention to infrastructure engineering, infrastructure services, and technical operations, would prepare student better for a world of Cloud-scale computing defined by “infrastructure as code.”
 * Virtualization makes simulation of complex IT systems for educational purposes financially feasible. 
-** However there are still questions regarding faculty effort required to build and sustain realistic simulations. 
+** However there are still questions regarding faculty effort required to build and sustain realistic simulations involving complex, multi-product integrations. 
 * Security hardening and antifragility are important practical topics. 
 
 Additionally, vendor relationship strategies are especially important for this topic. Vendors such as Amazon and Microsoft see early student exposure as a marketing strategy, and therefore offer Cloud capacity at reduced or even no cost. Academic institutions should take advantage, but with eyes open, as the vendors are not doing this for entirely altruistic reasons. 
