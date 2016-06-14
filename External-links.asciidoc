@@ -1,11 +1,15 @@
 * http://www.acm.org/education/curricula-recommendations[ACM overview recommendations - see SE2014, IS 2010, IT 2008, community college sections]
 
-* http://www4.ncsu.edu/~tjmenzie/cs510/pdf/SWEBOKv3.pdf[Software Engineering Body of Knowledge v3]
-
 * http://ais-siged.org/[Association for Information Systems - Special Interest Group on Education]
+
+* http://www.sigite.org/[Association for Computing Machinery - Special Interest Group on IT Education]
 
 * http://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-computing-programs-2016-2017/#objectives[ABET accreditation standards]
 
 * http://www.aacsb.edu/~/media/AACSB/Docs/Accreditation/Standards/2013-bus-standards-update.ashx[AACSB accreditation standards]
+
+* http://www4.ncsu.edu/~tjmenzie/cs510/pdf/SWEBOKv3.pdf[Software Engineering Body of Knowledge v3]
+
+
 
 * http://www.careeronestop.org/CompetencyModel/competency-models/pyramid-download.aspx?industry=information-technology[United States Department of Labor Information Technology Competency Model]
