@@ -5,7 +5,7 @@ This reference curricula represents a broad set of guidance that faculty and the
 == Background of this document
 The Minnesota State Colleges and Universities system is the 6th-largest educational system in the United States, with an annual budget approaching $2 billion. It represents http://www.mnscu.edu/colleges/campuses.html[31 institutions based on 54 campuses], from Winona State in the southeast to Thief River Falls in the northwest.  
 
-At the http://advanceitmn.org/conference-recap-2016-new-directions-in-it-education/[2016 New Directions in IT conference], a faculty https://github.com/MN-ASG/digi-curr/wiki[working group] convened to consider the impacts of current technological trends on IT education. 
+At the http://advanceitmn.org/conference-recap-2016-new-directions-in-it-education/[2016 New Directions in IT conference], a faculty https://github.com/MN-ASG/digi-curr/wiki/Participants[working group] convened to consider the impacts of current technological trends on IT education. 
 
 In particular, working group members are aware of and interested in the following topics:
 
