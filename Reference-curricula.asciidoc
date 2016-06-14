@@ -38,10 +38,10 @@ A recent watershed moment was the emergency drafting of Google site reliability 
 
 Research firm Gartner Group notes that “DevOps has been by far the most popular search term on http://gartner.com related to IT operations in 2015”(Williams & Holub, 2016). The annual State of DevOps report presents extraordinary, order of magnitude claims in terms of IT delivery and stability for organizations with mature Agile and DevOps practices (Puppet Labs, 2015): 
 
-•	60x fewer failures
-•	168x better MTTR
-•	30x more frequent delivery
-•	200x shorter lead times
+* 60x fewer failures
+* 168x better MTTR
+* 30x more frequent delivery
+* 200x shorter lead times
 
 This same research also indicated that some traditional IT “best practices” are questionable. For example, the State of DevOps research found that having Change Advisory Boards (a staple of the IT Infrastructure Library process framework) approve production changes does not result in the intended benefit of stability, while delaying delivery significantly. 
 
