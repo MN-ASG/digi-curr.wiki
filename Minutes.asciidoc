@@ -8,7 +8,7 @@ Attendees:
 * Pat
 * David L
 * Mary M
-
+* Mary L
 
 == Agenda
 * Conferences
