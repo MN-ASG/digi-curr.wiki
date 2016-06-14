@@ -20,6 +20,34 @@ There is increasing evidence that these topics are significant to employers, and
 == Introduction
 
 == Current Agile trends
+The roots of Agile and its related trends extend back decades, as well documented in (Larman & Basili, 2003).  Agile methods (e.g. (Beck, 2000)) were enthusiastically adopted by the new generation of Internet startups, and converged with Cloud computing into a new style of IT delivery (see (Limoncelli, Chalup, & Hogan, 2014), appendix B for an authoritative account).
+ 
+Influenced by management thinkers such as Nonaka, (Takeuchi & Nonaka, 1986), Lean product management is the dominant execution paradigm (Cantor, 2014; Poppendieck & Poppendieck, 2003; Reinertsen, 2009; Schwaber & Sutherland, 2012), replacing or at least reducing the role of project management (Apke, 2015; Cobb, 2011; Koskela, 2002; Memon, 2014). Scrum co-founder Ken Schwaber cites the influence of classical control theory in his rejection of 1990s waterfall methods (Schwaber, 2002), specifically the work of Ogunnaike and Ray (Ogunnaike & Ray, 1994). 
+
+Philosophies of design thinking and Lean UX drive the industry desire for an hypothesis-driven, empirical, customer-focused experimental approach to product design (Jeff Gothelf & Josh Seiden, 2013; Lockwood, 2010; Sussna, 2015). Fast product feedback is recognized as an essential success factor for value realization (Reinertsen, 1997; Ries, 2011), and thus the tempo of digital product deployment has increased dramatically (Allspaw & Hammond, 2009; Humble & Farley, 2011). 
+
+This new style relies on incremental and iterative test driven development (Beck, 2003), and ongoing refactoring to prevent technical debt (Fowler & Beck, 1999). It calls for continuous integration of code (Duvall, Matyas, & Glover, 2007), infrastructure automation and automated build management (Bass, Weber, & Zhu, 2015; Duvall et al., 2007; Humble & Farley, 2011; Shortland & Lei, 2012), dynamic capacity on demand (Allspaw & Robbins, 2010; Limoncelli et al., 2014), and loosely-coupled “microservice” systems architected in keeping with the CAP theorem (Brewer & Fox, 1999; Newman, 2015). Strict adherence to common API standards (REST, JSON) ensures service interoperability (Hernandez 2012).
+
+Specialized functional (“silo”) segregation is replaced by cross-functional collaboration, enabled by (at companies like Amazon and Spotify) “two-pizza team” product-centric cells of no more than 8 participants (Kniberg and Ivarsson 2012; Choi 2014). 
+
+Employers now seek “T-shaped” professionals who can be more flexible in terms of their roles on fast-moving digital product teams (see (Reinertsen, 2009, p. 150), “The Principle of T-Shaped Resources: Develop people who are deep in one area and broad in many”). The importance of high-trust, psychologically safe teams is gaining increasing attention due to the quantifiable impact culture is observed to have on product delivery (Rozovsky, 2015).
+
+Web- and Cloud-scale engineers point to the influence of complex systems research (Allspaw & Robbins, 2010, Chapter 7). Systems thinking is a guiding influence (e.g. as discussed in (Larman & Vodde, 2009, Chapter 2, “Systems Thinking”). The Cynefin framework by Dr. Dave Snowden has emerged in the Agile world as a foundational sense-making artifact explaining the overall relationships between simple, complicated, complex, and chaotic modes of operation (Snowden & Boone, 2007).
+
+A recent watershed moment was the emergency drafting of Google site reliability engineers to intervene in the failing Healthcare.gov initiative, which was being run according to the accepted “best practice” wisdom. This remarkably successful turnaround raised the visibility of the new IT practices worldwide (Brill, 2014) and has resulted in their advocacy even in the US federal government (Schwartz, 2014), long a bastion of the legacy practices. Two new agencies have been created to assist in their adoption (Balter, 2015; Lee, 2016). 
+
+Research firm Gartner Group notes that “DevOps has been by far the most popular search term on http://gartner.com related to IT operations in 2015”(Williams & Holub, 2016). The annual State of DevOps report presents extraordinary, order of magnitude claims in terms of IT delivery and stability for organizations with mature Agile and DevOps practices (Puppet Labs, 2015): 
+
+•	60x fewer failures
+•	168x better MTTR
+•	30x more frequent delivery
+•	200x shorter lead times
+
+This same research also indicated that some traditional IT “best practices” are questionable. For example, the State of DevOps research found that having Change Advisory Boards (a staple of the IT Infrastructure Library process framework) approve production changes does not result in the intended benefit of stability, while delaying delivery significantly. 
+
+Conversely, the same research shows that “practices that make up continuous delivery — deployment automation and automated testing, continuous integration, and version control for all production artifacts — have a significant predictive relationship to deployment pain, IT performance and change fail rate. In turn, IT performance predicts organizational performance, as measured by productivity, market share and profitability.” (Puppet Labs, 2015), p.13, emphasis supplied.
+
+Finally, as noted in the Harvard Business Review, “Now agile methodologies—which involve new values, principles, practices, and benefits and are a radical alternative to command-and-control-style management—are spreading across a broad range of industries and functions and even into the C-suite” (Rigby, Sutherland, & Takeuchi, 2016). The proven effectiveness of these methods in managing many forms of complexity, including problems not usually seen as “IT” or even “digital,” leads to broader and broader appetite for appropriate instruction and curricula. 
 
 
 == Issues and opportunities in current curricula
@@ -89,5 +117,45 @@ More attention to cultural factors is also likely key to resolving current under
 * Question of IS management – 2 year vs 4 yr
 
 == References 
-anchor:testCite[]: testCite
+* Allspaw, John, and Paul Hammond. 2009. “10 Deploys per Day: Dev & Ops Cooperation at Flickr.” Velocity 2009. San Jose, CA: O’Relly Publications. http://www.slideshare.net/jallspaw/10-deploys-per-day-dev-and-ops-cooperation-at-flickr.
+* Allspaw, John, and Jesse Robbins. 2010. Web Operations. 1st ed. Beijing China ; Sebastopol, CA: O’Reilly.
+* Apke, Larry. 2015. Managers from Hell, The PMO Is Dead, and Other Agile Stories. Amazon Digital Services LLC.
+* Balter, Ben. 2015. “The Difference between 18F and USDS.” Ben Balter Blog. http://ben.balter.com/2015/04/22/the-difference-between-18f-and-usds/.
+* Bass, Len, Ingo Weber, and Liming Zhu. 2015. DevOps: A Software Architect’s Perspective. New York: Addison Wesley.
+* Beck, Kent. 2000. Extreme Programming eXplained : Embrace Change. Reading, MA: Addison-Wesley.
+———. 2003. Test-Driven Development By Example. Rivers. Vol. 2. doi:10.5381/jot.2003.2.2.r1.
+* Brewer, Eric, and Armando Fox. 1999. “Harvest, Yield and Scalable Tolerant Systems.” 7th Workshop Hot Topics in Operating Systems (HotOS 99). IEEE CS.
+* Brill, Steven. 2014. “Obama’s Trauma Team.” Time Magazine. http://time.com/10228/obamas-trauma-team/.
+* Cantor, Murray. 2014. “Implementing Product Flow Measures for Lean Software and DevOps.” Cutter IT Journal 15 (6).
+* Cobb, Charles G. 2011. Making Sense of Agile Project Management : Balancing Control and Agility. Hoboken, N.J.: Wiley. http://catalogimages.wiley.com/images/db/jimages/9780470943366.jpg.
+* Duvall, Paul M, Steve Matyas, and Andrew Glover. 2007. Continuous Integration : Improving Software Quality and Reducing Risk. Addison-Wesley Signature Series. Upper Saddle River, NJ: Addison-Wesley. http://www.loc.gov/catdir/toc/ecip0714/2007012001.html.
+* Fowler, Martin, and Kent Beck. 1999. Refactoring : Improving the Design of Existing Code. The Addison-Wesley Object Technology Series. Reading, MA: Addison-Wesley.
+Humble, Jez, and David Farley. 2011. Continuous Delivery. Boston: Addison-Wesley.
+* Jeff Gothelf, and Josh Seiden. 2013. Lean UX: Applying Lean Principles to Improve User Experience. O’Reilly Media.
+* Koskela Gregory, Lauri; Howell. 2002. “The Underlying Theory of Project Management Is Obsolete.” Project Management Institute. http://www.researchgate.net/publication/3229647_The_Underlying_Theory_of_Project_Management_Is_Obsolete.
+* Larman, Craig, and Victor R. Basili. 2003. “Iterative and Incremental Development: A Brief History.” Computer. doi:10.1109/MC.2003.1204375.
+* Larman, Craig, and Bas Vodde. 2009. Scaling Lean & Agile Development : Thinking and Organizational Tools for Large-Scale Scrum. Upper Saddle River, NJ: Addison-Wesley.
+* Lee, Timothy. 2016. “Here’s Obama's Plan to Prevent Future IT Disasters like the Healthcare.gov Rollout.” Vox Technology. http://www.vox.com/2016/4/20/11439754/agile-programming-it-reform.
+* Limoncelli, Thomas A, Strata R Chalup, and Christina J Hogan. 2014. “The Practice of Cloud System Administration: Designing and Operating Large Distributed Systems, Vol. 2.” Pearson Education.
+Lockwood, Thomas. 2010. Design Thinking: Integrating Innovation, Customer Experience, and Brand Value. Allworth Press;
+* Memon, Tabassum Farooque. 2014. “Project vs. Product.” Thoughtworks. https://www.thoughtworks.com/insights/blog/project-vs-product.
+* Newman, Sam. 2015. Building Microservices. O’Relly Media.
+* Ogunnaike, Babtunde A., and W. Harmon Ray. 1994. Process Dynamics, Modeling, and Control. Oxford: Oxford University Press.
+* Poppendieck, Mary, and Thomas David Poppendieck. 2003. Lean Software Development: An Agile Toolkit. Edited by Alistair Cockburn and Jim Highsmith. The Agile Software Development Series. Boston: Addison Wesley.
+Puppet Labs. 2015. “2015 State of DevOps Report.”
+* Reinertsen, Donald G. 1997. Managing the Design Factory: A Product Developer’s Toolkit. New York ; London: Free Press.
+———. 2009. The Principles of Product Development Flow: Second Generation Lean Product Development. Redondo Beach, Calif.: Celeritas.
+* Ries, Eric. 2011. The Lean Startup : How Today’s Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses. 1st ed. New York: Crown Business.
+* Rigby, Darrell K., Jeff Sutherland, and Hirotaka Takeuchi. 2016. “Embracing Agile.” Harvard Business Review, no. May. https://hbr.org/2016/05/embracing-agile.
+* Rozovsky, Julia. 2015. “The Five Keys to a Successful Google Team.” re:Work. https://rework.withgoogle.com/blog/five-keys-to-a-successful-google-team/.
+* Schwaber, Ken. 2002. Agile Software Development with Scrum. Upper Saddle River, N.J.: Prentice Hall.
+* Schwaber, Ken, and Jeffrey Victor Sutherland. 2012. Software in 30 Days : How Agile Managers Beat the Odds, Delight Their Customers, and Leave Competitors in the Dust. Hoboken, N.J.: John Wiley & Sons, Inc. http://catalogimages.wiley.com/images/db/jimages/9781118206669.jpg.
+* Schwartz, Mark. 2014. “How DevOps Can Fix Federal Government IT.” DevOps Enterprise. San Francisco.
+* Shortland, Anthony, and Moses Lei. 2012. “Using Rundeck and Chef to Build DevOps Toolchains.” http://dev2ops.org/2012/05/using-rundeck-and-chef-to-build-devops-toolchains-at-chefcon/.
+* Snowden, David J, and Mary E Boone. 2007. “A Leader’s Framework for Decision Making.” Harvard Business Review.
+* Sussna, Jeff. 2015. Designing Delivery: Rethinking IT in the Digital Service Economy. O’Relly Publications.
+* Takeuchi, Hirotaka, and Ikujiro Nonaka. 1986. “The New New Product Development Game.” Journal of Product Innovation Management 3 (3): 205–6. doi:10.1016/0737-6782(86)90053-6.
+* Williams, David Paul, and Ed Holub. 2016. “How to Build a DevOps Release Team.” https://www.gartner.com/doc/reprints?id=1-2YUEQCD&ct=160217&st=sb.
+
+
 
