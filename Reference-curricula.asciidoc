@@ -21,6 +21,7 @@ There is increasing evidence that these topics are significant to employers, and
 
 == Current Agile trends
 
+
 == Issues and opportunities in current curricula
 
 We see issues and opportunities for computing and IT curricula updates in the following areas:
