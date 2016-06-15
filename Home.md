@@ -1,1 +1,1 @@
-The wiki is currently the primary collaborative platform for this effort.
+The wiki is currently the primary collaborative platform for this effort. See specific pages to the right.
