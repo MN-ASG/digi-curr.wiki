@@ -4,15 +4,6 @@ Program level learning objectives
 
 Curriculum mapping - how to flow through courses
 
-Discussion of program variants
-
-=== CSCI
-=== MIS
-=== CIS (Winona State has?)
-=== CCIS (Hennepin Tech)
-=== IS (St Cloud - formerly BIS - in the business school)
-=== IT (SCSU under CSCI and St. Cloud Tech CC has, also MCTC)
-
 
 === Working LOs (Lebens)
 * Describe the concept of Agile.
@@ -22,6 +13,17 @@ Discussion of program variants
 * Critique code and produce feedback on the code for the author.
 * Critique IT documentation and produce feedback on the documentation for the author.
 * Engage in pair programming to develop a software application (or a web page, mobile app, etc.)
+
+
+After - then perhaps some discussion of program variants
+
+=== CSCI
+=== MIS
+=== CIS (Winona State has?)
+=== CCIS (Hennepin Tech)
+=== IS (St Cloud - formerly BIS - in the business school)
+=== IT (SCSU under CSCI and St. Cloud Tech CC has, also MCTC)
+
 
 == Course-specific recommendations
 
