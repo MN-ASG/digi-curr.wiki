@@ -2,6 +2,8 @@
 
 Program level learning objectives
 
+Curriculum mapping - how to flow through courses
+
 === MIS
 === CIS (Winona State has?)
 === CCIS (Hennepin Tech)
