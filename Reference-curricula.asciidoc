@@ -67,19 +67,9 @@ We see issues and opportunities for computing and IT curricula updates in the fo
 === Next generation infrastructure
 * More attention to infrastructure engineering, infrastructure services, and technical operations, would prepare student better for a world of Cloud-scale computing defined by “infrastructure as code.”
 
-*(The way I understand it, the cloud environment and 'infrastructure
-> as code' are two different concepts. For example, we can run servers in a
-> cloud (say Azure). 'Infrastructure as code' refers to managing servers via
-> text files which contain scripts written in Puppet, Chef or other software.
-> So the concept of 'infrastructure as code' applies to better management of
-> servers with the use of text files (which minimizes human errors). Cloud
-> environment applies to running servers on remote servers. Having said that,
-> a cloud environment and 'infrastructure as code' are two separate concepts.
-> So should we rephrase this sentence to something like " students will gain
-> skills to manage hardware and software in a cloud environment, apply
-> 'infrastructure as code' concepts to administer nodes and learn concepts of
-> virtualization. I think we need to mention virtualization here as well.)
+** Infrastructure as code, with accompanying attention to source control, applies to public Cloud, private cloud, and traditional server-based hosting. 
 
+** Cloud does not require infrastructure as code (IaC), but using IaC to teach Cloud is recommended, as Cloud services are at their most powerful when using IaC to leverage techniques such as auto-provisioning and auto-scaling. 
 
 * Virtualization makes simulation of complex IT systems for educational purposes financially feasible. 
 ** However there are still questions regarding faculty effort required to build and sustain realistic simulations involving complex, multi-product integrations. 
