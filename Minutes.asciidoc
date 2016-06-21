@@ -21,6 +21,11 @@ Issues discussed, 1 closed - see log
 == Curricula
 Discussion of themes, LOs, current ref curricula, what current MNSCU offerings are - need for more thorough review of IT2008, IS2010, MSIS2006 & current. 
 
+Discussion of Agile origins & current industry dynamics - SAFE etc. 
+
+More focus on onboarding people to advisory group 
+
+Request - review IT2008, IS2010, MSIS2006
 
 = 2016-06-14 
 Attendees:
