@@ -4,11 +4,14 @@ Program level learning objectives
 
 Curriculum mapping - how to flow through courses
 
+Discussion of program variants
+
+=== CSCI
 === MIS
 === CIS (Winona State has?)
 === CCIS (Hennepin Tech)
-=== IS
-=== IT
+=== IS (St Cloud - formerly BIS - in the business school)
+=== IT (SCSU, in CSCI and St. Cloud Tech CC has, also MCTC)
 
 * Describe the concept of Agile.
 * Describe the concept of iterations and explain how iterations are used by an Agile project team.
