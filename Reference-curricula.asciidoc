@@ -86,7 +86,7 @@ Additionally, vendor relationship strategies are especially important for this t
 * How to take advantage of free cloud availability  
 ** Publicizing
 ** Supporting
-** Concerns about lock-in  *(What does it mean?  Can it be rephrased?)
+** Concerns about lock-in - e.g., becoming too dependent on Microsoft or Amazon or Google, so that instructional material only works on one of those platforms. 
 
 === Organization & execution
 * More attention is needed to questions of demand and work management in the context of complex, stressed digital organizations (e.g. applied queuing theory)
