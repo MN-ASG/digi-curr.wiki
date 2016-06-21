@@ -104,14 +104,6 @@ More attention to cultural factors is also likely key to resolving current under
 
 
 
-== New/revised learning objectives?
-
-== Course-specific recommendations
-
-== Programmatic considerations
-
-* Question of IS management – 2 year vs 4 yr
-
 == References 
 * Allspaw, John, and Paul Hammond. 2009. “10 Deploys per Day: Dev & Ops Cooperation at Flickr.” Velocity 2009. San Jose, CA: O’Relly Publications. http://www.slideshare.net/jallspaw/10-deploys-per-day-dev-and-ops-cooperation-at-flickr.
 * Allspaw, John, and Jesse Robbins. 2010. Web Operations. 1st ed. Beijing China ; Sebastopol, CA: O’Reilly.
