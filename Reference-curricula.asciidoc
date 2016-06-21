@@ -77,7 +77,8 @@ We see issues and opportunities for computing and IT curricula updates in the fo
 
 * Virtualization makes simulation of complex IT systems for educational purposes financially feasible. 
 ** However there are still questions regarding faculty effort required to build and sustain realistic simulations involving complex, multi-product integrations. 
-* Security hardening and antifragility are important practical topics.  *(Can we use a different word to define 'antifragility'?)
+* Security hardening is an important practical topic. This can also be taught practically through creating virtual environments configured with various software packages and then running open source vulnerability scanners
+* The concept of "antifragility" is gaining traction in systems resilience. This term (coined by Taleb) means systems that become more robust through continual stress. The http://techblog.netflix.com/2011/07/netflix-simian-army.html[Netflix Simian Army] is an important example of such practices and is freely available to instructors, at the cost of some effort to configure. 
 
 Additionally, vendor relationship strategies are especially important for this topic. Vendors such as Amazon and Microsoft see early student exposure as a marketing strategy, and therefore offer Cloud capacity at reduced or even no cost. Academic institutions should take advantage, but with eyes open, as the vendors are not doing this for entirely altruistic reasons. 
 
