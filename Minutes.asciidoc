@@ -1,3 +1,23 @@
+= 2016-06-21
+
+Attendees: 
+
+* Pat
+* Amos
+* Svetlana
+* David
+
+1. Conferences 
+2. Review open issues on Github https://github.com/MN-ASG/digi-curr/issues
+3. Discuss relationship between Knowledge Areas and Learning Objectives - we need a basic structure we can fill in. Are Learning Objectives grouped by Knowledge Areas?
+
+== Conferences
+Lightning talk @ SIGITE - Charlie + Amos + Pat
+Panel needs moderator + 3-5
+
+== 
+
+
 = 2016-06-14 
 Attendees:
 * Svetlana
