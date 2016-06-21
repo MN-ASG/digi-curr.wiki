@@ -13,6 +13,8 @@ Discussion of program variants
 === IS (St Cloud - formerly BIS - in the business school)
 === IT (SCSU under CSCI and St. Cloud Tech CC has, also MCTC)
 
+
+=== Working LOs (Lebens)
 * Describe the concept of Agile.
 * Describe the concept of iterations and explain how iterations are used by an Agile project team.
 * Use a version control repository to check in and check out files.
