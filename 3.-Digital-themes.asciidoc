@@ -6,23 +6,6 @@ We suggest the following themes be considered for digital curricula in general:
 * Organization & execution
 * Culture
 
-=== Product management
-* Despite the creation of perhaps hundreds of thousands of “product owners” via the popular Scrum methodology, there is a lack of guidance on product management, beyond the concepts of “requirements” and “business models.” 
-
-* There is a need for better recognition for the central importance of fast product feedback in development processes
-* There is a need for better coverage in the technical disciplines (SE, IT) for the organizational context driving the development investment.
-* Strictly speaking in traditional curricula, product mgmt. lives in the business schools, perhaps as part of marketing. However, the disciplines as scoped seem to encourage a “business/IT” divide not supportive of fast feedback. 
-* The topic of design thinking may have reached a tipping point for inclusion into curricula
-* Existing to build on: usability, UX courses, but increasing understanding of business models is important. 
-
-=== Full lifecycle (DevOps)
-* Despite periodic recognition of the existence of Agile methods, learning objectives still are scoped by classic waterfall project phases. Agile is often covered as a subset of project management.
-* Further support for testing and test-driven development is needed.
-* There is inadequate support for later-stage software lifecycle concerns (Release, Deploy, Operate). A full-lifecycle perspective is expected by industry, as computing is increasingly delivered as an operational service upgraded on a frequent basis. A consensus as to best practices is beginning to stabilize this formerly organization-specific topic. 
-* Software integration and integration testing also requires more attention
-* There is insufficient focus on the centrality of version control as an enabling industrial discipline, and the challenges of implementing, managing, and optimizing it. 
-** This may seem an obscure technical practice to some, but version control is recognized as the most critical enabling discipline of the Agile movement. In the words of Andrew Clay Shafer, “In software development, version control is the foundation of every other Agile technical practice.” (Allspaw & Robbins, 2010), chapter  16. The State of DevOps report provides statistical evidence for the importance of version control as a practice. (Puppet Labs, 2015), p.13.
-** When employed comprehensively, version control is the structured, unambiguous digital representation of the complete, complex socio-technical system as it moves through the state changes of its lifecycle. 
 
 === Next generation infrastructure
 * More attention to infrastructure engineering, infrastructure services, and technical operations, would prepare student better for a world of Cloud-scale computing defined by “infrastructure as code.”
@@ -47,6 +30,26 @@ Additionally, vendor relationship strategies are especially important for this t
 ** Publicizing
 ** Supporting
 ** Concerns about lock-in - e.g., becoming too dependent on Microsoft or Amazon or Google, so that instructional material only works on one of those platforms. 
+
+
+=== Full lifecycle (DevOps)
+* Despite periodic recognition of the existence of Agile methods, learning objectives still are scoped by classic waterfall project phases. Agile is often covered as a subset of project management.
+* Further support for testing and test-driven development is needed.
+* There is inadequate support for later-stage software lifecycle concerns (Release, Deploy, Operate). A full-lifecycle perspective is expected by industry, as computing is increasingly delivered as an operational service upgraded on a frequent basis. A consensus as to best practices is beginning to stabilize this formerly organization-specific topic. 
+* Software integration and integration testing also requires more attention
+* There is insufficient focus on the centrality of version control as an enabling industrial discipline, and the challenges of implementing, managing, and optimizing it. 
+** This may seem an obscure technical practice to some, but version control is recognized as the most critical enabling discipline of the Agile movement. In the words of Andrew Clay Shafer, “In software development, version control is the foundation of every other Agile technical practice.” (Allspaw & Robbins, 2010), chapter  16. The State of DevOps report provides statistical evidence for the importance of version control as a practice. (Puppet Labs, 2015), p.13.
+** When employed comprehensively, version control is the structured, unambiguous digital representation of the complete, complex socio-technical system as it moves through the state changes of its lifecycle. 
+
+
+=== Product management
+* Despite the creation of perhaps hundreds of thousands of “product owners” via the popular Scrum methodology, there is a lack of guidance on product management, beyond the concepts of “requirements” and “business models.” 
+
+* There is a need for better recognition for the central importance of fast product feedback in development processes
+* There is a need for better coverage in the technical disciplines (SE, IT) for the organizational context driving the development investment.
+* Strictly speaking in traditional curricula, product mgmt. lives in the business schools, perhaps as part of marketing. However, the disciplines as scoped seem to encourage a “business/IT” divide not supportive of fast feedback. 
+* The topic of design thinking may have reached a tipping point for inclusion into curricula
+* Existing to build on: usability, UX courses, but increasing understanding of business models is important. 
 
 === Organization & execution
 * More attention is needed to questions of demand and work management in the context of complex, stressed digital organizations (e.g. applied queuing theory)
