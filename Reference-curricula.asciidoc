@@ -5,36 +5,6 @@ This reference curricula represents a broad set of guidance that faculty and the
 
 == Introduction
 
-== Current Agile trends
-The roots of Agile and its related trends extend back decades, as well documented in (Larman & Basili, 2003).  Agile methods (e.g. (Beck, 2000)) were enthusiastically adopted by the new generation of Internet startups, and converged with Cloud computing into a new style of IT delivery (see (Limoncelli, Chalup, & Hogan, 2014), appendix B for an authoritative account).
- 
-Influenced by management thinkers such as Nonaka, (Takeuchi & Nonaka, 1986), Lean product management is the dominant execution paradigm (Cantor, 2014; Poppendieck & Poppendieck, 2003; Reinertsen, 2009; Schwaber & Sutherland, 2012), replacing or at least reducing the role of project management (Apke, 2015; Cobb, 2011; Koskela, 2002; Memon, 2014). Scrum co-founder Ken Schwaber cites the influence of classical control theory in his rejection of 1990s waterfall methods (Schwaber, 2002), specifically the work of Ogunnaike and Ray (Ogunnaike & Ray, 1994). 
-
-Philosophies of design thinking and Lean UX drive the industry desire for an hypothesis-driven, empirical, customer-focused experimental approach to product design (Jeff Gothelf & Josh Seiden, 2013; Lockwood, 2010; Sussna, 2015). Fast product feedback is recognized as an essential success factor for value realization (Reinertsen, 1997; Ries, 2011), and thus the tempo of digital product deployment has increased dramatically (Allspaw & Hammond, 2009; Humble & Farley, 2011). 
-
-This new style relies on incremental and iterative test driven development (Beck, 2003), and ongoing refactoring to prevent technical debt (Fowler & Beck, 1999). It calls for continuous integration of code (Duvall, Matyas, & Glover, 2007), infrastructure automation and automated build management (Bass, Weber, & Zhu, 2015; Duvall et al., 2007; Humble & Farley, 2011; Shortland & Lei, 2012), dynamic capacity on demand (Allspaw & Robbins, 2010; Limoncelli et al., 2014), and loosely-coupled “microservice” systems architected in keeping with the CAP theorem (Brewer & Fox, 1999; Newman, 2015). Strict adherence to common API standards (REST, JSON) ensures service interoperability (Hernandez 2012).
-
-Specialized functional (“silo”) segregation is replaced by cross-functional collaboration, enabled by (at companies like Amazon and Spotify) “two-pizza team” product-centric cells of no more than 8 participants (Kniberg and Ivarsson 2012; Choi 2014). 
-
-Employers now seek “T-shaped” professionals who can be more flexible in terms of their roles on fast-moving digital product teams (see (Reinertsen, 2009, p. 150), “The Principle of T-Shaped Resources: Develop people who are deep in one area and broad in many”). The importance of high-trust, psychologically safe teams is gaining increasing attention due to the quantifiable impact culture is observed to have on product delivery (Rozovsky, 2015).
-
-Web- and Cloud-scale engineers point to the influence of complex systems research (Allspaw & Robbins, 2010, Chapter 7). Systems thinking is a guiding influence (e.g. as discussed in (Larman & Vodde, 2009, Chapter 2, “Systems Thinking”). The Cynefin framework by Dr. Dave Snowden has emerged in the Agile world as a foundational sense-making artifact explaining the overall relationships between simple, complicated, complex, and chaotic modes of operation (Snowden & Boone, 2007).
-
-A recent watershed moment was the emergency drafting of Google site reliability engineers to intervene in the failing Healthcare.gov initiative, which was being run according to the accepted “best practice” wisdom. This remarkably successful turnaround raised the visibility of the new IT practices worldwide (Brill, 2014) and has resulted in their advocacy even in the US federal government (Schwartz, 2014), long a bastion of the legacy practices. Two new agencies have been created to assist in their adoption (Balter, 2015; Lee, 2016). 
-
-Research firm Gartner Group notes that “DevOps has been by far the most popular search term on http://gartner.com related to IT operations in 2015”(Williams & Holub, 2016). The annual State of DevOps report presents extraordinary, order of magnitude claims in terms of IT delivery and stability for organizations with mature Agile and DevOps practices (Puppet Labs, 2015): 
-
-* 60x fewer failures
-* 168x better MTTR
-* 30x more frequent delivery
-* 200x shorter lead times
-
-This same research also indicated that some traditional IT “best practices” are questionable. For example, the State of DevOps research found that having Change Advisory Boards (a staple of the IT Infrastructure Library process framework) approve production changes does not result in the intended benefit of stability, while delaying delivery significantly. 
-
-Conversely, the same research shows that “practices that make up continuous delivery — deployment automation and automated testing, continuous integration, and version control for all production artifacts — have a significant predictive relationship to deployment pain, IT performance and change fail rate. In turn, IT performance predicts organizational performance, as measured by productivity, market share and profitability.” (Puppet Labs, 2015), p.13, emphasis supplied.
-
-Finally, as noted in the Harvard Business Review, “Now agile methodologies—which involve new values, principles, practices, and benefits and are a radical alternative to command-and-control-style management—are spreading across a broad range of industries and functions and even into the C-suite” (Rigby, Sutherland, & Takeuchi, 2016). The proven effectiveness of these methods in managing many forms of complexity, including problems not usually seen as “IT” or even “digital,” leads to broader and broader appetite for appropriate instruction and curricula. 
-
 
 == Digital themes
 
