@@ -14,15 +14,14 @@ Curriculum mapping - how to flow through courses
 * Critique IT documentation and produce feedback on the documentation for the author.
 * Engage in pair programming to develop a software application (or a web page, mobile app, etc.)
 
+== Considerations for various IT-related disciplines
 
-After - then perhaps some discussion of program variants
-
-=== CSCI
-=== MIS
-=== CIS (Winona State has?)
-=== CCIS (Hennepin Tech)
-=== IS (St Cloud - formerly BIS - in the business school)
-=== IT (SCSU under CSCI and St. Cloud Tech CC has, also MCTC)
+* CSCI
+* MIS
+* CIS (Winona State has?)
+* CCIS (Hennepin Tech)
+* IS (St Cloud - formerly BIS - in the business school)
+* IT (SCSU under CSCI and St. Cloud Tech CC has, also MCTC)
 
 
 == Course-specific recommendations
