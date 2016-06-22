@@ -1,13 +1,3 @@
-== Summary
-This reference curricula represents a broad set of guidance that faculty and their institutions may wish to consider in light of current trends in IT. 
-
-
-
-== Introduction
-
-
-== Digital themes
-
 We suggest the following themes be considered for digital curricula in general:
 
 * Next generation infrastructure
