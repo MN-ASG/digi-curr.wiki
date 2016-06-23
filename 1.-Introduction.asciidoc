@@ -9,7 +9,7 @@ For a framework, we have adopted the same approach as the http://cis.bentley.edu
 
 image:https://github.com/MN-ASG/digi-curr/blob/master/framework.png[]
 
-As with that guidance, the focus is on the program area (competencies and their categories and areas). Course examples may be incorporated. 
+As with that guidance, the focus is on the program area (competencies and their categories and areas). Course examples may be incorporated, and there is discussion of how common existing courses may be adapted and enhanced.
 
 
 
