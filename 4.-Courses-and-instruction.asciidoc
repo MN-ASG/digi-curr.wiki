@@ -1,4 +1,10 @@
-== New/revised learning objectives?
+== Section objectives
+
+In this section, we will consider:
+
+* Examples of learning objectives and course definitions
+* Suggestions for evolving/enhancing commonly seen programs and courses in the curriculum
+* Instructional and pedagogical concerns (e.g. use of labs, leveraging vendor support)
 
 Program level learning objectives
 
@@ -23,9 +29,9 @@ Curriculum mapping - how to flow through courses
 * IS (St Cloud - formerly BIS - in the business school)
 * IT (SCSU under CSCI and St. Cloud Tech CC has, also MCTC)
 
+* Question of IS management – 2 year vs 4 yr
 
 == Course-specific recommendations
 
-== Programmatic considerations
+== Instructional considerations
 
-* Question of IS management – 2 year vs 4 yr
