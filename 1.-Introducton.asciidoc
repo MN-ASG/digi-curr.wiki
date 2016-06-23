@@ -6,11 +6,13 @@ This reference curricula represents a broad set of guidance that faculty and the
 (to be written)
 
 == Approach
-This discussion is developed using the same approach as the draft MSIS 2016 model curriculum. (Topi et al., 2016).
+This discussion is not intended to be a comprehensive disciplinary model curriculum (e.g., Information Systems or Information Technology as a whole), but rather highlights certain topics of particular concern. 
+
+For a framework, we have adopted the same approach as the draft MSIS 2016 model curriculum. (Topi et al., 2016), p.2.
 
 image:https://github.com/MN-ASG/digi-curr/blob/master/framework.png[]
 
- It is not intended to be a comprehensive disciplinary model curriculum (e.g., Information Systems or Information Technology as a whole), but rather highlights certain topics of particular concern. 
+
 
 
 
