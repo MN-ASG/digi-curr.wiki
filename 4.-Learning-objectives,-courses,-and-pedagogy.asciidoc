@@ -12,6 +12,9 @@ Curriculum mapping - how to flow through courses
 
 
 === Working LOs (Lebens)
+
+_LOs to be mapped to competencies_
+
 * Describe the concept of Agile.
 * Describe the concept of iterations and explain how iterations are used by an Agile project team.
 * Use a version control repository to check in and check out files.
