@@ -1,3 +1,5 @@
+== Overview 
+
 We suggest the following overall competency areas for digital curricula in general:
 
 * Next generation infrastructure and operations
@@ -6,6 +8,7 @@ We suggest the following overall competency areas for digital curricula in gener
 * Resource and execution management 
 * Organization & culture
 
+The next section discusses these areas in general, and is followed by the fully elaborated three-tier framework.
 
 === Next generation infrastructure
 
