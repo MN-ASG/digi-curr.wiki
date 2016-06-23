@@ -38,7 +38,6 @@ The next section discusses these areas in general, and is followed by the fully 
 * There is a need for better coverage in the technical disciplines (SE, IT) for the organizational context driving the development investment.
 * Strictly speaking in traditional curricula, product mgmt. lives in the business schools, perhaps as part of marketing. However, the disciplines as scoped seem to encourage a “business/IT” divide not supportive of fast feedback. 
 * The topic of design thinking may have reached a tipping point for inclusion into curricula
-* Existing to build on: usability, UX courses, but increasing understanding of business models is important. 
 
 === Organization & execution
 * More attention is needed to questions of demand and work management in the context of complex, stressed digital organizations (e.g. applied queuing theory)
