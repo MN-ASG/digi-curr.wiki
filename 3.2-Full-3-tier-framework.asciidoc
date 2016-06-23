@@ -1,10 +1,19 @@
 Labeling abbrevations:
 
 * DCA - Digital Competency Area
-* DCC - Digital Competency Category
-* DC - Digital Competency
+* DCat - Digital Competency Category
+* DComp - Digital Competency
 
-== DCA1 Next generation infrastructure and operations
+== DCA-1 Next generation infrastructure and operations
+=== DCat-01 Virtualization
+
+=== DCat-02 Cloud
+
+=== DCat-03 Version Control
+
+=== DCat-04 Software Defined Infrastructure
+
+=== DCat-05 Site Reliability Engineering
 
 == DCA2 Development/operations lifecycle
 
