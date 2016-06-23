@@ -35,8 +35,22 @@ Curriculum mapping - how to flow through courses
 
 == Instructional considerations
 
+=== Lightweight virtualization
+
 ** Lightweight virtualization tools such as Vagrant and VirtualBox enable rapid provisioning of simple, free virtual environments. Hands-on student experimentation should be encouraged.  
 
 * Virtualization makes simulation of complex IT systems for educational purposes financially feasible. 
 ** However there are still questions regarding faculty effort required to build and sustain realistic simulations involving complex, multi-product integrations. 
 * Security hardening is an important practical topic. This can also be taught practically through creating virtual environments configured with various software packages and then running open source vulnerability scanners
+
+Additionally, vendor relationship strategies are especially important for this topic. Vendors such as Amazon and Microsoft see early student exposure as a marketing strategy, and therefore offer Cloud capacity at reduced or even no cost. Academic institutions should take advantage, but with eyes open, as the vendors are not doing this for entirely altruistic reasons. 
+
+
+
+=== Vendor relationships
+* Relationship to current commercial certifications
+
+* How to take advantage of free cloud availability  
+** Publicizing
+** Supporting
+** Concerns about lock-in - e.g., becoming too dependent on Microsoft or Amazon or Google, so that instructional material only works on one of those platforms. 
