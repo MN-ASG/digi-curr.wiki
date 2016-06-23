@@ -55,4 +55,17 @@ Labeling abbrevations:
 * Kanban
 * Business process management
 
+=== 04.06  Execution management at various scales
+* Team level
+* Team of teams
+* Enterprise
+
 == DCA-05 Organization & culture
+=== 05.01 Organizational forms
+* Classical 
+* Product-centric (Spotify model)
+
+=== 05.02 Overview and importance of culture to digital organizations
+* Toyota Kata
+
+=== 05.03 Cultural typologies
