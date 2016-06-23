@@ -1,24 +1,29 @@
 Labeling abbrevations:
 
 * DCA - Digital Competency Area
-* DCat - Digital Competency Category
-* DComp - Digital Competency
 
-== DCA-1 Next generation infrastructure and operations
-=== DCat-01 Virtualization
 
-=== DCat-02 Cloud
+== DCA-01 Next generation infrastructure and operations
+=== 01.01 Virtualization
 
-=== DCat-03 Version Control
+=== 01.02 Cloud
 
-=== DCat-04 Software Defined Infrastructure
+=== 01.03 Version Control
 
-=== DCat-05 Site Reliability Engineering
+=== 01.04 Software Defined Infrastructure
 
-== DCA2 Development/operations lifecycle
+=== 01.05 Site Reliability Engineering
 
-== DCA3 Product management
+== DCA-02 Development/operations lifecycle
+=== 02.01 System intent
+=== 02.02 System construction
+=== 02.03 Release and deployment
+=== 02.04 Operations management
+* relationship to 01.05 (SRE)
+=== 02.05 Pipeline automation and operation
 
-== DCA4 Resource and execution management
+== DCA-03 Product management
 
-== DCA5 Organization & culture
+== DCA-04 Resource and execution management
+
+== DCA-05 Organization & culture
