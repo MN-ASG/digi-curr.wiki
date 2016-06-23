@@ -33,6 +33,10 @@ Curriculum mapping - how to flow through courses
 
 == Course-specific recommendations
 
+=== Product Management Competency Area
+* Existing to build on: usability, UX courses, 
+* Increasing understanding of business models is important. 
+
 == Instructional considerations
 
 === Lightweight virtualization
