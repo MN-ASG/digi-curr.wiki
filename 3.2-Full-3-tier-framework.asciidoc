@@ -1,3 +1,9 @@
+Labeling abbrevations:
+
+* DCA - Digital Competency Area
+* DCC - Digital Competency Category
+* DC - Digital Competency
+
 == DCA1 Next generation infrastructure and operations
 
 == DCA2 Development/operations lifecycle
