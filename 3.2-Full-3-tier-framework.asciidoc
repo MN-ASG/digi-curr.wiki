@@ -1,1 +1,9 @@
-== Full 3-tier digital competency framework
+== DCA1 Next generation infrastructure and operations
+
+== DCA2 Development/operations lifecycle
+
+== DCA3 Product management
+
+== DCA4 Resource and execution management
+
+== DCA5 Organization & culture
