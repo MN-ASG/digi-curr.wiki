@@ -13,18 +13,12 @@ The next section discusses these areas in general, and is followed by the fully 
 === Next generation infrastructure
 
 * The transition to Cloud providers as a primary infrastructure strategy for many companies presents new educational opportunities in sourcing and infrastructure design.
+** Studying virtualization concepts is an important precursor to covering Cloud. 
 * Infrastructure management practices are undergoing a generational shift away from functional devices managed by console and command line, to “infrastructure as code” and related practices such as software-defined networking.
-* Highly scaled digital product companies such as Google and Facebook have pioneered a new discipline of “Site Reliability Engineering,” which is developing into a deep and rigorous set of industrial practices.
-
-* More attention to infrastructure engineering, infrastructure services, and technical operations, would prepare student better for a world of Cloud-scale computing defined by “infrastructure as code.”
-
 ** Infrastructure as code, with accompanying attention to source control, applies to public Cloud, private cloud, and traditional server-based hosting. 
-
-** Studying virtualization concepts is an appropriate precursor to covering Cloud. 
-
 ** Cloud does not require infrastructure as code (IaC), but using IaC to teach Cloud is recommended, as Cloud services are at their most powerful when using IaC to leverage techniques such as auto-provisioning and auto-scaling. 
-
-* The concept of "antifragility" is gaining traction in systems resilience. This term (coined by Taleb) means systems that become more robust through continual stress. The http://techblog.netflix.com/2011/07/netflix-simian-army.html[Netflix Simian Army] is an important example of such practices and is freely available to instructors, at the cost of some effort to configure. 
+* Highly scaled digital product companies such as Google and Facebook have pioneered a new discipline of “Site Reliability Engineering,” which is developing into a deep and rigorous set of industrial practices.
+** The concept of "antifragility" is gaining traction in systems resilience. This term (coined by Taleb) means systems that become more robust through continual stress. The http://techblog.netflix.com/2011/07/netflix-simian-army.html[Netflix Simian Army] is an important example of such practices and is freely available to instructors, at the cost of some effort to configure. 
 
 
 
