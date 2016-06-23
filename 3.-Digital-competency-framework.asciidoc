@@ -3,7 +3,7 @@
 We suggest the following overall competency areas for digital curricula in general:
 
 * Next generation infrastructure and operations
-* Full lifecycle (DevOps)
+* Development/operations lifecycle
 * Product management
 * Resource and execution management 
 * Organization & culture
@@ -24,12 +24,12 @@ The next section discusses these areas in general, and is followed by the fully 
 ** When employed comprehensively, version control is the structured, unambiguous digital representation of the complete, complex socio-technical system as it moves through the state changes of its lifecycle. 
 ** Version control is deliberately included as an infrastructure topic rather than a development topic, as it is now required across the full digital stack. 
 
-=== Full lifecycle (DevOps)
-* Despite periodic recognition of the existence of Agile methods, learning objectives still are scoped by classic waterfall project phases. Agile is often covered as a subset of project management.
-* Further support for testing and test-driven development is needed.
-* There is inadequate support for later-stage software lifecycle concerns (Release, Deploy, Operate). A full-lifecycle perspective is expected by industry, as computing is increasingly delivered as an operational service upgraded on a frequent basis. A consensus as to best practices is beginning to stabilize this formerly organization-specific topic. 
-* Software integration and integration testing also requires more attention
-
+=== Development/operations lifecycle
+* A full-lifecycle perspective is expected by industry, as computing is increasingly delivered as an operational service upgraded on a frequent basis. A consensus as to best practices is beginning to stabilize this formerly organization-specific topic. 
+** In current curricula, there is inadequate support for later-stage software lifecycle concerns (Release, Deploy, Operate). 
+* Despite periodic recognition of the existence of Agile methods, courses still are often scoped by classic waterfall project phases. Despite its growing reach and influence across the lifecycle, Agile is still often covered merely as a subset of project management.
+** Further support for testing and test-driven development is needed.
+** Software integration and integration testing also requires more attention
 
 === Product management
 * Despite the creation of perhaps hundreds of thousands of “product owners” via the popular Scrum methodology, there is a lack of guidance on product management, beyond the concepts of “requirements” and “business models.” 
