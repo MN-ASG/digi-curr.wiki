@@ -25,8 +25,7 @@ Discussion of Agile origins & current industry dynamics - SAFE etc.
 
 More focus on onboarding people to advisory group 
 
-Request - review http://www.acm.org/education/curricula-recommendations
-[IT2008, IS2010, MSIS2006]
+Request - review http://www.acm.org/education/curricula-recommendations[IT2008, IS2010, MSIS2006]
 
 = 2016-06-14 
 Attendees:
