@@ -1,11 +1,10 @@
-
 We suggest the following overall competency areas for digital curricula in general:
 
 * Next generation infrastructure and operations
 * Full lifecycle (DevOps)
 * Product management
-* Organization & execution
-* Culture
+* Resource and execution management 
+* Organization & culture
 
 
 === Next generation infrastructure
