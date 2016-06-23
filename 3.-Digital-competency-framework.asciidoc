@@ -8,6 +8,11 @@ We suggest the following overall competency areas for digital curricula in gener
 
 
 === Next generation infrastructure
+
+* The transition to Cloud providers as a primary infrastructure strategy for many companies presents new educational opportunities in sourcing and infrastructure design.
+* Infrastructure management practices are undergoing a generational shift away from functional devices managed by console and command line, to “infrastructure as code” and related practices such as software-defined networking.
+* Highly scaled digital product companies such as Google and Facebook have pioneered a new discipline of “Site Reliability Engineering,” which is developing into a deep and rigorous set of industrial practices.
+
 * More attention to infrastructure engineering, infrastructure services, and technical operations, would prepare student better for a world of Cloud-scale computing defined by “infrastructure as code.”
 
 ** Infrastructure as code, with accompanying attention to source control, applies to public Cloud, private cloud, and traditional server-based hosting. 
