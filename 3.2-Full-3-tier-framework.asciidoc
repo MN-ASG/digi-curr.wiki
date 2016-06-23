@@ -38,7 +38,8 @@ Labeling abbrevations:
 
 
 === 03.03 Product discovery
-* 
+* User story mapping
+* Lean UX
 
 === 03.04 Product portfolio management
 
@@ -46,6 +47,7 @@ Labeling abbrevations:
 == DCA-04 Resource and execution management
 === 04.01 Finances
 === 04.02 Skills
+* T-shaped professional
 === 04.03 Sourcing
 === 04.04 Timeboxed approaches
 * Scrum
@@ -66,6 +68,7 @@ Labeling abbrevations:
 * Product-centric (Spotify model)
 
 === 05.02 Overview and importance of culture to digital organizations
+* Current research
 * Toyota Kata
 
 === 05.03 Cultural typologies
