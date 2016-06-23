@@ -20,9 +20,25 @@ Labeling abbrevations:
 === 02.03 Release and deployment
 === 02.04 Operations management
 * relationship to 01.05 (SRE)
+
 === 02.05 Pipeline automation and operation
 
 == DCA-03 Product management
+=== 03.01 Principles and theories of product management
+* business school approaches
+* Product Development and Marketing Association (PDMA)
+* Lean product management
+* Lean startup
+
+=== 03.02 Digital product management
+* Amazon influences
+
+
+=== 03.03 Product discovery
+* 
+
+=== 03.04 Product portfolio management
+
 
 == DCA-04 Resource and execution management
 
