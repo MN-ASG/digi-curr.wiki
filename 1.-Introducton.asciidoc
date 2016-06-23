@@ -5,7 +5,7 @@
 == Approach
 This discussion is not intended to be a comprehensive disciplinary model curriculum (e.g., Information Systems or Information Technology as a whole), but rather highlights certain topics of particular concern. 
 
-For a framework, we have adopted the same approach as the draft MSIS 2016 model curriculum. (Topi et al., 2016), p.2.
+For a framework, we have adopted the same approach as the http://cis.bentley.edu/htopi/MSIS2016_Draft_3-21-2016.pdf[draft MSIS 2016 model curriculum]. (Topi et al., 2016), p.2.
 
 image:https://github.com/MN-ASG/digi-curr/blob/master/framework.png[]
 
