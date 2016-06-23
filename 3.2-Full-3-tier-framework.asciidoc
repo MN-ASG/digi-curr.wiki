@@ -17,6 +17,9 @@ Labeling abbrevations:
 == DCA-02 Development/operations lifecycle
 === 02.01 System intent
 === 02.02 System construction
+==== 02.02.01 Continuous integration
+* Branching and merging strategies
+
 === 02.03 Release and deployment
 === 02.04 Operations management
 * relationship to 01.05 (SRE)
