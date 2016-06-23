@@ -1,9 +1,6 @@
 == Executive Summary
-This reference curricula represents a broad set of guidance that faculty and their institutions may wish to consider in light of current trends in IT. 
 
-
-
-(to be written)
+(to be written last)
 
 == Approach
 This discussion is not intended to be a comprehensive disciplinary model curriculum (e.g., Information Systems or Information Technology as a whole), but rather highlights certain topics of particular concern. 
@@ -11,6 +8,8 @@ This discussion is not intended to be a comprehensive disciplinary model curricu
 For a framework, we have adopted the same approach as the draft MSIS 2016 model curriculum. (Topi et al., 2016), p.2.
 
 image:https://github.com/MN-ASG/digi-curr/blob/master/framework.png[]
+
+As with that guidance, the focus is on the program area (competencies and their categories and areas). Course examples may be incorporated. 
 
 
 
