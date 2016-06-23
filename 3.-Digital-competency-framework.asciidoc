@@ -19,18 +19,16 @@ The next section discusses these areas in general, and is followed by the fully 
 ** Cloud does not require infrastructure as code (IaC), but using IaC to teach Cloud is recommended, as Cloud services are at their most powerful when using IaC to leverage techniques such as auto-provisioning and auto-scaling. 
 * Highly scaled digital product companies such as Google and Facebook have pioneered a new discipline of “Site Reliability Engineering,” which is developing into a deep and rigorous set of industrial practices.
 ** The concept of "antifragility" is gaining traction in systems resilience. This term (coined by Taleb) means systems that become more robust through continual stress. The http://techblog.netflix.com/2011/07/netflix-simian-army.html[Netflix Simian Army] is an important example of such practices and is freely available to instructors, at the cost of some effort to configure. 
-
-
-
+* Industry feedback indicates that current computing programs have insufficient focus on the centrality of version control as an enabling industrial discipline, and the challenges of implementing, managing, and optimizing it. 
+** This may seem an obscure technical practice to some, but version control is recognized as the most critical enabling discipline of the Agile movement. In the words of Andrew Clay Shafer, “In software development, version control is the foundation of every other Agile technical practice.” (Allspaw & Robbins, 2010), chapter  16. The State of DevOps report provides statistical evidence for the importance of version control as a practice. (Puppet Labs, 2015), p.13.
+** When employed comprehensively, version control is the structured, unambiguous digital representation of the complete, complex socio-technical system as it moves through the state changes of its lifecycle. 
+** Version control is deliberately included as an infrastructure topic rather than a development topic, as it is now required across the full digital stack. 
 
 === Full lifecycle (DevOps)
 * Despite periodic recognition of the existence of Agile methods, learning objectives still are scoped by classic waterfall project phases. Agile is often covered as a subset of project management.
 * Further support for testing and test-driven development is needed.
 * There is inadequate support for later-stage software lifecycle concerns (Release, Deploy, Operate). A full-lifecycle perspective is expected by industry, as computing is increasingly delivered as an operational service upgraded on a frequent basis. A consensus as to best practices is beginning to stabilize this formerly organization-specific topic. 
 * Software integration and integration testing also requires more attention
-* There is insufficient focus on the centrality of version control as an enabling industrial discipline, and the challenges of implementing, managing, and optimizing it. 
-** This may seem an obscure technical practice to some, but version control is recognized as the most critical enabling discipline of the Agile movement. In the words of Andrew Clay Shafer, “In software development, version control is the foundation of every other Agile technical practice.” (Allspaw & Robbins, 2010), chapter  16. The State of DevOps report provides statistical evidence for the importance of version control as a practice. (Puppet Labs, 2015), p.13.
-** When employed comprehensively, version control is the structured, unambiguous digital representation of the complete, complex socio-technical system as it moves through the state changes of its lifecycle. 
 
 
 === Product management
