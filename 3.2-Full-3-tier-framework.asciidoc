@@ -1,11 +1,3 @@
-1. I reviewed "IT 2008 document Curriculum Guidelines for Undergraduate Degree Programs in Information Technology".  In the document, they divide the field into knowledge areas, which are then broken down further into units, which are defined in terms of individual topics and learning outcomes.  Since you like the idea of organizing curricula into knowledge areas and then breaking it down to units, we can then tie individual learning outcomes and topics to these.  For example, see below (under DCA - Digital Competency Area):
-
-2. I also liked Broad goals of an IT program section.  For example, one of the goals is "Explain and apply appropriate information technologies and employ appropriate methodologies to help an individual or organization achieve its goals and objectives".  The more we understand the goals/needs of organizations, such as a need for DevOps, Cloud, Virtualization, Product Management and other skills, the better we can identify knowledge areas for IT curricula and from them the learning objectives and topics to cover.  I remember someone on our team wanted to interview organizations to find out their current needs, I think it is a great idea after reading this section.  We already have some of that data from your working paper, but getting more specific skills that companies desire will make your proposed curricula very effective.  I can try to interview a few IT managers to get more data on that.  
-
-3. Section 3.3. Characteristics of an IT graduate is a good one also.  It talks about what students need to know before they graduate.  We can derive these characteristics after we organize knowledge areas and break them down to learning objectives.       
-
-Svetlana
-
 Labeling abbrevations:
 
 * DCA - Digital Competency Area
