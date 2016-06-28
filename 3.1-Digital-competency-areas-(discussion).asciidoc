@@ -47,7 +47,7 @@ The next section discusses these areas in general, and is followed by the fully 
 * A more objective, critical approach to industry frameworks (ITIL, PMBOK, etc) as the basis for curricula guidance is needed. 
 
 === Culture
-* Questions of collaboration and culture are becoming more and more critical. How are product-centric teams including business analysts, developers and engineers to be managed? Recent research by Google indicates that certain cultural factors, including psychological safety, are common across high-performing teams. (Rozovsky, 2015). This is also suggested in the annual State of DevOps reports (Forsgren, 2016). 
+* Questions of collaboration and culture are becoming more and more critical. How are product-centric teams including business analysts, developers and engineers to be managed? Recent research by Google indicates that certain cultural factors, including psychological safety, are common across high-performing teams (Rozovsky, 2015). This is also suggested in the annual State of DevOps reports (Forsgren, 2016). 
 
 * More attention to cultural factors is also likely key to resolving current under-representation of women and minorities in computing careers. 
 * Educating students in cultural aspects is important so that they can recognize for their own good and the good of their employers if the operative culture supports high performance. It is also of course critical for computing professionals seeking to advance along a management track. 
