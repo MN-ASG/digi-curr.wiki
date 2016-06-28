@@ -2,6 +2,14 @@
 
 (to be written last)
 
+== Goals
+
+Need to reflect survey research
+
+summarize higher level from Agile trends section
+
+
+
 == Approach
 This discussion is not intended to be a comprehensive disciplinary model curriculum (e.g., Information Systems or Information Technology as a whole), but rather highlights certain topics of particular concern. 
 
