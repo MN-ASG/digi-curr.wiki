@@ -23,6 +23,7 @@
 * Gene Kim, Author, The Phoenix Project
 * David Levitt, Metropolitan State University
 * Tom McGonagle, Cloudbees & UniOps.org
+* Jim Sutton, NetObjectives
 * David Yates, Bentley University & UniOps.org
 
 Advisory group process: Please send suggestions to Mary Mosman, Charles Betz & Firasat Khan. 
