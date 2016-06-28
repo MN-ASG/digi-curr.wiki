@@ -10,10 +10,20 @@ Attendees
 * Mary M
 * Aric 
 
-Agenda: - Review KA/LO structure
+Agenda: - Review CA/LO structure
 
 
 
+Amos - suggested we need goals - added to first section
+
+Pat - Survey is ready to go
+
+decision: SurveyMonkey or Qualtrex?
+* Charlie to send out note/drive offline
+* Who to target? How to distribute? Lists?
+* Needs demographic question re: location
+
+ACM/AIS MSIS2016 working CA/LO structure adopted as basis (http://cis.bentley.edu/htopi/MSIS2016_Draft_3-21-2016.pdf, page 3)
 
 = 2016-06-21
 
