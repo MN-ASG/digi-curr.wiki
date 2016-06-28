@@ -66,6 +66,8 @@ LO: Use a version control repository to check in and check out files.
 
 == DCA-04 Resource and execution management
 
+ suggestion: discovery vs delivery
+
 === 04.01 Finances
 
 === 04.02 Skills
