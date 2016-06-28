@@ -20,6 +20,7 @@ Amos - suggested we need goals - added to first section
 Pat - Survey is ready to go
 
 decision: SurveyMonkey or Qualtrex?
+
 * Charlie to send out note/drive offline
 * Who to target? How to distribute? Lists?
 * Needs demographic question re: location
