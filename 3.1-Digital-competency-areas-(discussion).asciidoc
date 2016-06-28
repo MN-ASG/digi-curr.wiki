@@ -6,7 +6,7 @@ We suggest the following overall competency areas for digital curricula in gener
 * Development/operations lifecycle
 * Product management
 * Resource and execution management 
-* Organization & culture
+* Organization and culture
 
 The next section discusses these areas in general, and is followed by the fully elaborated three-tier framework.
 
@@ -39,14 +39,14 @@ The next section discusses these areas in general, and is followed by the fully 
 * Strictly speaking in traditional curricula, Product Management is found in business school programs, sometimes as part of Marketing departments. This disciplinary isolation is exactly analogous to the notorious "business/IT” divide. The requirement for fast product feedback is resulting in the breaking down of this barrier in modern digital organizations. The implications  for traditional curricula boundaries we believe are critical. 
 ** The topic of design thinking may have reached a tipping point for inclusion into curricula
 
-=== Organization & execution
+=== Resource & execution
 * Project management has long been the reigning delivery paradigm, and is entrenched in computing curricula guidance and industry frameworks. However, an industry movement away from project management and towards product-centric teams continues to progress. 
 * More attention is needed to questions of demand and work management in the context of complex, stressed digital organizations (e.g. applied queuing theory)
 * Courses teaching IT management should consider insights from operations management, human factors, systems theory, and other established domains.
 * In the interests of supporting organizations of all sizes, courses should teach a scalable (down as well as up) approach to IS/IT management concerns such as process management, governance, and resource management.
 * A more objective, critical approach to industry frameworks (ITIL, PMBOK, etc) as the basis for curricula guidance is needed. 
 
-=== Culture
+=== Organization & Culture
 * Questions of collaboration and culture are becoming more and more critical. How are product-centric teams including business analysts, developers and engineers to be managed? Recent research by Google indicates that certain cultural factors, including psychological safety, are common across high-performing teams (Rozovsky, 2015). This is also suggested in the annual State of DevOps reports (Forsgren, 2016). 
 
 * More attention to cultural factors is also likely key to resolving current under-representation of women and minorities in computing careers. 
