@@ -7,7 +7,6 @@ Learning objectives: plain text.
 
 == DCA-04 Resource and execution management
 
- suggestion: discovery vs delivery
 
 === 04.01 Finances
 
