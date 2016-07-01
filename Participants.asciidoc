@@ -12,7 +12,6 @@
 * Mary Mosman, Hennepin Technical College
 * Patrick Paulson, Winona State University
 * Amos Olagunju, St. Cloud State University
-* Tom O'Neil, Co-President, The Nerdery
 * Justin Opatrny, Minneapolis Technical College
 * Grant Spencer, Metropolitan State University
 * Halbana Tarmizi, Bemidji State University
@@ -24,6 +23,7 @@
 * Gene Kim, Author, The Phoenix Project
 * David Levitt, Metropolitan State University
 * Tom McGonagle, Cloudbees & UniOps.org
+* Tom O'Neil, Co-President, The Nerdery
 * Jim Sutton, NetObjectives
 * David Yates, Bentley University & UniOps.org
 
