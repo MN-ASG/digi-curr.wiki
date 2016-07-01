@@ -17,3 +17,8 @@
 === 04.05 Continuous flow approaches
 * Kanban
 * Business process management
+
+=== 04.06  Execution management at various scales
+* Team level
+* Team of teams
+* Enterprise
