@@ -11,6 +11,7 @@ We suggest the following overall competency areas for digital curricula in gener
 * https://github.com/MN-ASG/digi-curr/wiki/3.2.4-Resource-and-execution-management[Resource and execution management]
 
 * https://github.com/MN-ASG/digi-curr/wiki/3.2.5-Organization-and-culture[Organization and culture]
+
 The next section discusses these areas in general, and is followed by the fully elaborated three-tier framework.
 
 === Next generation infrastructure
