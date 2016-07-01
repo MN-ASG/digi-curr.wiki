@@ -4,26 +4,22 @@ Style guide:
 === Competencies (three "===")
 Learning objectives: plain text.
 
+== Finances
 
-== DCA-04 Resource and execution management
-
-
-=== 04.01 Finances
-
-=== 04.02 Skills
+== Skills
 * T-shaped professional
 
-=== 04.03 Sourcing
+== Sourcing
 
-=== 04.04 Timeboxed approaches
+== Timeboxed approaches
 * Scrum
 * Classical project management
 
-=== 04.05 Continuous flow approaches
+== Continuous flow approaches
 * Kanban
 * Business process management
 
-=== 04.06  Execution management at various scales
+== Execution management at various scales
 * Team level
 * Team of teams
 * Enterprise
