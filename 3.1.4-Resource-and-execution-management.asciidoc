@@ -1,8 +1,8 @@
 Style guide:
 
-== Competency categories (two "==")
-=== Competencies (three "===")
-* Learning objectives: bulleted plain text ("* " before each).
+ == Competency categories (two "==")
+ === Competencies (three "===")
+ * Learning objectives: bulleted plain text ("* " before each).
 
 == Timeboxed approaches
 * Scrum
