@@ -1,3 +1,10 @@
+Style guide:
+
+== Competency areas (two "==")
+=== Competency categories (three "===")
+==== Competencies (four "====")
+Learning objectives: plain text.
+
 == DCA-03 Product management
 === 03.01 Principles and theories of product management
 * business school approaches
