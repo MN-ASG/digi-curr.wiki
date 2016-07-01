@@ -1,28 +1,26 @@
 Style guide:
 
-== Competency areas (two "==")
-=== Competency categories (three "===")
-==== Competencies (four "====")
+== Competency categories (two "==")
+=== Competencies (three "===")
 Learning objectives: plain text.
 
-== Next generation infrastructure and operations
-=== Virtualization
-==== Virtualization engineering
+==  Virtualization
+=== Virtualization engineering
 Design/Build a server-client network with virtual software
 Configure network settings on virtual machine
 
-====  Virtualization operations
+===  Virtualization operations
 Install Virtual software 
 
 
-=== Cloud
+== Cloud
 Set up account in a cloud
 Install server in a cloud
 Build a server-client network within cloud
 
-=== Version Control
+== Version Control
 Use a version control repository to check in and check out files.
 
-=== Software Defined Infrastructure
+== Software Defined Infrastructure
 
-=== Site Reliability Engineering
+== Site Reliability Engineering
