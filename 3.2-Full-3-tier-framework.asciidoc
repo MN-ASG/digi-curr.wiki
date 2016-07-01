@@ -1,5 +1,1 @@
-Labeling abbrevations:
-
-* DCA - Digital Competency Area
-* CC - Competency Category
-* C - Competency
+https://github.com/MN-ASG/digi-curr/wiki/3.2.1-Next-generation-infrastructure-and-operations[Next generation infrastructure and operations]
