@@ -6,7 +6,7 @@ These books and articles are particularly useful as background for faculty and f
 |Kim: Phoenix project                                |x  |x  |x  |x  |x
 |Allspaw: Web Operations                             |x  |x  |   |   |
 |Limoncelli: Cloud Systems Admin                     |x  |x  |   |   |
-|Humble: Continuous Delivery                         |   |x  |   |   |
+|Humble: Continuous Delivery                         |   |x  |x  |   |
 |Ries: Lean Startup                                  |   |   |x  |   |
 |Reinertsen: Principles of Product Development Flow  |   |   |   |x  |
 |Rother: Toyota Kata                                 |   |   |   |   |x
