@@ -1,3 +1,9 @@
+Interested contributors: 
+
+* Svetlana Gluhova
+* Justin Opatrny
+
+
 Style guide:
 
  == Competency categories (two "==")
