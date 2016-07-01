@@ -1,7 +1,13 @@
+Style guides:
 
-== DCA-01 Next generation infrastructure and operations
-=== Competency Category 01.01 Virtualization
-==== Competency 01.01.01 Virtualization engineering
+== Competency areas (two "==")
+=== Competency categories (three "===")
+==== Competencies (four "====")
+Learning objectives: plain text.
+
+== Next generation infrastructure and operations
+=== Virtualization
+==== Virtualization engineering
 LO: Design/Build a server-client network with virtual software
 
 ==== Competency 01.01.02 Virtualization operations
