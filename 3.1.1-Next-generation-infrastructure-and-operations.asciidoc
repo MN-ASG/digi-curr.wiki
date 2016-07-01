@@ -12,21 +12,24 @@ Style guide:
 
 ==  Virtualization
 === Virtualization engineering
-Design/Build a server-client network with virtual software
-Configure network settings on virtual machine
+* Design/Build a server-client network with virtual software
+* Configure network settings on virtual machine
 
 ===  Virtualization operations
-Install Virtual software 
+* Install Virtual software 
 
 
 == Cloud
-Set up account in a cloud
-Install server in a cloud
-Build a server-client network within cloud
+* Set up account in a cloud
+* Install server in a cloud
+* Build a server-client network within cloud
 
 == Version Control
-Use a version control repository to check in and check out files.
+* Use a version control repository to check in and check out files.
 
 == Software Defined Infrastructure
+* Configure a virtual machine using Infastructure as Code techniques
+** All configurations, software installations, network settings should be defined through a configuration manager (examples: Chef, Puppet, Ansible, Salt Stack)
+** Shell scripting is another approach, but less preferred.
 
 == Site Reliability Engineering
