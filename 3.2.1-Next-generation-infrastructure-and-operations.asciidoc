@@ -8,22 +8,21 @@ Learning objectives: plain text.
 == Next generation infrastructure and operations
 === Virtualization
 ==== Virtualization engineering
-LO: Design/Build a server-client network with virtual software
+Design/Build a server-client network with virtual software
+Configure network settings on virtual machine
 
-==== Competency 01.01.02 Virtualization operations
-LO: Install Virtual software 
+====  Virtualization operations
+Install Virtual software 
 
-==== Competency 01.01.03 Virtualization enablers
-LO: Configure network settings on virtual machine
 
-=== 01.02 Cloud
-LO: Set up account in a cloud
-LO: Install server in a cloud
-LO: Build a server-client network within cloud
+=== Cloud
+Set up account in a cloud
+Install server in a cloud
+Build a server-client network within cloud
 
-=== 01.03 Version Control
-LO: Use a version control repository to check in and check out files.
+=== Version Control
+Use a version control repository to check in and check out files.
 
-=== 01.04 Software Defined Infrastructure
+=== Software Defined Infrastructure
 
-=== 01.05 Site Reliability Engineering
+=== Site Reliability Engineering
