@@ -1,5 +1,8 @@
 [cols="6*", options="header"]
 |====
-|Book|CA1|CA2|CA3|CA4|CA5
-|Phoenix project|x|x|x|x|x
+|Book                                     |CA1|CA2|CA3|CA4|CA5
+|Kim: Phoenix project                     |x  |x  |x  |x  |x
+|Allspaw: Web Operations                  |x  |x  |   |   |
+|Limoncelli: Cloud Systems Admin          |x  |x  |   |   |
+|Humble: Continuous Delivery              |   |x  |   |   |
 |====
