@@ -1,5 +1,5 @@
 [cols="6*", options="header"]
 |====
 |Book|CA1|CA2|CA3|CA4|CA5
-|||||
+|Phoenix project|x|x|x|x|x
 |====
