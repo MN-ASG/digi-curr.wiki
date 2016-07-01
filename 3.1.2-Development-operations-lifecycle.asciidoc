@@ -1,18 +1,16 @@
 Style guide:
 
-== Competency areas (two "==")
-=== Competency categories (three "===")
-==== Competencies (four "====")
+== Competency categories (two "==")
+=== Competencies (three "===")
 Learning objectives: plain text.
 
-== DCA-02 Development/operations lifecycle
-=== 02.01 System intent
-=== 02.02 System construction
-==== 02.02.01 Continuous integration
+== System intent
+== System construction
+=== Continuous integration
 * Branching and merging strategies
 
-=== 02.03 Release and deployment
-=== 02.04 Operations management
+== Release and deployment
+== Operations management
 * relationship to 01.05 (SRE)
 
-=== 02.05 Pipeline automation and operation
+== Pipeline automation and operation
