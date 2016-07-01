@@ -1,9 +1,9 @@
 Style guide:
 
-== Competency areas (two "==")
-=== Competency categories (three "===")
-==== Competencies (four "====")
+== Competency categories (two "==")
+=== Competencies (three "===")
 Learning objectives: plain text.
+
 
 == DCA-04 Resource and execution management
 
