@@ -1,0 +1,11 @@
+
+== DCA-05 Organization & culture
+=== 05.01 Organizational forms
+* Classical 
+* Product-centric (Spotify model)
+
+=== 05.02 Overview and importance of culture to digital organizations
+* Current research
+* Toyota Kata
+
+=== 05.03 Cultural typologies
