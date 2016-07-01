@@ -1,3 +1,9 @@
+Style guide:
+
+== Competency areas (two "==")
+=== Competency categories (three "===")
+==== Competencies (four "====")
+Learning objectives: plain text.
 
 == DCA-05 Organization & culture
 === 05.01 Organizational forms
