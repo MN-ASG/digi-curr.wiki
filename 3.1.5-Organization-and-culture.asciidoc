@@ -4,14 +4,12 @@ Style guide:
 === Competencies (three "===")
 Learning objectives: plain text.
 
-
-== DCA-05 Organization & culture
-=== 05.01 Organizational forms
+== Organizational forms
 * Classical 
 * Product-centric (Spotify model)
 
-=== 05.02 Overview and importance of culture to digital organizations
+== Overview and importance of culture to digital organizations
 * Current research
 * Toyota Kata
 
-=== 05.03 Cultural typologies
+== Cultural typologies
