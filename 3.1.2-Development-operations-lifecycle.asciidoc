@@ -1,3 +1,9 @@
+Style guide:
+
+== Competency areas (two "==")
+=== Competency categories (three "===")
+==== Competencies (four "====")
+Learning objectives: plain text.
 
 == DCA-02 Development/operations lifecycle
 === 02.01 System intent
