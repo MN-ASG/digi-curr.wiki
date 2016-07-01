@@ -4,13 +4,6 @@ Style guide:
 === Competencies (three "===")
 Learning objectives: plain text.
 
-== Finances
-
-== Skills
-* T-shaped professional
-
-== Sourcing
-
 == Timeboxed approaches
 * Scrum
 * Classical project management
@@ -23,3 +16,10 @@ Learning objectives: plain text.
 * Team level
 * Team of teams
 * Enterprise
+
+== Finances
+
+== Skills
+* T-shaped professional
+
+== Sourcing
