@@ -1,3 +1,5 @@
+These books and articles are particularly useful as background for faculty and for in-class assignment.
+
 [cols="6*", options="header"]
 |====
 |Book                                     |CA1|CA2|CA3|CA4|CA5
