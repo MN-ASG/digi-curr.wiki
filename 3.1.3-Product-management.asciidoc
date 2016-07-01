@@ -5,19 +5,22 @@ Style guide:
 ==== Competencies (four "====")
 Learning objectives: plain text.
 
-== DCA-03 Product management
-=== 03.01 Principles and theories of product management
+== Product management
+=== Principles and theories of product management
 * business school approaches
 * Product Development and Marketing Association (PDMA)
 * Lean product management
 * Lean startup
 
-=== 03.02 Digital product management
+=== Digital product management
 * Amazon influences
 
 
-=== 03.03 Product discovery
+=== Product discovery
 * User story mapping
 * Lean UX
 
-=== 03.04 Product portfolio management
+=== Product delivery
+
+=== Product portfolio management
+
