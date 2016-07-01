@@ -2,7 +2,7 @@ Style guide:
 
 == Competency categories (two "==")
 === Competencies (three "===")
-Learning objectives: plain text.
+* Learning objectives: bulleted plain text ("* " before each).
 
 == Organizational forms
 * Classical 
