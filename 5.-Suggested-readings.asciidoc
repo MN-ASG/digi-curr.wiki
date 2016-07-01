@@ -8,6 +8,7 @@ These books and articles are particularly useful as background for faculty and f
 |Limoncelli: Cloud Systems Admin                     |x  |x  |   |   |
 |Humble: Continuous Delivery                         |   |x  |   |   |
 |Ries: Lean Startup                                  |   |   |x  |   |
-|Reinertsen: Principles of Product Development Flow  |   |   |x  |   |
+|Reinertsen: Principles of Product Development Flow  |   |   |   |x  |
+|Rother: Toyota Kata                                 |   |   |   |   |x
 
 |====
