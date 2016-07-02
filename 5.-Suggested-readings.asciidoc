@@ -10,5 +10,5 @@ These books and articles are particularly useful as background for faculty and f
 |Ries: Lean Startup                                  |   |   |x  |   |
 |Reinertsen: Principles of Product Development Flow  |   |   |   |x  |
 |Rother: Toyota Kata                                 |   |   |   |   |x
-
+|Mintzberg: Thinking in Fives                        |   |   |   |   |x
 |====
