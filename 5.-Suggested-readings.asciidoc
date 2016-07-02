@@ -8,7 +8,14 @@ These books and articles are particularly useful as background for faculty and f
 |Limoncelli: Cloud Systems Admin                     |x  |x  |   |   |
 |Humble: Continuous Delivery                         |   |x  |x  |   |
 |Ries: Lean Startup                                  |   |   |x  |   |
-|Reinertsen: Principles of Product Development Flow  |   |   |   |x  |
 |Rother: Toyota Kata                                 |   |   |   |   |x
+|====
+
+These books are more in depth, primarily useful as background (perhaps excerpted readings for in-class)
+
+[cols="6*", options="header"]
+|====
+|Book                                                |CA1|CA2|CA3|CA4|CA5
+|Reinertsen: Principles of Product Development Flow  |   |   |   |x  |
 |Mintzberg: Thinking in Fives                        |   |   |   |   |x
 |====
