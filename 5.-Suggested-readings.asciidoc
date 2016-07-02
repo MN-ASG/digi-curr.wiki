@@ -16,6 +16,6 @@ These books are more in depth, primarily useful as background (perhaps excerpted
 [cols="6*", options="header"]
 |====
 |Book                                                |CA1|CA2|CA3|CA4|CA5
-|Reinertsen: Principles of Product Development Flow  |   |   |   |x  |
+|Reinertsen: Principles of Product Development Flow  |   |   |x  |x  |
 |Mintzberg: Thinking in Fives                        |   |   |   |   |x
 |====
