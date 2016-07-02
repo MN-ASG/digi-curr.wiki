@@ -1,3 +1,7 @@
+Interested contributors: 
+
+* Mary Mosman
+
 Style guide:
 
  == Competency categories (two "==")
