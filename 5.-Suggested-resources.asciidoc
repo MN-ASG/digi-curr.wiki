@@ -1,4 +1,4 @@
-These books and articles are particularly useful as background for faculty and for in-class assignment.
+These books, video, articles, and other resources are particularly useful as background for faculty and for in-class assignment.
 
 [cols="6*", options="header"]
 |====
@@ -17,7 +17,7 @@ These books and articles are particularly useful as background for faculty and f
 |Rother: Toyota Kata                                 |   |   |   |   |x
 |====
 
-These books are more in depth, primarily useful as background (perhaps excerpted readings for in-class)
+These are more in depth, primarily useful as background (perhaps excerpted readings for in-class)
 
 [cols="6*", options="header"]
 |====
