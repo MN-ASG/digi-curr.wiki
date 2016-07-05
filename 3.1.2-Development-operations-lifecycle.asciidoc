@@ -14,6 +14,7 @@ Style guide:
 * Identify the digitally-enabled aspects of daily life experiences
 * Describe the fundamental components of digital products
 * Describe the lifecycle of a digital product
+* Describe the benefits and challenges to an organization of digitalization
 
 === Requirements and related concepts
 * Identify various approaches to describing system intent (functional requirements, nonfunctional requirements)
