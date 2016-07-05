@@ -26,5 +26,5 @@ These are more in depth, primarily useful as background (perhaps excerpted readi
 |Reinertsen: Principles of Product Development Flow  |   |   |x  |x  |
 |Mintzberg: Thinking in Fives                        |   |   |   |x  |x
 |Fowler: http://refactoring.com[Refactoring]         |   |x  |   |   |
-|Hunt and Thomas: The Pragmatic Programmer           |   |x  |   |   |
+|Hunt and Thomas: https://pragprog.com/book/tpp/the-pragmatic-programmer[The Pragmatic Programmer]           |   |x  |   |   |
 |====
