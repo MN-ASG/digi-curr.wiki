@@ -7,17 +7,26 @@ Attendees
 * Patrick
 * David B
 
-proposed: 
+Minutes:
 
 * Survey
 ** Keep in SurveyMonkey?
+** Firasat has no preference on SurveyMonkey v Qualtrex
+** group decision to go w/Qualtrex in order to leverage offer of Winona IR resources
 
 * Grant paperwork
-Mary to reach to Firasat on both grant & survey, cc: Charlie, Mary L, Pat 
+** Mary to reach to Firasat on both grant & survey, cc: Charlie, Mary L, Pat 
+** He responded real time, grant is approved, paperwork still pending
 
 * more about approach & LOs
 ** If LOs are brief, factual - include answers
 ** If longer/qualitative - provide cite to where they are identified - include in references. 
+
+* Digital playbook 
+** General agreement mapping would be good
+** Platform/approach TBD (start w/Excel matrix?)
+
+* Reviewed CAs overall
 
 = 2016-06-28
 
