@@ -10,7 +10,19 @@ Style guide:
  * Learning objectives: bulleted plain text ("* " before each).
 
 == System intent
+=== Digital value
+* Identify the digitally-enabled aspects of daily life experiences
+* Describe the fundamental components of digital products
+* Describe the lifecycle of a digital product
+
+=== Requirements and related concepts
+* Identify various approaches to describing system intent (functional requirements, nonfunctional requirements)
+* Compare and contrast traditional requirements with user stories
+
+
 == System construction
+=== Programming & development
+
 === Continuous integration
 * Branching and merging strategies
 
