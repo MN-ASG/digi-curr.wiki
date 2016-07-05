@@ -5,17 +5,16 @@ Style guide:
  * Learning objectives: bulleted plain text ("* " before each).
 
 == Timeboxed approaches
-* Scrum
-* Classical project management
+* Describe origins and characteristics of classical project management
+* Describe origins and characteristics of Scrum
 
 == Continuous flow approaches
-* Kanban
+* Describe origins and characteristics of Kanban (as a software method)
 * Business process management
 
 == Execution management at various scales
-* Team level
-* Team of teams
-* Enterprise
+* Identify coping strategies as organizations scale from team to "team of teams" level
+
 
 == Finances
 
