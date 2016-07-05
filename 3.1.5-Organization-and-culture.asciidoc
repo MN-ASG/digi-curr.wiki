@@ -17,3 +17,6 @@ Style guide:
 * Toyota Kata
 
 == Cultural typologies
+* Identify the Westrum typology 
+* Describe how current research (State of DevOps) uses the Westrum typology
+* Identify the Westrum aspects correlated with higher team performance
