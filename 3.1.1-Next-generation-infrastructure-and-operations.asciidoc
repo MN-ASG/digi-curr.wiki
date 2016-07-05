@@ -77,4 +77,5 @@ Style guide:
 
 IDEA:  Check VM/cloud class learning objectives and certification objectives for additional ideas (but not to tie directly to any one)
 
-===Software-Defined Networking(?)
+=== Software-Defined Networking(?)
+* Describe network function virtualization
