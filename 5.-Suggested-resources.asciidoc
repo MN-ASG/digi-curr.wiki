@@ -3,7 +3,7 @@ These books, video, articles, and other resources are particularly useful as bac
 [cols="6*", options="header"]
 |====
 |Resource (include link)                             |CA1|CA2|CA3|CA4|CA5
-|Kim: Phoenix project                                |x  |x  |x  |x  |x
+|Kim: https://www.goodreads.com/book/show/17255186-the-phoenix-project[Phoenix project]                                                     |x  |x  |x  |x  |x
 |Morris: Infrastructure as Code                      |x  |x  |   |   |
 |Beyer & Jones, Site Reliability Engineering         |x  |   |   |   |
 |Allspaw: Web Operations                             |x  |   |   |   |
