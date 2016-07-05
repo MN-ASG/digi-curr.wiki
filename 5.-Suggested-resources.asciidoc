@@ -15,7 +15,7 @@ These books, video, articles, and other resources are particularly useful as bac
 |Gothelf: Lean UX                                    |   |   |x  |   |
 |Anderson: Kanban                                    |   |   |   |x  |
 |Rother: Toyota Kata                                 |   |   |   |   |x
-|Fowler, et al.: http://www.agilemanifesto.org[The Agile Manifesto]                 |x  |x  |   |   |
+|Beck, et al.: http://www.agilemanifesto.org[The Agile Manifesto]                 |x  |x  |   |   |
 |====
 
 These are more in depth, primarily useful as background (perhaps excerpted readings for in-class)
