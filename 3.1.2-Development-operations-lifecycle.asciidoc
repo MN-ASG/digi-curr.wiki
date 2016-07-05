@@ -1,6 +1,7 @@
 Interested contributors: 
 
 * Mary Mosman
+* Amos Olagunju
 
 Style guide:
 
