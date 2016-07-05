@@ -11,25 +11,69 @@ Style guide:
  * Learning objectives: bulleted plain text ("* " before each).
 
 ==  Virtualization
+=== Virtualization Basics
+* Explain the basic purpose of virtualization (concept, hypervisor, etc.)
+* Identify the two types of hypervisors
+* Identify current generation Type 1 and 2 hypervisors by name
+
 === Virtualization engineering
 * Design/Build a server-client network with virtual software
 * Configure network settings on virtual machine
 
 ===  Virtualization operations
-* Install Virtual software 
+* Install Type 1 and Type 2 hypervisors
+* Configure basic settings for a virtual machine (RAM, vCPU, VNIC, storage)
+* Change IP network for virtual networks
 
+=== Virtualization Security
+* Identify common built-in hypervisor-level security options (NSX, etc.)
+* Describe unique requirements of VM guests
+* Identify common add-on security (e.g. hypervisor firewall, AV, etc.)
+
+=== Virtualization Engineering
+* Design/build virtual networking infrastructure
+* Design/build high availability VM infrastructure
+* Design/bild VM storage infrastructure
 
 == Cloud
+
+=== Cloud Basics (see CSA and NIST)
+* Describe the basics characteristics of cloud services (elasticity, scalability, etc.)
+* Describe the basic service models of IAAS, PAAS, and SAAS
+* Describe the basic deployment models (public, private, community, and hybrid)
+* Identify current generation cloud providers by name
+
+=== Cloud practice
 * Set up account in a cloud
 * Install server in a cloud
 * Build a server-client network within cloud
 
-== Version Control
-* Use a version control repository to check in and check out files.
+===Version Control Basics
+* Describe the purpose of Version Control
+* Describe the basic components of a version control system
+* Describe the basic version control process
+* Describe the deployment process (Dev > QA > Production)
+* Use VC software to download a repository
+* Use VC software to upload a repository change
+* Describe security components within version control (change control, automated testing, etc.)
 
 == Software Defined Infrastructure
-* Configure a virtual machine using Infastructure as Code techniques
+
+* Identify basic components of an automation manager
+* Identify basic components of an configuration manager
+* Describe the basic automation process
+* Write a basic recipe
+* Describe the purpose and use of an API
+* Invoke a basic API call (with parameters provided)
+* Configure a virtual machine using Infrastructure as Code techniques
 ** All configurations, software installations, network settings should be defined through a configuration manager (examples: Chef, Puppet, Ansible, Salt Stack)
 ** Shell scripting is another approach, but less preferred.
 
-== Site Reliability Engineering
+
+== Containerization
+* Describe the purpose of containerization
+* Describe the basic components of a container solution
+
+IDEA:  Check VM/cloud class learning objectives and certification objectives for additional ideas (but not to tie directly to any one)
+
+===Software-Defined Networking(?)
