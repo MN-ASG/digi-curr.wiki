@@ -23,10 +23,14 @@ Style guide:
 == System construction
 === Programming & development
 
+=== Test driven development
+* Demonstrate the ability to write a test and then write code satisfying the test
+
 === Continuous integration
 * Branching and merging strategies
 
 == Release and deployment
+
 == Operations management
 * relationship to 01.05 (SRE)
 
