@@ -14,6 +14,8 @@ Style guide:
 === Digital product management
 * Amazon influences
 
+=== Product management context
+* Compare and contrast product versus project management
 
 === Product discovery
 * User story mapping
