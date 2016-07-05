@@ -8,6 +8,7 @@ These books and articles are particularly useful as background for faculty and f
 |Beyer & Jones, Site Reliability Engineering         |x  |   |   |   |
 |Allspaw: Web Operations                             |x  |   |   |   |
 |Limoncelli: Cloud Systems Admin                     |x  |x  |   |   |
+|Chacon & Straub: Pro Git                            |x  |   |   |   |
 |Patton: User Story Mapping                          |   |   |x  |   |
 |Humble: Continuous Delivery                         |   |x  |x  |   |
 |Ries: Lean Startup                                  |   |   |x  |   |
