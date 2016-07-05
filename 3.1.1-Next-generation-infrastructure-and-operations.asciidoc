@@ -3,6 +3,7 @@ Interested contributors:
 * Svetlana Gluhova
 * Justin Opatrny
 * Mary Mosman
+* Pat Paulson
 
 Style guide:
 
