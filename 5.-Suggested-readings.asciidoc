@@ -4,6 +4,8 @@ These books and articles are particularly useful as background for faculty and f
 |====
 |Book                                                |CA1|CA2|CA3|CA4|CA5
 |Kim: Phoenix project                                |x  |x  |x  |x  |x
+|Morris: Infrastructure as Code                      |   |x  |   |   |
+|Beyer & Jones, Site Reliability Engineering         |   |x  |   |   |
 |Allspaw: Web Operations                             |x  |x  |   |   |
 |Limoncelli: Cloud Systems Admin                     |x  |x  |   |   |
 |Humble: Continuous Delivery                         |   |x  |x  |   |
