@@ -1,3 +1,5 @@
+See https://github.com/MN-ASG/digi-curr 
+
 == Executive Summary
 
 (to be written last)
