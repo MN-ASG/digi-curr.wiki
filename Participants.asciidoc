@@ -25,6 +25,7 @@
 * Tom McGonagle, Cloudbees & UniOps.org
 * Heather Mickman, Target Corporation
 * Tom O'Neill, CEO, The Nerdery
+* Jeff Sussna, Author, Designing Delivery
 * Jim Sutton, NetObjectives
 * David Yates, Bentley University & UniOps.org
 
