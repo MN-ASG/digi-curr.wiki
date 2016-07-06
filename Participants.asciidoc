@@ -23,6 +23,7 @@
 * Gene Kim, Author, The Phoenix Project
 * David Levitt, Metropolitan State University
 * Tom McGonagle, Cloudbees & UniOps.org
+* Heather Mickman, Target Corporation
 * Tom O'Neill, CEO, The Nerdery
 * Jim Sutton, NetObjectives
 * David Yates, Bentley University & UniOps.org
