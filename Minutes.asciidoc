@@ -1,6 +1,7 @@
 = 2016-07-12
 
 Attendees
+
 * Charlie B
 * Svetlana
 * Mary M
