@@ -4,6 +4,10 @@ Style guide:
  === Competencies (three "===")
  * Learning objectives: bulleted plain text ("* " before each).
 
+Interested contributors: 
+
+* Charles Betz
+
 == Timeboxed approaches
 * Describe origins and characteristics of classical project management
 * Describe origins and characteristics of Scrum
