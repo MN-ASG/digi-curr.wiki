@@ -24,9 +24,14 @@ Style guide:
 === Product delivery
 
 === Product portfolio management
-•	Avoiding traditional model's overdeployment of people
-•	Alternate Agile project metrics fed up to Governance
-•	Epics and Portfolio Kambans
-*       Visions & Roadmaps
+
+Avoiding traditional model's overdeployment of people
+
+Alternate Agile project metrics fed up to Governance
+
+Epics and Portfolio Kambans
+
+Visions & Roadmaps
+
 
 === Product management and business architecture
