@@ -4,6 +4,11 @@ Style guide:
  === Competencies (three "===")
  * Learning objectives: bulleted plain text ("* " before each).
 
+Interested contributors: 
+
+* Charles Betz
+* David Bahn
+
 == Product management
 === Principles and theories of product management
 * business school approaches
