@@ -13,6 +13,7 @@ These books, video, articles, and other resources are particularly useful as bac
 |Humble: Continuous Delivery                         |   |x  |x  |   |
 |Ries: Lean Startup                                  |   |   |x  |   |
 |Gothelf: Lean UX                                    |   |   |x  |   |
+|Hussman (DevJam): http://devjam.com/cutting-an-agile-groove/[Videos on Lean UX & Agile Product Design]                 |   |   |x  |   |
 |Anderson: Kanban                                    |   |   |   |x  |
 |Rother: Toyota Kata                                 |   |   |   |   |x
 |Beck, et al.: http://www.agilemanifesto.org[The Agile Manifesto]                 |x  |x  |   |   |
