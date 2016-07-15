@@ -19,6 +19,7 @@
 === Advisory group
 * Aric Aune, Target Corporation & University of St. Thomas
 * Jason Baker, University of St. Thomas
+* Murray Cantor, Aptage
 * Andrew Chapman, Waiariki Polytechnic, New Zealand
 * Gene Kim, Author, The Phoenix Project
 * David Levitt, Metropolitan State University
