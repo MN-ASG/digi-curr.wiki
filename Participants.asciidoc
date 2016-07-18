@@ -17,6 +17,7 @@
 * Halbana Tarmizi, Bemidji State University
 
 === Advisory group
+* Bob Anderson, Amazon
 * Aric Aune, Target Corporation & University of St. Thomas
 * Jason Baker, University of St. Thomas
 * Murray Cantor, Aptage
