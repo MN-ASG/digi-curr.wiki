@@ -50,6 +50,13 @@ lifecycle time of an idea
 * User story mapping
 * Lean UX
 
+Triad: 
+Business person - is it valuable?
+UX - interaction designer - human factors - is it usable? 
+Tech - is it feasible?
+
+specified by New New Product Development Game
+
 === Product validation
 
 === Product delivery
