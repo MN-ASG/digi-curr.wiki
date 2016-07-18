@@ -38,6 +38,8 @@ How do I start to build something quickly for learning
 
 lifecycle time of an idea
 
+Cultural factors - shared vision
+
 == Product management context
 * Compare and contrast product versus project management
 
