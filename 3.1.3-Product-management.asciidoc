@@ -6,6 +6,7 @@ Style guide:
 
 Interested contributors: 
 
+* Aric Aune
 * Charles Betz
 * David Bahn
 
@@ -13,7 +14,31 @@ Interested contributors:
 * business school approaches
 * Product Development and Marketing Association (PDMA)
 * Lean product management
-* Lean startup
+* Lean startup - relevant in a new space
+
+Discovery/validation
+
+Lean startup in enterprise - I believe I have found a problem/unmet need
+
+come up with some ideas to test 
+
+Learning by interacting 
+
+Different techniques - 
+
+market research
+interviews
+
+How people have gone and validated things
+
+Determine if there is a desire...
+
+How do I start to build something quickly for learning
+
+lifecycle time of an idea
+
+
+
 
 == Digital product management
 * Amazon influences
