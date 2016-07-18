@@ -40,6 +40,8 @@ lifecycle time of an idea
 == Product management context
 * Compare and contrast product versus project management
 
+* the compulsion to manage variation... as destructive
+
 === Digital product management
 * Amazon influences
 
