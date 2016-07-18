@@ -50,6 +50,14 @@ lifecycle time of an idea
 ** UX - interaction designer - human factors - is it usable? 
 ** Tech - is it feasible?
 
+Dual track - Discovery & delivery at the same time
+
+Real goal: not deliver things that people don't use
+
+Slinky/Caterpillar - Patton picture
+
+The team is all learning together - 
+
 === Idea generation (discovery)
 * Product/market fit (does anybody care)
 * User story mapping
