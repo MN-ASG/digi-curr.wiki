@@ -9,26 +9,25 @@ Interested contributors:
 * Charles Betz
 * David Bahn
 
-== Product management
-=== Principles and theories of product management
+== Principles and theories of product management
 * business school approaches
 * Product Development and Marketing Association (PDMA)
 * Lean product management
 * Lean startup
 
-=== Digital product management
+== Digital product management
 * Amazon influences
 
-=== Product management context
+== Product management context
 * Compare and contrast product versus project management
 
-=== Product discovery
+== Product discovery
 * User story mapping
 * Lean UX
 
-=== Product delivery
+== Product delivery
 
-=== Product portfolio management
+== Product portfolio management
 
 Avoiding traditional model's overdeployment of people
 
@@ -39,4 +38,4 @@ Epics and Portfolio Kambans
 Visions & Roadmaps
 
 
-=== Product management and business architecture
+== Product management and business architecture
