@@ -37,20 +37,22 @@ How do I start to build something quickly for learning
 
 lifecycle time of an idea
 
-
-
-
-== Digital product management
-* Amazon influences
-
 == Product management context
 * Compare and contrast product versus project management
 
-== Product discovery
+=== Digital product management
+* Amazon influences
+
+== Product lifecycle
+
+=== Idea generation (discovery)
+* Product/market fit (does anybody care)
 * User story mapping
 * Lean UX
 
-== Product delivery
+=== Product validation
+
+=== Product delivery
 
 == Product portfolio management
 
@@ -63,4 +65,4 @@ Epics and Portfolio Kambans
 Visions & Roadmaps
 
 
-== Product management and business architecture
+=== Product management and business architecture
