@@ -45,15 +45,17 @@ lifecycle time of an idea
 
 == Product lifecycle
 
+* Triad concept
+** Business person - is it valuable?
+** UX - interaction designer - human factors - is it usable? 
+** Tech - is it feasible?
+
 === Idea generation (discovery)
 * Product/market fit (does anybody care)
 * User story mapping
 * Lean UX
 
-Triad: 
-Business person - is it valuable?
-UX - interaction designer - human factors - is it usable? 
-Tech - is it feasible?
+
 
 specified by New New Product Development Game
 
