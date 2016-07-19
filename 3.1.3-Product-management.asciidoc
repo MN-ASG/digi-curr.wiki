@@ -24,7 +24,7 @@ Interested contributors:
 ** Economic foundation
 ** Fast feedback
 ** Managing queues
-** Limiting work in process
+** Limiting invisible work in process
 * Describe concepts of Lean startup (Eric Ries)
 * Define and distinguish lean production from lean product development
 
