@@ -21,12 +21,13 @@ Interested contributors:
 * Describe the principles and practices of Scrum at an overview level
 * Describe the current scope, role, and importance of Scrum as a widely adopted development methodology.
 
-=== Lean product management
+=== Understanding Lean product management
 * Describe thought and influence of Donald Reinertsen
 * Describe concepts of Lean startup (Eric Ries)
 
-=== Digital product management
-* Outline key historical points and principles of Silicon Valley startup economy
+=== Understanding digital product management
+* Outline key historical points and principles of Silicon Valley startup economy (Google, Facebook, Apple, etc)
+* Describe the "consumerization" of digital products and how this is different from "back-office" industrial IT.
 * Characterize importance of Amazon's digital productization mandate
 * Compare and contrast digital product management and traditional enterprise IT project management
 
