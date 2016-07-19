@@ -67,11 +67,10 @@ _from memory, need to review w/respect to Scrum guidance_
 ** User story mapping
 
 === Validating product ideas
-
-* Describe Reinertsen's view of product development as information creation
+* List, describe, and compare and contrast various methods & techniques for validating product ideas
 * Describe the importance of fast feedback in product development
 * Identify traditional management practices that inhibit fast feedback, and the business risk they represent
-* List, describe, and compare and contrast various methods & techniques for validating product ideas
+* Describe Reinertsen's view of product development as information creation
 
 === Delivering products
 * Interface with DevOps team
