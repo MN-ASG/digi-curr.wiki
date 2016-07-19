@@ -43,6 +43,14 @@ The next section discusses these areas in general, and is followed by the fully 
 * Strictly speaking in traditional curricula, Product Management is found in business school programs, sometimes as part of Marketing departments. This disciplinary isolation is exactly analogous to the notorious "business/IT” divide. The requirement for fast product feedback is resulting in the breaking down of this barrier in modern digital organizations. The implications  for traditional curricula boundaries we believe are critical. 
 ** The topic of design thinking may have reached a tipping point for inclusion into curricula
 
+Dual track - Discovery & delivery at the same time
+
+Real goal: not deliver things that people don't use
+
+Slinky/Caterpillar - Patton picture
+
+The team is all learning together - 
+
 === Resource & execution
 * Project management has long been the reigning delivery paradigm, and is entrenched in computing curricula guidance and industry frameworks. However, an industry movement away from project management and towards product-centric teams continues to progress. 
 * More attention is needed to questions of demand and work management in the context of complex, stressed digital organizations (e.g. applied queuing theory)
