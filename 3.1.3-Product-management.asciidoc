@@ -16,15 +16,14 @@ Interested contributors:
 * Identify Product Development and Marketing Association (PDMA) as professional organization
 
 === Identifying the role of Scrum and the "product owner"
-* Describe historical significance of Harvard Business Review article by Takeuchi and Nonaka, "The New New Product Game"
-* Describe the role of Sutherland and Schwaber in originating Scrum
 * Describe the principles and practices of Scrum at an overview level
 * Describe the current scope, role, and importance of Scrum as a widely adopted development methodology.
+* Describe the role of Sutherland and Schwaber in originating Scrum
 
 === Understanding Lean product management
-* Define and distinguish lean production from lean product development
 * Describe thought and influence of Donald Reinertsen
 * Describe concepts of Lean startup (Eric Ries)
+* Define and distinguish lean production from lean product development
 
 === Understanding digital product management
 * Outline key historical points and principles of Silicon Valley startup economy (Google, Facebook, Apple, etc)
