@@ -17,6 +17,11 @@ Style guide:
 * Identify the two types of hypervisors
 * Identify current generation Type 1 and 2 hypervisors by name
 
+===  Virtualization operations
+* Install Type 1 and Type 2 hypervisors
+* Configure basic settings for a virtual machine (RAM, vCPU, VNIC, storage)
+* Change IP network for virtual networks
+
 === Virtualization engineering
 * Install, manage, clone and destroy a virtual machine.  
 * Design/Build a server-client network with virtual software
@@ -24,11 +29,6 @@ Style guide:
 * Design/build virtual networking infrastructure
 * Design/build high availability VM infrastructure
 * Design/bild VM storage infrastructure
-
-===  Virtualization operations
-* Install Type 1 and Type 2 hypervisors
-* Configure basic settings for a virtual machine (RAM, vCPU, VNIC, storage)
-* Change IP network for virtual networks
 
 === Virtualization Security
 * Identify common built-in hypervisor-level security options (NSX, etc.)
@@ -75,7 +75,10 @@ Style guide:
 
 == Containerization
 * Describe the purpose of containerization
+* Describe the differences between containers and virtual machines
+* Describe the benefits of using containers versus virtual machines
 * Describe the basic components of a container solution
+* Install, configure, manage and destroy LXC Linux container
 
 IDEA:  Check VM/cloud class learning objectives and certification objectives for additional ideas (but not to tie directly to any one)
 
