@@ -16,6 +16,7 @@ Interested contributors:
 
 === Scrum and the "product owner"
 * Nonaka and "The New New Product Game"
+* Origins, principles, and importance of Scrum
 
 === Lean product management
 * Donald Reinertsen
