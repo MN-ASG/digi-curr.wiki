@@ -39,9 +39,7 @@ Interested contributors:
 * Team member
 
 
-
-
-== Product lifecycle
+== Managing the product lifecycle
 
 === Idea generation (discovery)
 * Product/market fit (does anybody care)
