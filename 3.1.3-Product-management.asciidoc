@@ -56,7 +56,7 @@ _from memory, need to review w/respect to Scrum guidance_
 
 == Managing the product lifecycle
 
-=== Idea generation (discovery)
+=== Discovering ideas
 * Product/market fit (does anybody care)
 * User story mapping
 * Lean UX
@@ -64,12 +64,12 @@ _from memory, need to review w/respect to Scrum guidance_
 * Market research
 * Interviews
 
-=== Product validation
+=== Validating product ideas
 * Product development as information creation
 * Importance of fast feedback
 * Methods & techniques
 
-=== Product delivery
+=== Delivering products
 * Interface with DevOps team
 * Importance of keeping all perspectives engaged
 
