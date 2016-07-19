@@ -10,21 +10,22 @@ Interested contributors:
 * Charles Betz
 * David Bahn
 
-== Identifying and understanding current influences on digital product management
-=== Marketing and brand management (business school curriculum)
-* Product Development and Marketing Association (PDMA)
+== Identifying and understanding origins and influences digital product management
+=== Understanding role of marketing and brand management 
+* Identify Product Development and Marketing Association (PDMA) as professional organization
 
-=== Scrum and the "product owner"
+=== Identifying the role of Scrum and the "product owner"
 * Nonaka and "The New New Product Game"
 * Sutherland, Schwaber: Origins, principles, and importance of Scrum (overview)
 
 === Lean product management
-* Donald Reinertsen
-* Lean startup (Eric Ries)
+* Describe thought and influence of Donald Reinertsen
+* Describe concepts of Lean startup (Eric Ries)
 
 === Digital product management
-* Silicon Valley startups
-* Amazon productization mandate
+* Outline key historical points and principles of Silicon Valley startup economy
+* Characterize importance of Amazon's digital productization mandate
+* Compare and contrast to traditional enterprise IT project management
 
 == Organizing and managing the product team
 
@@ -38,6 +39,7 @@ Interested contributors:
 * Scrum master
 * Team member
 
+(see also sections 3.1.4, 3.15)
 
 == Managing the product lifecycle
 
