@@ -10,7 +10,7 @@ Interested contributors:
 * Charles Betz
 * David Bahn
 
-== Current influences on product management
+== Identifying and understanding current influences on digital product management
 === Marketing and brand management (business school curriculum)
 * Product Development and Marketing Association (PDMA)
 
