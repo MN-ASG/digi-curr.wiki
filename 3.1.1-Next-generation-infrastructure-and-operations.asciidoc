@@ -18,8 +18,12 @@ Style guide:
 * Identify current generation Type 1 and 2 hypervisors by name
 
 === Virtualization engineering
+* Install, manage, clone and destroy a virtual machine.  
 * Design/Build a server-client network with virtual software
 * Configure network settings on virtual machine
+* Design/build virtual networking infrastructure
+* Design/build high availability VM infrastructure
+* Design/bild VM storage infrastructure
 
 ===  Virtualization operations
 * Install Type 1 and Type 2 hypervisors
@@ -31,18 +35,15 @@ Style guide:
 * Describe unique requirements of VM guests
 * Identify common add-on security (e.g. hypervisor firewall, AV, etc.)
 
-=== Virtualization Engineering
-* Design/build virtual networking infrastructure
-* Design/build high availability VM infrastructure
-* Design/bild VM storage infrastructure
-
 == Cloud
 
 === Cloud Basics (see CSA and NIST)
+* Explain the basic purpose of the cloud.
 * Describe the basics characteristics of cloud services (elasticity, scalability, etc.)
 * Describe the basic service models of IAAS, PAAS, and SAAS
 * Describe the basic deployment models (public, private, community, and hybrid)
 * Identify current generation cloud providers by name
+* Describe how virtualization is being used  in the cloud 
 
 === Cloud practice
 * Set up account in a cloud
