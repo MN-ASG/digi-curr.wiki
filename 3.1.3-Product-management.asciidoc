@@ -92,10 +92,11 @@ _from memory, need to review w/respect to Scrum guidance_
 
 === Developing large scale product strategy
 * Describe origins and use of concept of "epics"
+* Define and distinguish "features" from "components" in the Spotify terminology
 * Demonstrate familiarity with principles and practices of business architecture
 * Discuss the relationship of strategic planning to Lean Startup learning cycle
 
 === Managing Lean product development in the enterprise
 * Identify concerns of multi-product portfolios
 * Describe the spectrum of organizational forms from functional to product-centric, and their advantages and disadvantages
-* Identify potential and issues of service re-use in the enterprise context
+* Identify potential and issues of service re-use in the enterprise product portfolio. 
