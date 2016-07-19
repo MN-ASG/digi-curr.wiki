@@ -38,13 +38,7 @@ Interested contributors:
 * Scrum master
 * Team member
 
-Dual track - Discovery & delivery at the same time
 
-Real goal: not deliver things that people don't use
-
-Slinky/Caterpillar - Patton picture
-
-The team is all learning together - 
 
 
 == Product lifecycle
