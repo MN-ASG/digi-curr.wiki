@@ -12,11 +12,14 @@ Interested contributors:
 
 == Identifying and understanding origins and influences digital product management
 === Understanding role of marketing and brand management 
+* Identify key concerns of traditional marketing, brand, and product management 
 * Identify Product Development and Marketing Association (PDMA) as professional organization
 
 === Identifying the role of Scrum and the "product owner"
-* Nonaka and "The New New Product Game"
-* Sutherland, Schwaber: Origins, principles, and importance of Scrum (overview)
+* Describe historical significance of Harvard Business Review article by Takeuchi and Nonaka, "The New New Product Game"
+* Describe the role of Sutherland and Schwaber in originating Scrum
+* Describe the principles and practices of Scrum at an overview level
+* Describe the current scope, role, and importance of Scrum as a widely adopted development methodology.
 
 === Lean product management
 * Describe thought and influence of Donald Reinertsen
@@ -25,11 +28,11 @@ Interested contributors:
 === Digital product management
 * Outline key historical points and principles of Silicon Valley startup economy
 * Characterize importance of Amazon's digital productization mandate
-* Compare and contrast to traditional enterprise IT project management
+* Compare and contrast digital product management and traditional enterprise IT project management
 
 == Organizing and managing the product team
 
-=== Triad concept
+=== Employing the "triad concept"
 * Business person - is it valuable?
 * UX - interaction designer - human factors - is it usable? 
 * Tech - is it feasible?
