@@ -20,7 +20,11 @@ Interested contributors:
 * Describe the current scope, role, and importance of Scrum as a widely adopted development methodology.
 
 === Understanding Lean product management
-* Describe thought and influence of Donald Reinertsen
+* Describe Reinertsen's concepts/concerns of Lean product management
+** Economic foundation
+** Fast feedback
+** Managing queues
+** Limiting work in process
 * Describe concepts of Lean startup (Eric Ries)
 * Define and distinguish lean production from lean product development
 
