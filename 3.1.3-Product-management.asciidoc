@@ -16,7 +16,7 @@ Interested contributors:
 
 === Scrum and the "product owner"
 * Nonaka and "The New New Product Game"
-* Origins, principles, and importance of Scrum
+* Sutherland, Schwaber: Origins, principles, and importance of Scrum (overview)
 
 === Lean product management
 * Donald Reinertsen
@@ -26,25 +26,17 @@ Interested contributors:
 * Silicon Valley startups
 * Amazon productization mandate
 
-== Product lifecycle
-
-=== Idea generation (discovery)
-* Product/market fit (does anybody care)
-* User story mapping
-* Lean UX
-* Business model canvas
-
-=== Product validation
-
-=== Product delivery
-comfort level ... interface w/DevOps - risk of leaving UX folks out?
-
 == Organizing and managing the product team
 
 === Triad concept
 * Business person - is it valuable?
 * UX - interaction designer - human factors - is it usable? 
 * Tech - is it feasible?
+
+=== Scrum practices
+* Product owner
+* Scrum master
+* Team member
 
 Dual track - Discovery & delivery at the same time
 
@@ -55,34 +47,42 @@ Slinky/Caterpillar - Patton picture
 The team is all learning together - 
 
 
+== Product lifecycle
+
+=== Idea generation (discovery)
+* Product/market fit (does anybody care)
+* User story mapping
+* Lean UX
+* Business model canvas
+* Market research
+* Interviews
+
+=== Product validation
+* Product development as information creation
+* Importance of fast feedback
+* Methods & techniques
+
+=== Product delivery
+* Interface with DevOps team
+* Importance of keeping all perspectives engaged
+
 == Product portfolio management
 
-Avoiding traditional model's overdeployment of people
+=== Managing the investment decision
+
+=== Concept of "epics"
+ 
+=== Product management and business architecture
+
+=== Lean product management in the enterprise
+
 
 Alternate Agile project metrics fed up to Governance
 
-Epics and Portfolio Kanbans
-
-Visions & Roadmaps
+Avoiding traditional model's overdeployment of people
 
 
-=== Product management and business architecture
 * History of Training within Industry and subsequent influence on Lean - move to 4 or 5
-
-Discovery/validation
-
-Lean startup in enterprise - I believe I have found a problem/unmet need
-
-come up with some ideas to test 
-
-Learning by interacting 
-
-Different techniques - 
-
-market research
-interviews
-
-How people have gone and validated things
 
 Determine if there is a desire...
 
