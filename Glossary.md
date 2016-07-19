@@ -1,1 +1,1 @@
-Disclaimer: Terminology is fast-moving; these definitions are presented for guidance for this project but are not intended as normative.
+Disclaimer: Terminology is fast-moving; these definitions are presented for guidance for this project but are not intended as all-inclusive or authoritative.
