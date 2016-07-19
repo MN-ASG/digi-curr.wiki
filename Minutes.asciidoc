@@ -8,14 +8,36 @@
 * Mary Mosman
 * Grant Spencer
 * Amos
+* Firasat
+* Justin
 
-Agenda: 
+=== Agenda: 
 
 * Update on survey
 * Talks & papers?
 * Schedule for August (AMOS)
 ** Classes begin M Aug 22nd
+** In person meetings - Firasat - breakfast mtgs
 * Product mgmt section as template
+* Hands-labs 
+
+=== Minutes
+
+* Update on survey
+Pat: Eri is down in Austin @ TOGAF, probably not moving forward until next week - 
+Firasat: how to roll out? 
+Pat: once in Q, can roll out
+Charlie: snowball sample, ask advisory group to send to contacts
+Firasat: Incentivize? - will share analysis 
+Consensus: do it unless Eri advises otherwise. 
+How to prevent duplicates - mechanism to do so? - check w/Eri
+
+* Talks & papers?
+* Schedule for August (AMOS)
+** Classes begin M Aug 22nd
+** In person meetings - Firasat - breakfast mtgs
+* Product mgmt section as template
+* Hands-labs 
 
 = 2016-07-12
 
