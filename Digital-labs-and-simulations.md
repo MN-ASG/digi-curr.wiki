@@ -1,0 +1,1 @@
+This page is a placeholder for initial conceptual vision for hands on full-stack, full-lifecycle labs
