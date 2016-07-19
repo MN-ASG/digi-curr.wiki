@@ -38,10 +38,19 @@ Interested contributors:
 * UX - interaction designer - human factors - is it usable? 
 * Tech - is it feasible?
 
-=== Scrum practices
-* Product owner
-* Scrum master
-* Team member
+=== Employing scrum roles and practices
+* Demonstrate familiarity with Scrum role, including 
+** Product owner
+** Scrum master
+** Team member
+
+* Demonstrate in a classroom team setting the ability to undertake typical Scrum activities, including:
+** Standups
+** Actual design & development work
+** Retrospectives
+** Demonstrations
+
+_from memory, need to review w/respect to Scrum guidance_
 
 (see also sections 3.1.4, 3.15)
 
