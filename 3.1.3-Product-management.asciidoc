@@ -22,6 +22,7 @@ Interested contributors:
 * Describe the current scope, role, and importance of Scrum as a widely adopted development methodology.
 
 === Understanding Lean product management
+* Define and distinguish lean production from lean product development
 * Describe thought and influence of Donald Reinertsen
 * Describe concepts of Lean startup (Eric Ries)
 
@@ -76,6 +77,9 @@ _from memory, need to review w/respect to Scrum guidance_
 === Delivering products
 * Interface with DevOps team
 * Importance of keeping all perspectives engaged
+* Describe microservices as one approach to delivering products
+* Implement a simple microservice-based product, driven by product lifecycle practices
+* Demonstrate importance of fast feedback for product development, in a lab simulated setting
 
 == Product portfolio management
 
@@ -91,6 +95,9 @@ _from memory, need to review w/respect to Scrum guidance_
 === Developing large scale product strategy
 * Describe origins and use of concept of "epics"
 * Demonstrate familiarity with principles and practices of business architecture
+* Discuss the relationship of strategic planning to Lean Startup learning cycle
 
-=== Lean product management in the enterprise
-
+=== Managing Lean product development in the enterprise
+* Identify concerns of multi-product portfolios
+* Describe the spectrum of organizational forms from functional to product-centric, and their advantages and disadvantages
+* Identify potential and issues of service re-use in the enterprise context
