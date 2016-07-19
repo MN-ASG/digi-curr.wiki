@@ -18,7 +18,6 @@ Interested contributors:
 === Identifying the role of Scrum and the "product owner"
 * Describe the principles and practices of Scrum at an overview level
 * Describe the current scope, role, and importance of Scrum as a widely adopted development methodology.
-* Describe the role of Sutherland and Schwaber in originating Scrum
 
 === Understanding Lean product management
 * Describe thought and influence of Donald Reinertsen
