@@ -11,11 +11,11 @@ Interested contributors:
 * David Bahn
 
 == Principles and theories of product management
-* business school approaches
+=== Marketing and brand management (business school curriculum)
 * Product Development and Marketing Association (PDMA)
-* Lean product management
-* Lean startup - relevant in a new space
-* History of Training within Industry and subsequent influence on Lean
+=== Lean product management
+* Donald Reinertsen
+* Lean startup (Eric Ries)
 
 Discovery/validation
 
@@ -91,3 +91,4 @@ Visions & Roadmaps
 
 
 === Product management and business architecture
+* History of Training within Industry and subsequent influence on Lean - move to 4 or 5
