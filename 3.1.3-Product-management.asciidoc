@@ -94,6 +94,8 @@ _from memory, need to review w/respect to Scrum guidance_
 ** Beliefs
 ** Bets
 
+_Demonstrate_ is problematic - Charlie to work w/Amos
+
 === Developing large scale product strategy
 * Describe origins and use of concept of "epics"
 * Define and distinguish "features" from "components" in the Spotify terminology
