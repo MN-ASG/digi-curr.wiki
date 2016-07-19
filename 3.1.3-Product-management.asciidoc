@@ -10,7 +10,7 @@ Interested contributors:
 * Charles Betz
 * David Bahn
 
-== Identifying and understanding origins and influences digital product management
+== Understanding digital product management origins and influences
 === Understanding role of marketing and brand management 
 * Identify key concerns of traditional marketing, brand, and product management 
 * Identify Product Development and Marketing Association (PDMA) as professional organization
