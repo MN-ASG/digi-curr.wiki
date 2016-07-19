@@ -33,9 +33,10 @@ Interested contributors:
 == Organizing and managing the product team
 
 === Employing the "triad concept"
-* Business person - is it valuable?
-* UX - interaction designer - human factors - is it usable? 
-* Tech - is it feasible?
+* Identify the role of "business person,", e.g., who ask, "is it valuable?"
+* Identify the role of "UX specialist or interaction designer,", e.g., who ask, "is it usable?"
+* Identify the role of "technologist,", e.g., who asks, "is it feasible?"
+* Analyze the relationships of these three roles and potential issues in those relationships.
 
 === Employing scrum roles and practices
 * Demonstrate familiarity with Scrum role, including 
