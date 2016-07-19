@@ -1,3 +1,22 @@
+= 2016-07-19
+* Charlie B
+* Svetlana Gluhova
+* Halbana 
+* Pat Paulson
+* David Yates
+* Heather M
+* Mary Mosman
+* Grant Spencer
+* Amos
+
+Agenda: 
+
+* Update on survey
+* Talks & papers?
+* Schedule for August (AMOS)
+** Classes begin M Aug 22nd
+* Product mgmt section as template
+
 = 2016-07-12
 
 Attendees
