@@ -10,6 +10,7 @@
 * Amos
 * Firasat
 * Justin
+* Mary Lebens
 
 === Agenda: 
 
@@ -32,10 +33,20 @@ Firasat: Incentivize? - will share analysis
 Consensus: do it unless Eri advises otherwise. 
 How to prevent duplicates - mechanism to do so? - check w/Eri
 
-* Talks & papers?
+* Talks & papers
+** March international conference - March/April in Orlando - Amos to send pointer
+
 * Schedule for August (AMOS)
 ** Classes begin M Aug 22nd
 ** In person meetings - Firasat - breakfast mtgs
+
+** 3 hour lunch meeting in early August - Friday 10-1  7/29
+** 3 hour lunch meeting in early August - Friday 10-1  8/5 
+** 3 hour lunch meeting in early August - Friday 10-1  8/12
+** 3 hour closing in early Sep - Friday 10-1  9/9
+
+Charlie to organize Doodle, work w/Firasat & Mary on alternatives. 
+
 * Product mgmt section as template
 * Hands-labs 
 
