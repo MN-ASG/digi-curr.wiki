@@ -48,6 +48,9 @@ How to prevent duplicates - mechanism to do so? - check w/Eri
 Charlie to organize Doodle, work w/Firasat & Mary on alternatives. 
 
 * Product mgmt section as template
+
+Need to incorporate digital definition from CB's white paper
+
 * Hands-labs 
 
 = 2016-07-12
