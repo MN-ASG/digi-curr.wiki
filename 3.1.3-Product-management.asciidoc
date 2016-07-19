@@ -57,12 +57,12 @@ _from memory, need to review w/respect to Scrum guidance_
 == Managing the product lifecycle
 
 === Discovering ideas
-* Product/market fit (does anybody care)
-* User story mapping
-* Lean UX
-* Business model canvas
-* Market research
-* Interviews
+* Describe concept of product/market fit (does anybody care)
+* Recognize and identify appropriate uses for user story mapping
+* Describe key principles of Lean UX
+* Recognize and identify appropriate uses for business model canvas
+* Describe the basic practices of market research
+* Describe importance and approach of interviews in product discovery
 
 === Validating product ideas
 * Product development as information creation
