@@ -10,12 +10,63 @@ Interested contributors:
 * Charles Betz
 * David Bahn
 
-== Principles and theories of product management
+== Current influences on product management
 === Marketing and brand management (business school curriculum)
 * Product Development and Marketing Association (PDMA)
+
+=== Scrum and the "product owner"
+* Nonaka and "The New New Product Game"
+
 === Lean product management
 * Donald Reinertsen
 * Lean startup (Eric Ries)
+
+=== Digital product management
+* Silicon Valley startups
+* Amazon productization mandate
+
+== Product lifecycle
+
+=== Idea generation (discovery)
+* Product/market fit (does anybody care)
+* User story mapping
+* Lean UX
+* Business model canvas
+
+=== Product validation
+
+=== Product delivery
+comfort level ... interface w/DevOps - risk of leaving UX folks out?
+
+== Organizing and managing the product team
+
+=== Triad concept
+* Business person - is it valuable?
+* UX - interaction designer - human factors - is it usable? 
+* Tech - is it feasible?
+
+Dual track - Discovery & delivery at the same time
+
+Real goal: not deliver things that people don't use
+
+Slinky/Caterpillar - Patton picture
+
+The team is all learning together - 
+
+
+== Product portfolio management
+
+Avoiding traditional model's overdeployment of people
+
+Alternate Agile project metrics fed up to Governance
+
+Epics and Portfolio Kanbans
+
+Visions & Roadmaps
+
+
+=== Product management and business architecture
+* History of Training within Industry and subsequent influence on Lean - move to 4 or 5
 
 Discovery/validation
 
@@ -40,55 +91,9 @@ lifecycle time of an idea
 
 Cultural factors - shared vision
 
+
 == Product management context
+
 * Compare and contrast product versus project management
 
 * the compulsion to manage variation... as destructive
-
-=== Digital product management
-* Amazon influences
-
-== Product lifecycle
-
-* Triad concept
-** Business person - is it valuable?
-** UX - interaction designer - human factors - is it usable? 
-** Tech - is it feasible?
-
-Dual track - Discovery & delivery at the same time
-
-Real goal: not deliver things that people don't use
-
-Slinky/Caterpillar - Patton picture
-
-The team is all learning together - 
-
-=== Idea generation (discovery)
-* Product/market fit (does anybody care)
-* User story mapping
-* Lean UX
-
-
-
-specified by New New Product Development Game
-
-=== Product validation
-
-=== Product delivery
-comfort level ... interface w/DevOps - risk of leaving UX folks out?
-
-
-
-== Product portfolio management
-
-Avoiding traditional model's overdeployment of people
-
-Alternate Agile project metrics fed up to Governance
-
-Epics and Portfolio Kambans
-
-Visions & Roadmaps
-
-
-=== Product management and business architecture
-* History of Training within Industry and subsequent influence on Lean - move to 4 or 5
