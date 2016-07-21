@@ -84,3 +84,6 @@ IDEA:  Check VM/cloud class learning objectives and certification objectives for
 
 === Software-Defined Networking(?)
 * Describe network function virtualization
+
+
+ cbetz suggestion: feedback & control theory, e.g. http://shop.oreilly.com/product/0636920028970.do - increasing attention to this topic in SRE
