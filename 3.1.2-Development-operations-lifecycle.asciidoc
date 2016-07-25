@@ -11,6 +11,7 @@ Style guide:
 
 == System intent
 * Implement DevOps processes, systems and functions to build, test and deploy software updates into a live environment and in line with organizational standards.
+
 === Digital value
 * Identify the digitally-enabled aspects of daily life experiences
 * Describe the fundamental components of digital products
