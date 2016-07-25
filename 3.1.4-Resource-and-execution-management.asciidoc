@@ -9,8 +9,10 @@ Interested contributors:
 * Charles Betz
 
  concern that the name of this section is not as accessible as it needs to be
+ "new delivery approaches"?
 
 == Project management
+=== 
 * Describe origins and characteristics of classical project management
 * Describe origins and characteristics of Scrum
 
