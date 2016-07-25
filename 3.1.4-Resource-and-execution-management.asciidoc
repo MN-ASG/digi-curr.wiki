@@ -8,9 +8,13 @@ Interested contributors:
 
 * Charles Betz
 
-== Timeboxed approaches
+ concern that the name of this section is not as accessible as it needs to be
+
+== Project management
 * Describe origins and characteristics of classical project management
 * Describe origins and characteristics of Scrum
+
+== Product management as an execution approach
 
 == Continuous flow approaches
 * Describe origins and characteristics of Kanban (as a software method)
