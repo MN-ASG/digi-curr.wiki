@@ -10,6 +10,7 @@ Style guide:
  * Learning objectives: bulleted plain text ("* " before each).
 
 == System intent
+* Implement DevOps processes, systems and functions to build, test and deploy software updates into a live environment and in line with organizational standards.
 === Digital value
 * Identify the digitally-enabled aspects of daily life experiences
 * Describe the fundamental components of digital products
@@ -17,22 +18,45 @@ Style guide:
 * Describe the benefits and challenges to an organization of digitalization
 
 === Requirements and related concepts
-* Identify various approaches to describing system intent (functional requirements, nonfunctional requirements)
+* Identify and describe the various system intents (functional  and nonfunctional requirements)
+* Identify and resolve issues with middleware and database systems in a timely manner, escalating serious issues to relevant specialists
+* Use user stories and experiences to construct effective system requirements 
+
 * Compare and contrast traditional requirements with user stories
 
 
 == System construction
+* Design the system with interfaces to facilitate alternative user inputs, data storage, outputs and processing requirements
+* Upgrade databases for DevOps projects in line with organizational requirements
+* Apply DevOps tools for continuous software integration and code management, using the specified version and source control systems
+* Construct improved digital services and products in collaboration with a multi-disciplinary team of designers, developers and analysts. 
+
 === Programming & development
+* Implement DevOps approaches to improve the delivery and update of digital products and services
+* Implement automated and dynamic DevOps environments to support delivery teams
+* Update and write new codes to meet current and future requirements of digital products and services
 
 === Test driven development
-* Demonstrate the ability to write a test and then write code satisfying the test
+* Write a test and codes to satisfy digital products and service specifications and user requirements
+* Test software functionality and new digital services to validate performance, user and  organizational requirements
+* Develop and execute unit, integration and system testing
+
 
 === Continuous integration
-* Branching and merging strategies
+* Maintain continuous testing and integration of new qualities into feature releases
+* Implement automated and dynamic DevOps environments to support continuous integration
+
 
 == Release and deployment
+* Validate each new release and deployment for reliability of  new features
+* Manage software releases from development stage to software deployment 
+
 
 == Operations management
-* relationship to 01.05 (SRE)
+* Use development, configuration management, version control, test and scripting tools to develop , deploy and digital product and service updates
+* Manage the end to end processes for development, testing, deployment, and support of digital services
+* Implement security architecture in all DevOps developments to protect against security breaches
+
 
 == Pipeline automation and operation
+* Review existing cloud environments to develop more efficient and profitable uses of digital service technologies
