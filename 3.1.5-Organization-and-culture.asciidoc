@@ -53,12 +53,9 @@ Style guide:
 
 === Organizational transformation
 * Frameworks – identify and describe current industry frameworks used for digital transformation (e.g. SAFe, Spotify, DaD, LeSS, Holacracy, Enterprise Scrum – will change over time)
+* Define and identify historical importance of Training within Industry framework
 * Identify and describe various perspectives on deliberate organizational cultural change in terms of feasibility & approach (e.g. Cottmeyer)
 * Identify and describe approaches to self-organization (Morningstar, Zappos)
-* Cottmeyer team blockers (pic 7/25)
-* Matrixed orgs
-* Non-instantly available
-* HIPPO problem
 
 === Skills
 * T-shaped professional
@@ -70,3 +67,5 @@ Style guide:
 === Behaviors
 * Identify and describe confirmation bias and how it may effect product decisions and digital management
 * Identify and describe Kahneman’s Type 1 vs Type 2 thinking and their relevance to product decisions and digital management
+* Describe current research findings on the poor performance of single executive-driven "gut feel" decisions 
+* List and describe strategies to move organizations from Type 1 to Type 2 thinking.
