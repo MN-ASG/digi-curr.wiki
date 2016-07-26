@@ -56,6 +56,7 @@ Style guide:
 * Define and describe the Toyota Kata approach to creating a learning organization
 * Identify and describe various perspectives on deliberate organizational cultural change in terms of feasibility & approach (e.g. Cottmeyer)
 * Identify and describe approaches to self-organization (Morningstar, Zappos)
+* Describe the key components of an experimental, adaptive approach to organizational change.
 
 === Skills
 * T-shaped professional
