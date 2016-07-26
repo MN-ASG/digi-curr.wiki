@@ -1,3 +1,8 @@
+= 2016-08-05 goals
+
+* Pyramid
+* Evaluate target vs current state of deliverables completely
+
 = 2016-07-26
 
 * Svetlana
