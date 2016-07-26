@@ -11,47 +11,57 @@ Interested contributors:
  concern that the name of this section is not as accessible as it needs to be
  "new delivery approaches"?
 
-== Project management
-=== 
+== Executing and scaling digital 
+=== Cohesion & coupling in team organization (the need for coordination)
+* Identify examples of coordination in terms of inter-team efforts towards shared goals (what do we mean by “coordination”?)
+* Identify circumstances requiring inter-team coordination when teams are functionally organized
+* Identify circumstances requiring inter team coordination when teams are product organized
+* Discuss the advantages and limitations of product team encapsulation in reducing the need for coordination
+
+=== Coordination mechanisms
+* Evaluate, compare and contrast the various mechanisms for inter-team coordination
+* List and describe classes of external obstacles to delivery experienced by product teams (e.g. Cottmeyer,Reinertsen)
+* Identify typical mechanisms for coordinating work across functionally specialized teams, and their advantages and disadvantages
+* Identify typical mechanisms for coordinating work across product-focused teams, and their advantages and disadvantages
+* Identify the concept of cadence and its uses and examples
+* Identify the concept of synchronization and its uses and examples
+* Identify the origins of the daily standup, its origins, importance, and various applications
+* Identify the technique of scrum of scrums and related approaches and their advantages, disadvantages, and applications
+
+=== Demand and queueing
+* Describe basic principles (from an applied perspective) of queueing theory
+* Describe the application of queueing theory principles to digital work management (new features, operational activities)
+* Identify typical uses of queues in executing and coordinating work in digital organizations (ticketing systems, backlogs)
+* Identify issues that can be addressed as queuing problems
+* Characterize the human ability to service multiple queues simultaneously (the limitations of human multi-tasking)
+* Identify queueing issues with current organizational practices and frameworks 
+
+== Industry approaches and practices
+=== Product management and execution
+* Relationship of fast feedback to high-bandwidth team collaboration
+* Product management as an execution approach
+* Compare and contrast product versus project management
+
+=== Cadenced approaches
 * Describe origins and characteristics of classical project management
-* Describe origins and characteristics of Scrum
+* Compare and contrast business process management with project management
+* Describe basic practices of Scrum
+* Describe Scrum’s origins in product development
+* Describe Scrum’s origins and approach in terms of process control 
 
-== Product management as an execution approach
-
-== Continuous flow approaches
+=== Continuous flow approaches
+* Identify basic practices of business process management
+* Describe the limitations of seeking/assuming fully-defined processes
 * Describe origins and characteristics of Kanban (as a software method)
-* Business process management
 
-== Execution management at various scales
-* Identify coping strategies as organizations scale from team to "team of teams" level
-
-
-== Finances
-
-== Skills
-* T-shaped professional
-
-== Sourcing
-
-
-Alternate Agile project metrics fed up to Governance
-
-Avoiding traditional model's overdeployment of people
+=== Measuring and managing
+* List various approaches to measuring digital organization execution (story points, burndown charts, releases, continuous flow diagrams, aggregated metrics)
+* Describe the importance/significance of the Kanban “definition of done” and where it is relevant
+* Identify practices and limitations of statistical process control in digital product delivery contexts
+* Identify inherent problems in measuring and managing (gaming the system, incenting wrong behaviors, etc)
 
 
 * History of Training within Industry and subsequent influence on Lean - move to 4 or 5
 
-Determine if there is a desire...
-
-How do I start to build something quickly for learning
-
-lifecycle time of an idea
-
-Cultural factors - shared vision
 
 
-== Product management context
-
-* Compare and contrast product versus project management
-
-* the compulsion to manage variation... as destructive
