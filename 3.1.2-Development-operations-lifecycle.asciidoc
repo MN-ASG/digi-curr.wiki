@@ -14,19 +14,23 @@ Style guide:
 Implement DevOps processes and functions to build, test, deploy and maintain software updates into a live environment in line with organizational standards. (Add additional introductory material here.)
 (* ? Do we want to reorganize around the life-cycle instead of the "groups", might silo less.  Show how each group is important in each phase? *)
 
-== High Level Objectives (*Maybe need better heading, but is umbrella for break-outs below*)
+== High Level Objectives 
+(*Maybe need better heading, but is umbrella for break-outs below*)
 * Describe the lifecycle of a digital product (*Just call it DevOps lifecycle?*)
 * Describe the benefits to an organization in implementing the DevOps lifecycle
 * Describe the challenges to an organization in implementing the DevOps lifecycle
 
-== Product/Feature (*need to identify term replacement for system*) Value, Design, & Definition 
+== Product/Feature Value, Design, & Definition 
+(*need to identify term replacement for system*) 
 Design improved digital services and products in collaboration with a multi-disciplinary team of business users, designers, developers, testers and operations analysts. 
 
 === Digital value (*Product/Feature Design?*)
+
 * Identify the digitally-enabled aspects of daily life experiences (*to aid feature design/definition?*)
 * Describe the fundamental components of digital products (*is this meant to refer to technical components?*)
 
 === Requirements (*Product/Feature Definition?*)
+
 * Identify and describe the various system intents (functional  and nonfunctional requirements)
 * Use user stories and experiences to construct effective system requirements 
 * Compare and contrast traditional requirements with user stories
@@ -42,7 +46,8 @@ Construct improved digital services and products in collaboration with a multi-d
 
 === Development 
 (*General thought here, don't replicate everything about software development, only things important for this style.*)
-* Implement DevOps approaches (* Are these the items below? This doesn't seem to be specific enough... *) to improve the delivery and update of digital products and services
+
+* Implement DevOps approaches to improve the delivery and update of digital products and services (* Are these the items below? This doesn't seem to be specific enough... *) 
 * Use iterative development practices to write code to meet product/feature requirements 
 * Use configuration management to provide a standard desktop development environment 
 * Use version control to maintain product/feature code
@@ -55,6 +60,7 @@ Construct improved digital services and products in collaboration with a multi-d
 
 === Testing
 Test software functionality and new digital services to validate performance, user and  organizational requirements
+
 * Compare and contrast various automated testing tools
 * Explain A/B testing and how it is implemented
 * Develop and execute unit, integration and system testing
