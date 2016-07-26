@@ -15,7 +15,6 @@
 * Murray C
 * Pat Paulson
 * Mary Mosman
-* 
 
 Agenda
 
@@ -37,9 +36,7 @@ Charlie to drive logistics -
 9/9 - final working session - assemble raw material for system
 Further followup meeting TBD for academic paper. 
 
-Survey - still pending Eri - Pat is following up - 
-
-Survey is starting to appear as risk to timeline? SurveyMonkey is mitigation - if not in Qualtrex by Friday go w/ SurveyMonkey. 
+Survey - Eri is back and working actively on survey - Pat to talk w/her today.
 
 Need agenda & objectives well defined for in person meeting - Charlie to propose, send to Mary/Firasat
 
