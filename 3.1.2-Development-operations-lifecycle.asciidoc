@@ -2,6 +2,7 @@ Interested contributors:
 
 * Mary Mosman
 * Amos Olagunju
+* Charlie Betz
 
 Style guide:
 
