@@ -14,21 +14,23 @@ Style guide:
 ==  Virtualization
 === Virtualization Basics
 * Explain the basic purpose of virtualization (concept, hypervisor, etc.)
-* Identify the two types of hypervisors
+* Compare and contrast the two types of hypervisors-bare metal versus operating system resident
 * Identify current generation Type 1 and 2 hypervisors by name
 
 ===  Virtualization operations
-* Install Type 1 and Type 2 hypervisors
+* Install Type 1 or Type 2 hypervisor
 * Configure basic settings for a virtual machine (RAM, vCPU, VNIC, storage)
 * Change IP network for virtual networks
+* Demonstrate working virtual machine
 
 === Virtualization engineering
 * Install, manage, clone and destroy a virtual machine.  
-* Design/Build a server-client network with virtual software
+* Design/Build/Demonstrate a server-client network with virtual software
 * Configure network settings on virtual machine
 * Design/build virtual networking infrastructure
 * Design/build high availability VM infrastructure
-* Design/bild VM storage infrastructure
+* Design/build VM storage infrastructure
+* Design/build/demonstrate various other VM devices-network monitoring, firewall, intrusion prevention device, intrusion detection device, software defined networking device
 
 === Virtualization Security
 * Identify common built-in hypervisor-level security options (NSX, etc.)
@@ -53,6 +55,9 @@ Style guide:
 == Software Defined Infrastructure
 
 === Version Control Basics
+* Obtain version control account
+* Install version control software
+* Use version control software to initialize, create, commit, modify a repository
 * Describe the purpose of Version Control
 * Describe the basic components of a version control system
 * Describe the basic version control process
@@ -65,7 +70,7 @@ Style guide:
 * Identify basic components of an automation manager
 * Identify basic components of an configuration manager
 * Describe the basic automation process
-* Write a basic recipe
+* Write and execute a basic recipe
 * Describe the purpose and use of an API
 * Invoke a basic API call (with parameters provided)
 * Configure a virtual machine using Infrastructure as Code techniques
