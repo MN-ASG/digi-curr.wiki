@@ -23,7 +23,8 @@ Interested contributors:
 * List and describe classes of external obstacles to delivery experienced by product teams (e.g. Cottmeyer,Reinertsen)
 * Identify typical mechanisms for coordinating work across functionally specialized teams, and their advantages and disadvantages
 * Identify typical mechanisms for coordinating work across product-focused teams, and their advantages and disadvantages
-* Identify the concept of cadence and its uses and examples
+* Identify the concept of co-location and its uses, examples, and limitations
+* Identify the concept of cadence and its uses and examples 
 * Identify the concept of synchronization and its uses and examples
 * Identify the origins of the daily standup, its origins, importance, and various applications
 * Identify the technique of scrum of scrums and related approaches and their advantages, disadvantages, and applications
@@ -31,14 +32,14 @@ Interested contributors:
 === Demand and queueing
 * Describe basic principles (from an applied perspective) of queueing theory
 * Describe the application of queueing theory principles to digital work management (new features, operational activities)
-* Identify typical uses of queues in executing and coordinating work in digital organizations (ticketing systems, backlogs)
+* Identify typical uses of queues in executing and coordinating work in digital organizations (ticketing systems, backlogs) and their strengths and limitations
 * Identify issues that can be addressed as queuing problems
 * Characterize the human ability to service multiple queues simultaneously (the limitations of human multi-tasking)
 * Identify queueing issues with current organizational practices and frameworks 
 
 == Industry approaches and practices
 === Product management and execution
-* Relationship of fast feedback to high-bandwidth team collaboration
+* Describe the importance of high-bandwidth team collaboration 
 * Product management as an execution approach
 * Compare and contrast product versus project management
 
