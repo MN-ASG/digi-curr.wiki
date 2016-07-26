@@ -12,7 +12,7 @@ Style guide:
 
 
 Implement DevOps processes and functions to build, test, deploy and maintain software updates into a live environment in line with organizational standards. (Add additional introductory material here.)
-(* ? Do we want to reorganize around the life-cycle instead of the "groups", might silo less.  Show how each group is important in each phase? *)
+(*? Do we want to reorganize around the life-cycle instead of the "groups", might silo less.  Show how each group is important in each phase?*)
 
 == High Level Objectives 
 (*Maybe need better heading, but is umbrella for break-outs below*)
@@ -48,7 +48,7 @@ Construct improved digital services and products in collaboration with a multi-d
 === Development 
 (*General thought here, don't replicate everything about software development, only things important for this style.*)
 
-* Implement DevOps approaches to improve the delivery and update of digital products and services (* Are these the items below? This doesn't seem to be specific enough... *) 
+* Implement DevOps approaches to improve the delivery and update of digital products and services (*Are these the items below? This doesn't seem to be specific enough...*) 
 * Use iterative development practices to write code to meet product/feature requirements 
 * Use configuration management to provide a standard desktop development environment 
 * Use version control to maintain product/feature code
@@ -67,7 +67,7 @@ Test software functionality and new digital services to validate performance, us
 * Develop and execute unit, integration and system testing
 * Validate each new release and deployment for reliability of new features
 * Implement monitoring for network & infrastructure testing
-* Implement monitoring for program/feature availability (* Need better wording... Thinking of remote API/service availability *)
+* Implement monitoring for program/feature availability (*Need better wording... Thinking of remote API/service availability*)
 * Use tools for bug reporting and tracking 
 
 === Operations & Deployment 
@@ -82,7 +82,7 @@ Test software functionality and new digital services to validate performance, us
 == Operations management
 * Manage the end to end processes for development, testing, deployment, and support of digital services
 * Implement security architecture in all DevOps developments to protect against security breaches
-* Identify and resolve issues with middleware and database systems in a timely manner, escalating serious issues to relevant specialists (* This doesn't feel like it belongs here... move?, rewrite? *)
+* Identify and resolve issues with middleware and database systems in a timely manner, escalating serious issues to relevant specialists 
 * Implement procedures to manage staff workload and limit work-in-progress
 * Compare and contrast different organizational styles of DevOps implementations 
 * Review existing cloud environments to develop more efficient and profitable uses of digital service technologies
