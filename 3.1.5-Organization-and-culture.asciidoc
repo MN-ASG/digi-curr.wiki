@@ -59,8 +59,7 @@ Style guide:
 * Describe the key components of an experimental, adaptive approach to organizational change.
 
 === Skills
-* T-shaped professional
-* History of Training within Industry and subsequent influence on Lean
+* Define the concept of T-shaped professional and its importance to organizational agility
 
 === Incentives and accountability
 * Identify and describe current research and thinking related to incentives, accountability, and performance management in digital organizations. 
