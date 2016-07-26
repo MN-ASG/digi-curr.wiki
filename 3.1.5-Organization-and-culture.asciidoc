@@ -8,15 +8,3 @@ Style guide:
  === Competencies (three "===")
  * Learning objectives: bulleted plain text ("* " before each).
 
-== Organizational forms
-* Classical 
-* Product-centric (Spotify model)
-
-== Overview and importance of culture to digital organizations
-* Current research
-* Toyota Kata
-
-== Cultural typologies
-* Identify the Westrum typology 
-* Describe how current research (State of DevOps) uses the Westrum typology
-* Identify the Westrum aspects correlated with higher team performance
