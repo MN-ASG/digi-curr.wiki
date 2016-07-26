@@ -1,10 +1,37 @@
 = 2016-07-26
+
 * Svetlana
 * David Bahn
 * Justin
 * David Yates
 * Firasat
-* 
+* Halbana
+* Amos
+* Murray C
+* Pat Paulson
+* Mary Mosman
+
+Agenda
+
+
+* Last week followup
+* Schedule
+
+Schedule:
+
+Phone meetings 2 CT 
+
+8/2   (Charlie brief)
+8/9
+8/16  (Charlie out)
+
+In-person & phone working sessions 10-1 CT (advance-it and dial-in TBD):
+
+8/5 
+8/12
+9/9
+
+Need 
 
 = 2016-07-19
 * Charlie B
