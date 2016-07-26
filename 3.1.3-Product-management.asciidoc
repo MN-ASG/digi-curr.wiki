@@ -62,6 +62,7 @@ _from memory, need to review w/respect to Scrum guidance_
 
 === Discovering and communicating ideas
 * Describe concept of product/market fit (does anybody care)
+* Identify and describe the INVEST criteria (Independent, Negotiable, Valuable, Estimable, Small, Testable)
 * Describe key principles of Jeff Gothelf's Lean UX
 * Recognize and identify appropriate uses for business model canvas
 * Describe the basic practices of market research
