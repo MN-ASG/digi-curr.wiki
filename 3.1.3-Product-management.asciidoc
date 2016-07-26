@@ -62,10 +62,9 @@ _from memory, need to review w/respect to Scrum guidance_
 
 === Discovering and communicating ideas
 * Describe concept of product/market fit (does anybody care)
-* Identify and describe the INVEST criteria (Independent, Negotiable, Valuable, Estimable, Small, Testable)
-* Describe key principles of Jeff Gothelf's Lean UX
-* Recognize and identify appropriate uses for business model canvas
 * Describe the basic practices of market research
+* Describe key principles of Jeff Gothelf's Lean UX
+* Recognize and identify appropriate uses for Osterwalder's Business Model Canvas
 * Describe importance and approach of interviews in product discovery
 * List and describe techniques for capturing, analyzing, and communicating product characteristics
 ** Traditional requirements
@@ -73,6 +72,7 @@ _from memory, need to review w/respect to Scrum guidance_
 
 === Validating product ideas
 * List, describe, and compare and contrast various methods & techniques for validating product ideas
+* Identify and describe the INVEST criteria (Independent, Negotiable, Valuable, Estimable, Small, Testable)
 * Describe the importance of fast feedback in product development
 * Identify traditional management practices that inhibit fast feedback, and the business risk they represent
 * Describe Reinertsen's view of product development as information creation
