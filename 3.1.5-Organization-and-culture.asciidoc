@@ -38,3 +38,35 @@ Style guide:
 * Identify principles and practices of adaptive team management (e.g. from Kanban)
 * Identify types of team self-organization (dimensions, degrees of freedom)
 * Identify motivations, advantages, and disadvantages to self-organization
+
+== Enabling people and understanding culture
+=== Impact of culture on organizational performance
+* Identify the importance of cultural factors to digital product and service delivery
+* Identify the major characteristics of successful teams (Lenccione, Google, Puppet research)
+
+=== Cultural typologies
+* Identify the Westrum typology
+* Describe how current research (State of DevOps) uses the Westrum typology
+* Identify the Westrum aspects correlated with higher team performance 
+* Identify and describe the Schneider matrix
+* Identify 
+
+=== Organizational transformation
+* Frameworks – identify and describe current industry frameworks used for digital transformation (e.g. SAFe, Spotify, DaD, LeSS, Holacracy, Enterprise Scrum – will change over time)
+* Identify and describe various perspectives on deliberate organizational cultural change in terms of feasibility & approach (e.g. Cottmeyer)
+* Identify and describe approaches to self-organization (Morningstar, Zappos)
+* Cottmeyer team blockers (pic 7/25)
+* Matrixed orgs
+* Non-instantly available
+* HIPPO problem
+
+=== Skills
+* T-shaped professional
+* History of Training within Industry and subsequent influence on Lean
+
+=== Incentives and accountability
+* Identify and describe current research and thinking related to incentives, accountability, and performance management in digital organizations. 
+
+=== Behaviors
+* Identify and describe confirmation bias and how it may effect product decisions and digital management
+* Identify and describe Kahneman’s Type 1 vs Type 2 thinking and their relevance to product decisions and digital management
