@@ -61,7 +61,3 @@ Interested contributors:
 * Identify inherent problems in measuring and managing (gaming the system, incenting wrong behaviors, etc)
 
 
-* History of Training within Industry and subsequent influence on Lean - move to 4 or 5
-
-
-
