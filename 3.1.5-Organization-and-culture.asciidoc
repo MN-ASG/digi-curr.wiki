@@ -49,11 +49,11 @@ Style guide:
 * Describe how current research (State of DevOps) uses the Westrum typology
 * Identify the Westrum aspects correlated with higher team performance 
 * Identify and describe the Schneider matrix
-* Identify 
 
 === Organizational transformation
 * Frameworks – identify and describe current industry frameworks used for digital transformation (e.g. SAFe, Spotify, DaD, LeSS, Holacracy, Enterprise Scrum – will change over time)
 * Define and identify historical importance of Training within Industry framework
+* Define and describe the Toyota Kata approach to creating a learning organization
 * Identify and describe various perspectives on deliberate organizational cultural change in terms of feasibility & approach (e.g. Cottmeyer)
 * Identify and describe approaches to self-organization (Morningstar, Zappos)
 
