@@ -8,3 +8,29 @@ Style guide:
  === Competencies (three "===")
  * Learning objectives: bulleted plain text ("* " before each).
 
+== Organizing for digital delivery
+=== Evaluating functional versus product-centric organizing
+* Identify the importance of team organization to successful delivery of digital products and services (e.g., Conway's law)
+* List the major types of organizational matrixing (functional silo, cross-functional, intermediate forms)
+* List the advantages of functional specialization as a basis for organizational forms, such as cultivating deep expertise and utilizing resources efficiently
+* List the disadvantages
+* List the advantages of product focus as a basis for organizational forms, such as higher bandwidth interactions / faster feedback & adaptiveness
+* Describe a characteristic product team scaling structure, such as seen in SAFe (services/products/epics/portfolio)
+=== Deciding team persistence
+* List advantages of persistent (product-centric) teams
+* List disadvantages of persistent (product-centric) teams
+* List advantages of on-demand (temporary project) teams
+* List disadvantages of on-demand (temporary project) teams
+=== Allocating resources
+* Describe traditional program and project management
+* Describe agile portfolio management approaches (e.g. SAFe, Spotify including DIBB model, others)
+* Describe the concept of Cost of Delay and how it may be used in making investment decisions
+=== Sourcing
+* Describe time & materials contracting
+* Describe shared-risk contracting
+* Discuss current approaches for blending time/materials and shared risk paradigms
+* List issues of managing widely separated teams
+=== Adapting and self- organizing
+* Identify principles and practices of adaptive team management (e.g. from Kanban)
+* Identify types of team self-organization (dimensions, degrees of freedom)
+* Identify motivations, advantages, and disadvantages to self-organization
