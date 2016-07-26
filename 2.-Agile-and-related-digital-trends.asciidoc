@@ -28,7 +28,7 @@ Conversely, the same research shows that “practices that make up continuous de
 
 Finally, as noted in the Harvard Business Review, “Now agile methodologies—which involve new values, principles, practices, and benefits and are a radical alternative to command-and-control-style management—are spreading across a broad range of industries and functions and even into the C-suite” (Rigby, Sutherland, & Takeuchi, 2016). The proven effectiveness of these methods in managing many forms of complexity, including problems not usually seen as “IT” or even “digital,” leads to broader and broader appetite for appropriate instruction and curricula. 
 
- Appendix: Defining “IT,” “Agile,” “DevOps,” and “digital”
+== Defining “IT,” “Agile,” “DevOps,” and “digital”
 As educators and scholars we operate in society and must come to terms with ambiguous terminology. The following definitions will be used here. 
 
 Information Technology (IT)
