@@ -16,12 +16,13 @@ Implement DevOps processes and functions to build, test, deploy and maintain sof
 
 == High Level Objectives 
 (*Maybe need better heading, but is umbrella for break-outs below*)
+
 * Describe the lifecycle of a digital product (*Just call it DevOps lifecycle?*)
 * Describe the benefits to an organization in implementing the DevOps lifecycle
 * Describe the challenges to an organization in implementing the DevOps lifecycle
 
 == Product/Feature Value, Design, & Definition 
-(*need to identify term replacement for system*) 
+(*need to identify term replacement for system*)  
 Design improved digital services and products in collaboration with a multi-disciplinary team of business users, designers, developers, testers and operations analysts. 
 
 === Digital value (*Product/Feature Design?*)
