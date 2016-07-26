@@ -85,4 +85,4 @@ Test software functionality and new digital services to validate performance, us
 * Identify and resolve issues with middleware and database systems in a timely manner, escalating serious issues to relevant specialists 
 * Implement procedures to manage staff workload and limit work-in-progress
 * Compare and contrast different organizational styles of DevOps implementations 
-* Review existing cloud environments to develop more efficient and profitable uses of digital service technologies
+* Review existing cloud environments to develop more efficient and effective uses of digital service technologies
