@@ -10,9 +10,9 @@
 * Murray C
 * Pat Paulson
 * Mary Mosman
+* 
 
 Agenda
-
 
 * Last week followup
 * Schedule
@@ -21,17 +21,20 @@ Schedule:
 
 Phone meetings 2 CT 
 
-8/2   (Charlie brief)
-8/9
 8/16  (Charlie out)
 
 In-person & phone working sessions 10-1 CT (advance-it and dial-in TBD):
 
-8/5 
-8/12
-9/9
+8/5 - Firasat suggestion: build pyramid & evaluate/assemble raw materials
+8/12 - Further assembly/integration of raw materials & especially advisory group review strategy 
+9/9 - final working session - assemble raw material for system
+Further followup meeting TBD for academic paper. 
 
-Need 
+Survey - still pending Eri - Pat is following up - 
+
+Survey is starting to appear as risk to timeline? SurveyMonkey is mitigation - if not in Qualtrex by Friday go w/ SurveyMonkey. 
+
+Need agenda & objectives well defined for in person meeting - Charlie to propose, send to Mary/Firasat
 
 = 2016-07-19
 * Charlie B
