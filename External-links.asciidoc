@@ -16,3 +16,4 @@
 
 == Current, helpful articles
 * http://cisr.mit.edu/blog/documents/2016/03/10/mit_cisrwp406_designingdigitalorganzations_rosssebastianbeathscantleburymockerfonstadkaganmoloneykrusellbcg.pdf/[Designing Digital Organizations], MIT CISR
+* http://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp[Making sense of MVP (Minimum Viable Product) – and why I prefer Earliest Testable/Usable/Lovable]
