@@ -93,11 +93,18 @@ This lab would simulate an end to end digital delivery pipeline, including
 
 It could serve as a basis for the following labs:
 
-=== Clustering and load-balancing lab
-
-
 === Microservices lab
+This lab would use containers as a primary development/delivery mechanism, implementing a microservices architecture. 
 
-=== Auto-scaling lab
+=== Clustering and load-balancing lab
+This lab would demonstrate basic principles of horizontal scaling and load balancing.
+
+=== CAP principles lab
+This lab would demonstrate principles of the CAP (Consistency, Availability, Partition-Tolerance) theorem through simulating various data workloads. 
 
 === Performance testing lab
+This lab would introduce load drivers of various kinds to test the performance of the virtual systems. 
+
+=== Auto-scaling lab
+This lab would extend the clustering and performance testing labs to demonstrate the principle of auto-scaling
+
