@@ -34,7 +34,9 @@ If the campus is running true private Cloud, the characteristics of this approac
 
 == Cloud service provider simulation
 
-In this approach, the virtual infrastructure is entirely hosted by one or more off-campus Cloud providers. Such 
+In this approach, the virtual infrastructure is entirely hosted by one or more off-campus Cloud providers. Such providers have effectively infinite capacity, for a price, and therefore reference systems of great complexity can be created.
+
+Various Cloud providers have 
 
 == Security concerns
 
@@ -56,3 +58,15 @@ We could simulate a network environment with a test/development box and producti
 
 === Containers Lab:
 We could install LXC Linux containers, each with its own operating system.  We can go over installation, configuration, management and destruction of containers.  We can also show how to manage containers from the host machine (how to look up processes running on each container, what applications are running, etc.).   Other topics can include controlling container resources, running application containers, monitoring containers and others.  
+
+=== OpenStack lab
+
+=== Software-defined networking lab
+
+=== DevOps pipeline lab
+
+=== Clustering and load-balancing lab
+
+=== Microservices lab
+
+=== Auto-scaling lab
