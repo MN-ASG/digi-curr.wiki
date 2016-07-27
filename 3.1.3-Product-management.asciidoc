@@ -11,6 +11,14 @@ Interested contributors:
 * David Bahn
 
 == Understanding digital product management origins and influences
+
+=== Understanding digital product management
+* Describe the "consumerization" of digital products and how this is different from "back-office" industrial IT.
+* Characterize importance of Amazon's digital productization mandate
+* Discuss practices of Silicon Valley startup economy (Google, Facebook, Apple, etc)
+* Compare and contrast digital product management and traditional enterprise IT project management
+* Describe the concept of "outcome" as distinguished from "deliverable"
+
 === Understanding role of marketing and brand management 
 * Identify key concerns of traditional marketing, brand, and product management 
 * Identify Product Development and Marketing Association (PDMA) as professional organization
@@ -27,12 +35,6 @@ Interested contributors:
 ** Limiting invisible work in process
 * Describe concepts of Lean startup (Eric Ries)
 * Define and distinguish lean production from lean product development
-
-=== Understanding digital product management
-* Describe the "consumerization" of digital products and how this is different from "back-office" industrial IT.
-* Characterize importance of Amazon's digital productization mandate
-* Discuss practices of Silicon Valley startup economy (Google, Facebook, Apple, etc)
-* Compare and contrast digital product management and traditional enterprise IT project management
 
 == Organizing and managing the product team
 
