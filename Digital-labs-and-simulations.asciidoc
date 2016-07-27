@@ -6,12 +6,22 @@ These machines can interoperate with each other in arbitrary topologies, exactly
 
 There are three primary ways in which instructors can provide laboratory simulations to students:
 
-* Simulation on student laptop
+* Simulation on instructor/student laptop
 * Simulation hosted on campus compute resources
 * Simulation hosted on Cloud service provider(s)
 
-# Virtualization and Automated Software Management Lab:
+== Laptop simulation
+
+== Campus compute-based simulation
+
+== Cloud service provider simulation
+
+== Security concerns
+
+== Licensing concerns
+
+== Virtualization and Automated Software Management Lab:
 We could simulate a network environment with a test/development box and production box by using Oracle Virtual Box software(free).  We could use Vagrant software (free) to install two virtual machines, one would be the development box and another one would be the production box.  We can then configure both boxes as needed with Vagrant software.  We could also create various shell scripts such as backups, updates, software installs and push them to boxes at the same time or one at a time using Vagrant to demonstrate automated software management with scripts.  Another task could be to create software code on the development box and push it to the production box.  
 
-# Containers Lab:
+== Containers Lab:
 We could install LXC Linux containers, each with its own operating system.  We can go over installation, configuration, management and destruction of containers.  We can also show how to manage containers from the host machine (how to look up processes running on each container, what applications are running, etc.).   Other topics can include controlling container resources, running application containers, monitoring containers and others.  
