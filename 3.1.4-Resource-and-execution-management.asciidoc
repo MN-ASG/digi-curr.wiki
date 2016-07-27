@@ -52,7 +52,7 @@ Interested contributors:
 * Describe origins and characteristics of Kanban (as a software method)
 
 === Product management and execution
-* Describe the importance of high-bandwidth team collaboration 
+* Describe the importance of high-bandwidth team collaboration to product management
 * Compare and contrast product versus project management
 
 === Measuring and managing
