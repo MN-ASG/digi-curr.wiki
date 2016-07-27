@@ -36,7 +36,9 @@ If the campus is running true private Cloud, the characteristics of this approac
 
 In this approach, the virtual infrastructure is entirely hosted by one or more off-campus Cloud providers. Such providers have effectively infinite capacity, for a price, and therefore reference systems of great complexity can be created.
 
-Various Cloud providers have 
+Cloud providers also provide a variety of platform services that must be designed and built into the other two forms of simulation. Using such services however risks vendor lock-in. 
+
+Various Cloud providers have educational programs offering free resources to instructors, but these offers are limited and require re-application. 
 
 == Security concerns
 
