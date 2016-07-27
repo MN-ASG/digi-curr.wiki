@@ -2,7 +2,7 @@ In order to support digital competencies and learning objectives, a platform sim
 
 It is possible to create and operate complex digital pipelines entirely as virtualized infrastructure. The software required to do this is powerful, reliable, and free for academic use. While we do not endorse any particular products at this time, some faculty have found that HashiCorp Vagrant and Oracle VirtualBox are a useful combination. Once installed, launching any number of fully configured virtual machines (based on open source operating systems such as Ubuntu or CentOS) from online repositories is exceedingly simple and fast.
 
-These machines can interoperate with each other in arbitrary topologies, exactly as a set of physical machines or blades in a rack in a data center. They can have software installed and reinstalled, and can be quickly launched and destroyed. 
+These machines can interoperate with each other in arbitrary topologies, exactly as a set of physical machines or blades in a rack in a data center. They can have software installed and reinstalled, and can be quickly launched, configured, and destroyed. 
 
 There are three primary ways in which instructors can provide laboratory simulations to students:
 
@@ -12,9 +12,27 @@ There are three primary ways in which instructors can provide laboratory simulat
 
 == Laptop simulation
 
+In the laptop simulation, the student must install all the base enabler software, e.g.:
+
+* Virtualization engine (e.g. VirtualBox)
+* Image repository manager (e.g. Vagrant)
+* Configuration manager (e.g. Chef)
+
+An SSH client and text editor are also helpful. 
+
+This in turn requires that the student have a sufficiently powerful laptop. Late-model computers with at least 8 gigabytes of RAM and 500 gigabytes of disk have been shown to be sufficient. 
+
+Such a configuration can run about 5 to 15 virtual machines, depending on configuration.
+
 == Campus compute-based simulation
 
+In this approach, the instructor or department manages one or more higher power servers, where the base enablers are then installed (not on the students' laptops). The capacity of a typical on-campus server varies greatly, but a 48 gb 2014 server is known to support 32 vms representing 4 pipelines, with simultaneous use by up to 24 students. 
+
+In this configuration, X-windows can solve some security issues related to hardening the VMs. 
+
 == Cloud service provider simulation
+
+
 
 == Security concerns
 
