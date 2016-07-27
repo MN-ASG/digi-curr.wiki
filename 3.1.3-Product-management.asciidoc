@@ -26,6 +26,7 @@ Interested contributors:
 === Identifying the role of Scrum and the "product owner"
 * Describe the principles and practices of Scrum at an overview level
 * Describe the current scope, role, and importance of Scrum as a widely adopted development methodology.
+* Distinguish between product management (market-facing) and product ownership (interface to delivery organizations)
 
 === Understanding Lean product management
 * Describe Reinertsen's concepts/concerns of Lean product management
