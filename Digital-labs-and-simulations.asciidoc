@@ -63,6 +63,7 @@ The ease with which software can be downloaded and installed also raises some cl
 |====
 
 == Writing and curating laboratories
+Developing full infrastructure as code platforms suitable for instructional labs is a significant development effort. Fortunately, lab platforms can support a variety of learning objectives. 
 
 == Laboratory ideas
 
