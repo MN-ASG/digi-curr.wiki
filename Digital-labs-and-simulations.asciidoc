@@ -41,8 +41,11 @@ Cloud providers also provide a variety of platform services that must be designe
 Various Cloud providers have educational programs offering free resources to instructors, but these offers are limited and require re-application. 
 
 == Security concerns
+There are security concerns with any broad use of virtualization. The most significant is that virtual machines 
+should not be bridged to open networks without suitable hardening, which may not be trivial. A second concern is that images downloaded from the Internet can be infected with malware, but this should be less of an issue if well established repositories are used. 
 
 == Licensing concerns
+The ease with which software can be downloaded and installed also raises some classroom concerns. Some vendors make software available but still restrict its use via licensing terms. Some of this software may be available through widely used package managers. Instructors and their institutions should review the licensing terms of any software used in virtual classroom environments. (There are no known issues for very broadly used platforms such as Ubuntu Linux, but more specialized packages require more due diligence). 
 
 == Summary of options
 
