@@ -28,11 +28,13 @@ Such a configuration can run about 5 to 15 virtual machines, depending on config
 
 In this approach, the instructor or department manages one or more higher power servers, where the base enablers are then installed (not on the students' laptops). The capacity of a typical on-campus server varies greatly, but a 48 gb 2014 server is known to support 32 vms representing 4 pipelines, with simultaneous use by up to 24 students. 
 
-In this configuration, X-windows can solve some security issues related to hardening the VMs. 
+In this configuration, X-windows can solve some security issues related to hardening the VMs.
+
+If the campus is running true private Cloud, the characteristics of this approach will more closely resemble the next option.  
 
 == Cloud service provider simulation
 
-
+In this approach, the virtual infrastructure is entirely hosted by one or more off-campus Cloud providers. Such 
 
 == Security concerns
 
