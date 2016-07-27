@@ -49,6 +49,7 @@ Style guide:
 * Describe how current research (State of DevOps) uses the Westrum typology
 * Identify the Westrum aspects correlated with higher team performance 
 * Identify and describe the Schneider matrix
+* Identify how different characteristics of organizational culture (innovation, attention to detail, emphasis on outcome, emphasis on people, teamwork, aggressiveness, stability. Reference: http://study.com/academy/lesson/what-is-organizational-culture-definition-characteristics.html) will impact digital product development.  
 
 === Organizational transformation
 * Frameworks – identify and describe current industry frameworks used for digital transformation (e.g. SAFe, Spotify, DaD, LeSS, Holacracy, Enterprise Scrum – will change over time)
