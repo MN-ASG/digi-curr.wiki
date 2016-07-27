@@ -1,6 +1,8 @@
 In order to support digital competencies and learning objectives, a platform simulation can be effective. Abstract explanations of complex system interactions (e.g. narratives accompanied by architectural diagrams) come alive when supported with direct, hands-on experience. Fortunately, modern computing hardware combined with powerful open source software opens up educational possibilities unimaginable even ten years ago. 
 
-It is possible to create and operate complex digital pipelines entirely as virtualized infrastructure. The software required to do this is powerful, reliable, and free for academic use. 
+It is possible to create and operate complex digital pipelines entirely as virtualized infrastructure. The software required to do this is powerful, reliable, and free for academic use. While we do not endorse any particular products at this time, some faculty have found that Hashicorp Vagrant and Oracle Virtualbox are a useful combination. Once installed, launching any number of fully configured virtual machines (based on open source operating systems such as Ubuntu or CentOS) from online repositories is exceedingly simple and fast.
+
+These machines can interoperate with each other in arbitrary topologies, exactly as a set of physical machines or blades in a rack in a data center. They can have software installed and reinstalled, and can be quickly launched and destroyed. 
 
 There are three primary ways in which instructors can provide laboratory simulations to students:
 
