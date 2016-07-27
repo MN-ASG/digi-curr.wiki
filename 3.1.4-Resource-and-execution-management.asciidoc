@@ -53,7 +53,6 @@ Interested contributors:
 
 === Product management and execution
 * Describe the importance of high-bandwidth team collaboration 
-* Product management as an execution approach
 * Compare and contrast product versus project management
 
 === Measuring and managing
