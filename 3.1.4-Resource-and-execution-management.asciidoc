@@ -38,10 +38,6 @@ Interested contributors:
 * Identify queueing issues with current organizational practices and frameworks 
 
 == Industry approaches and practices
-=== Product management and execution
-* Describe the importance of high-bandwidth team collaboration 
-* Product management as an execution approach
-* Compare and contrast product versus project management
 
 === Cadenced approaches
 * Describe origins and characteristics of classical project management
@@ -54,6 +50,11 @@ Interested contributors:
 * Identify basic practices of business process management
 * Describe the limitations of seeking/assuming fully-defined processes
 * Describe origins and characteristics of Kanban (as a software method)
+
+=== Product management and execution
+* Describe the importance of high-bandwidth team collaboration 
+* Product management as an execution approach
+* Compare and contrast product versus project management
 
 === Measuring and managing
 * List various approaches to measuring digital organization execution (story points, burndown charts, releases, continuous flow diagrams, aggregated metrics)
