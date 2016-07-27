@@ -24,7 +24,7 @@
 * Andrew Chapman, Waiariki Polytechnic, New Zealand
 * Gene Kim, Author, The Phoenix Project
 * David Levitt, Metropolitan State University
-* Tom McGonagle, Cloudbees & UniOps.org
+* Tom McGonagle, F5 & UniOps.org
 * Heather Mickman, Target Corporation
 * Tom O'Neill, CEO, The Nerdery
 * Jeff Sussna, Author, Designing Delivery
