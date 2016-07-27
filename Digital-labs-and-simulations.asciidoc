@@ -76,13 +76,28 @@ We could simulate a network environment with a test/development box and producti
 We could install LXC Linux containers, each with its own operating system.  We can go over installation, configuration, management and destruction of containers.  We can also show how to manage containers from the host machine (how to look up processes running on each container, what applications are running, etc.).   Other topics can include controlling container resources, running application containers, monitoring containers and others.  
 
 === OpenStack lab
+This lab would provide students with the basics of running OpenStack. It would be a useful prerequisite for software-defined networking. 
 
 === Software-defined networking lab
+This lab would extend OpenStack to include network function virtualization techniques. Networks of arbitrary scale could be simulated for students, something that has not typically been seen as feasible in mainstream educational environments. 
 
 === DevOps pipeline lab
+This lab would simulate an end to end digital delivery pipeline, including
+
+* Test-driven development
+* Continuous integration
+* Build management
+* Package management
+* Continuous deployment
+* Monitoring
+
+It could serve as a basis for the following labs:
 
 === Clustering and load-balancing lab
+
 
 === Microservices lab
 
 === Auto-scaling lab
+
+=== Performance testing lab
