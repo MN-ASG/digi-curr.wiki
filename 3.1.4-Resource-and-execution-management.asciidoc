@@ -15,7 +15,7 @@ Interested contributors:
 === Cohesion & coupling in team organization (the need for coordination)
 * Identify examples of coordination in terms of inter-team efforts towards shared goals (what do we mean by “coordination”?)
 * Identify circumstances requiring inter-team coordination when teams are functionally organized
-* Identify circumstances requiring inter team coordination when teams are product organized
+* Identify circumstances requiring inter-team coordination when teams are product organized
 * Discuss the advantages and limitations of product team encapsulation in reducing the need for coordination
 
 === Coordination mechanisms
@@ -60,6 +60,6 @@ Interested contributors:
 * Describe the importance/significance of the “definition of done” and where it is relevant. 
 * Identify practices and limitations of statistical process control in digital product delivery contexts
 * Identify inherent problems in measuring and managing (gaming the system, incenting wrong behaviors, etc)
-* Identify how agile approach to product development affects original deadlines and budgets compared to the traditional project development approach (with constant feedback from stakeholders and many iterations needed with agile approach, original deadlines and budgets can be affected significantly).  
+* Identify how agile approach to product development affects original deadlines and budgets compared to the traditional project development approach (with constant feedback from stakeholders and many iterations needed with Agile approach, original deadlines and budgets can be affected significantly).  
 
 
