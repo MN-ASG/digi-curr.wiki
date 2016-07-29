@@ -17,6 +17,7 @@ These books, video, articles, and other resources are particularly useful as bac
 |Anderson: Kanban                                    |   |   |   |x  |
 |Rother: Toyota Kata                                 |   |   |   |   |x
 |Beck, et al.: http://www.agilemanifesto.org[The Agile Manifesto]                 |x  |x  |   |   |
+|Gneezy, Meier, Rey-Biel: http://rady.ucsd.edu/faculty/directory/gneezy/pub/docs/jep_published.pdf[When and Why Incentives (Don’t) Work to Modify Behavior]                 |  |  |x   |   |
 |====
 
 These are more in depth, primarily useful as background (perhaps excerpted readings for in-class)
@@ -28,4 +29,5 @@ These are more in depth, primarily useful as background (perhaps excerpted readi
 |Mintzberg: Thinking in Fives                        |   |   |   |x  |x
 |Fowler: http://refactoring.com[Refactoring]         |   |x  |   |   |
 |Hunt and Thomas: https://pragprog.com/book/tpp/the-pragmatic-programmer[The Pragmatic Programmer]           |   |x  |   |   |
+|Kahneman: https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555[Thinking Fast and Slow]           |   |  |x   |   |
 |====
