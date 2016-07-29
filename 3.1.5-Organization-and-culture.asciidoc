@@ -64,10 +64,10 @@ Style guide:
 * Define the concept of T-shaped professional and its importance to organizational agility
 
 === Incentives and accountability
-* Identify and describe current research and thinking related to incentives, accountability, and performance management in digital organizations. 
+* Identify and describe current research and thinking related to incentives, accountability, and performance management in digital organizations. (e.g. Gneezy, Meier, and Ray-Biel, 2011)
 
 === Behaviors
 * Identify and describe confirmation bias and how it may effect product decisions and digital management
-* Identify and describe Kahneman’s Type 1 vs Type 2 thinking and their relevance to product decisions and digital management
+* Identify and describe Kahneman’s Type 1 vs Type 2 thinking styles and their relevance to product decisions and digital management
 * Describe current research findings on the poor performance of single executive-driven "gut feel" decisions 
 * List and describe strategies to move organizations from Type 1 to Type 2 thinking.
