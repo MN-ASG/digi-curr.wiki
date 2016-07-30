@@ -10,6 +10,8 @@ Interested contributors:
 * Charles Betz
 * David Bahn
 
+ TODO: Review Scrum Alliance CSM and CSPO learning objectives (available on web)
+
 == Understanding digital product management origins and influences
 
 === Understanding digital product management
