@@ -69,6 +69,7 @@ Style guide:
 === Automation & configuration
 * Identify basic components of an automation manager
 * Identify basic components of an configuration manager
+* Define immutability and explain why it is important
 * Describe the basic automation process
 * Write and execute a basic recipe
 * Describe the purpose and use of an API
