@@ -7,12 +7,12 @@ These machines can interoperate with each other in arbitrary topologies, exactly
 There are three primary ways in which instructors can provide laboratory simulations to students:
 
 * Simulation on instructor/student laptop
-* Simulation hosted on campus compute resources
+* Simulation hosted on campus computer resources
 * Simulation hosted on Cloud service provider(s)
 
 == Laptop simulation
 
-In the laptop simulation, the student must install all the base enabler software, e.g.:
+In the laptop simulation, the student must install all of the base enabler software, e.g.:
 
 * Virtualization engine (e.g. VirtualBox)
 * Image repository manager (e.g. Vagrant)
@@ -20,7 +20,7 @@ In the laptop simulation, the student must install all the base enabler software
 
 An SSH client and text editor are also helpful. 
 
-This in turn requires that the student have a sufficiently powerful laptop. Late-model computers with at least 8 gigabytes of RAM and 500 gigabytes of disk have been shown to be sufficient. 
+Installing the software and running the laptop simulation requires that the student has a sufficiently powerful laptop. Late-model computers with at least 8 gigabytes of RAM and 500 gigabytes of disk space have been shown to be sufficient. 
 
 Such a configuration can run about 5 to 15 virtual machines, depending on configuration.
 
@@ -36,13 +36,13 @@ If the campus is running true private Cloud, the characteristics of this approac
 
 In this approach, the virtual infrastructure is entirely hosted by one or more off-campus Cloud providers. Such providers have effectively infinite capacity, for a price, and therefore reference systems of great complexity can be created.
 
-Cloud providers also provide a variety of platform services that must be designed and built into the other two forms of simulation. Using such services however risks vendor lock-in. 
+Cloud providers also provide a variety of platform services that must be designed and built into the other two forms of simulation. Using such services, however, risks vendor lock-in. 
 
 Various Cloud providers have educational programs offering free resources to instructors, but these offers are limited and require re-application. 
 
 == Security concerns
-There are security concerns with any broad use of virtualization. The most significant is that virtual machines 
-should not be bridged to open networks without suitable hardening, which may not be trivial. A second concern is that images downloaded from the Internet can be infected with malware, but this should be less of an issue if well established repositories are used. 
+There are security concerns with any broad use of virtualization. The most significant security concern is that virtual machines 
+should not be bridged to open networks without suitable hardening, which may not be trivial. A second concern is that images downloaded from the Internet can be infected with malware, but this should be less of an issue if well-established repositories are used. 
 
 == Licensing concerns
 The ease with which software can be downloaded and installed also raises some classroom concerns. Some vendors make software available but still restrict its use via licensing terms. Some of this software may be available through widely used package managers. Instructors and their institutions should review the licensing terms of any software used in virtual classroom environments. (There are no known issues for very broadly used platforms such as Ubuntu Linux, but more specialized packages require more due diligence). 
