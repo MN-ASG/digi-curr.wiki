@@ -22,6 +22,7 @@
 * Jason Baker, University of St. Thomas
 * Murray Cantor, Aptage
 * Andrew Chapman, Waiariki Polytechnic, New Zealand
+* Nicole Forsgren, Ph.D., DevOps Research and Assessment 
 * Gene Kim, Author, The Phoenix Project
 * David Levitt, Metropolitan State University
 * Tom McGonagle, F5 & UniOps.org
