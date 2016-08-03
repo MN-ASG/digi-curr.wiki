@@ -108,3 +108,33 @@ This lab would introduce load drivers of various kinds to test the performance o
 === Auto-scaling lab
 This lab would extend the clustering and performance testing labs to demonstrate the principle of auto-scaling
 
+=== DevOps tools
+
+* Ansible allows users to manage systems via the lowest common denominator, SSH so there is no special configuration or setup, just write some playbooks and point them at your hosts.
+* Apache Mesos is a tool for cluster management and utilization for distributed applications in a DevOps world. 
+* Atlas provides visibility into infrastructure, including servers, containers, and virtual machines, in addition to configuration management and service discovery. 
+* Chef is ideal for DevOps provisioning, orchestration and configuration management; it supports auto rollback to previous versions, and provides real-time visibility into metrics and messages. 
+* Collectd/l are nifty little tools that gather and store statistics about systems for  measuring the values of multiple system metrics –they can monitor different parameters in parallel.
+* Consul is a useful tool for service discovery and configuration in modern –it can provide internal DNS names for services, act as a broker to help you sign and register names, and enable you to access service names instead of specific machines. 
+* Dataloop.IO has some nice features around dashboards and self-healing in a hosted monitoring market.
+* Docker is a tool for DevOps automation of application deployment inside software containers. It is useful for nearly any software project and infrastructure environment, and is especially helpful for managing dependencies and version inconsistencies. Docker containers wrap up a piece of software in a single, portable unit that contains everything it needs to run: code, runtime, system tools, system libraries and so on.
+* Drie.co is a PaaS solution aimed at being cloud vendor agnostic and it allows the end user to interact via API calls to deploy solutions in a secure manor across multiple cloud vendors.
+* ELK (Elasticsearch, Logstash, Kibana) Stack is useful collecting logs from all services, applications, networks, tools, servers, etc. into a single, centralized location for processing and business intelligence analysis. 
+*  FPM is a tool with the ability for generating packages for RedHat or Debian style systems in order to ensure consistency and agility.
+* GitHub tool has great forking and pull request features, and plugins that can connect with Jenkins to facilitate integration and deployment. 
+* GoCD is a tool pipeline management and visualization. 
+* Graphite and Grafana are two useful graph and dashboard builder for visualizing time series metrics  of data from on-premise systems, public cloud, private cloud and IoT systems.
+* GrayLog is useful for visualizing logs from multiple streams, for data analysis and reporting about the health of the system. 
+* GuardRail is a configuration-monitoring tool, with continuous supervision of the machine configuration state.
+* Jenkins is a tool with a great ecosystem of plugins and add-ons –it can be used to build code, create Docker containers, run tons of tests, and push to staging/production.
+* Kubernetes provide the management and control for making the best use of micro services deployments, and in some cases the traditional deployments using Pods.
+* Microsoft System Center Operations Manager (SCOM) is a legacy enterprise infrastructure monitoring and management tool that delivers comprehensive coverage for the Microsoft ecosystem of assets and devices installed on internal data centers or in the cloud. SCOM is useful for monitoring network and storage along with Unix-based systems. Since SCOM is a deep monitoring tool that collects data from many different systems, it generates a large volume of data and alerts that can overwhelm systems administrators and IT managers.
+* Monit is a tool for assuring that any given process on a machine is up and running –it can be used to restart a failed application such as an Apache process. 
+* New Relic is a tool for real-time in monitoring and managing web and mobile applications within cloud, hybrid and on-premise infrastructure. 
+* PagerDuty is a tool to help monitor the stability of your platform and services.
+* Puppet is best for DevOps automation and administration, and is a highly prescriptive, process-driven platform that does not allow shortcuts.
+* SaltStack is an event-driven, cloud infrastructure, automation tool for automating tasks within the devops workflow. SaltStack supports systems management for data automation, server provisioning, cloud building, and application configuration.
+* ServiceNow is a comprehensive service management tool, including service level management, financial management, incident management, availability management, change and release management and more. 
+* SolarWinds is a tool for managing and monitoring performance of a multivendor distributed network environment; metrics include performance, capacity and downtime. 
+* Splunk is a tool for finding and fixing issues in real time across the application lifecycle; it allows developers to visualize data from production environments without having to access production machines. Splunk helps users to embrace devops processes, including continuous integration and deployment.
+* Vistara is a comprehensive tool for monitoring heterogeneous multivendor assets and devices installed on-premise or in the cloud. It covers a wide swath of Microsoft and UNIX applications and systems, major enterprise vendors such as Oracle and Symantec, and top storage and networking technologies. Vistara records all user sessions, which provides an audit trail for tracing system changes and other events.
