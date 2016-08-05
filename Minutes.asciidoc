@@ -1,11 +1,28 @@
-= 2016-08-05 goals
+= 2016-08-05
 
+In person, extended session @ MNSCU office & remote
+
+* Firasat
+* Charlie
+* Mary L
+* Justin
+* Pat
+* Amos
+* Svetlana
+* Halbana
+
+=========
+
+
+Agenda:
 * Survey status
 * Pyramid
 * Evaluate target vs current state of deliverables completely
 * Production/communication strategy/logistics
 * Detailed review of content & identification of gaps
 * Advisory board engagement & discussions
+
+Minutes:
 
 
 
