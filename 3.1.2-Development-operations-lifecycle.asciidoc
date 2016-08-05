@@ -26,7 +26,7 @@ Design improved digital services and products in collaboration with a multi-disc
 * Describe the fundamental components of digital products (*is this meant to refer to technical components?*)
 * Identify and describe the various system intents (functional  and nonfunctional requirements)
 * Use user stories and experiences to construct effective system requirements 
-* Compare and contrast traditional requirements with user stories
+* Compare and contrast traditional requirements with user stories (Cockburn 2001)
 * Privacy concerns (particularly with cloud or external data)
 
 == Product Development
