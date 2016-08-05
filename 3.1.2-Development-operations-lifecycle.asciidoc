@@ -14,7 +14,6 @@ Style guide:
 Implement DevOps processes and functions to build, test, deploy and maintain software updates into a live environment in line with organizational standards. (Add additional introductory material here.)
 
 == Organizational Value 
-(*Maybe need better heading, but is umbrella for break-outs below*)
 
 * Describe the lifecycle of a digital product 
 * Describe the benefits to an organization in implementing the Development Operations Lifecycle
