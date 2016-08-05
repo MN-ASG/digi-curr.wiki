@@ -44,7 +44,7 @@ Focus groups: David still interested in doing them in January
 
 * Curricula -good progress on core, mapping / bridging to current courses is currently unaddressed
 
-* Infrastructure simulation - first solid draft is done, basis for ongoing iteration
+* Infrastructure simulation - first solid draft is done, basis for ongoing iteration. Discussion of developing/curating actual labs. Does Century College have resources/IP?
 
 * Seminar/Webinar: Recorded? Faculty to develop discussions of what they are doing and post to MNSCU Youtube channel
 
