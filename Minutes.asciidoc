@@ -2,6 +2,8 @@
 
 In person, extended session @ MNSCU office & remote
 
+== Attendees
+
 * Firasat
 * Charlie
 * Mary L
@@ -11,24 +13,34 @@ In person, extended session @ MNSCU office & remote
 * Svetlana
 * Halbana
 
-=========
 
-
-Agenda:
+== Agenda
 * Survey status
 * Evaluate target vs current state of deliverables completely
 * Production/communication strategy/logistics
 * Detailed review of content & identification of gaps
 * Advisory board engagement & discussions
 * Pyramid
+* What is the future of this effort?
 
-Minutes:
+== Minutes
+=== Survey current
 * 19 people have responded so far
 * Survey is appropriate to any location
 * Amos sent out to SIGITE
 * Request: Please take, please send out to colleagues in academia & business
+* Firasat to send to entire MNSCU faculty
+* Please put it out on social media 
+* You can link to https://www.linkedin.com/pulse/higher-education-survey-agile-digital-charles-betz
 
 
+
+=== Current state of deliverables
+
+Survey & focus group: survey progressing well as above
+
+Charlie - discussions w/advisory will happen, perhaps in lieu of focus groups
+Focus groups: David still interested in doing them in January
 
 
 
