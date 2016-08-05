@@ -42,7 +42,9 @@ In person, extended session @ MNSCU office & remote
 Charlie - discussions w/advisory will happen, perhaps in lieu of focus groups
 Focus groups: David still interested in doing them in January
 
-* Curricula -good progress on core, mapping / bridging to current courses is currently unaddressed
+* Curricula -good progress on core
+** Goal: content complete by OOB 8/22 
+* mapping / bridging to current courses is currently unaddressed
 
 * Infrastructure simulation - first solid draft is done, basis for ongoing iteration. Discussion of developing/curating actual labs. Does Century College have resources/IP?
 
