@@ -49,6 +49,8 @@ The following are courses typically seen in curricula, with suggestions as to in
 
 === Software engineering
 
+=== Security (various courses)
+
 == Course-specific recommendations
 
 === Product Management Competency Area
