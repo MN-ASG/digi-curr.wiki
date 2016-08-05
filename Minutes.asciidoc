@@ -72,6 +72,10 @@ Agreement that we will pursue this when content is stabilized - will help promot
 
 OER Commons / MNSCU can host the final report & links to resources 
 
+=== Learning objectives
+
+Agreement to keep LOs but need more context language that they are more intended as examples - not a master, authoritative list - similar to MSIS approach - also, if LOs can become competencies, this is better. 
+
 = 2016-07-26
 
 * Svetlana
