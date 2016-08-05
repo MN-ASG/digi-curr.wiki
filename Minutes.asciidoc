@@ -1,7 +1,13 @@
 = 2016-08-05 goals
 
+* Survey status
 * Pyramid
 * Evaluate target vs current state of deliverables completely
+* Production/communication strategy/logistics
+* Detailed review of content & identification of gaps
+* Advisory board engagement & discussions
+
+
 
 = 2016-07-26
 
