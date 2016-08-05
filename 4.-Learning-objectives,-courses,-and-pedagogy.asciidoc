@@ -33,6 +33,22 @@ _LOs to be mapped to competencies_
 
 * Question of IS management – 2 year vs 4 yr
 
+== Typical current curricula
+
+The following are courses typically seen in curricula, with suggestions as to incorporating digital curricula without necessarily creating new courses. 
+
+=== Requirements management
+
+=== Project management
+
+=== Systems analysis
+
+=== Technical documentation
+
+=== Applications development
+
+=== Software engineering
+
 == Course-specific recommendations
 
 === Product Management Competency Area
