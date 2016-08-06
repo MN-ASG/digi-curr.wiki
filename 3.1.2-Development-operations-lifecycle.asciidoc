@@ -11,7 +11,7 @@ Style guide:
  * Learning objectives: bulleted plain text ("* " before each).
 
 
-Implement DevOps processes and functions to build, test, deploy and maintain software updates into a live environment in line with organizational standards. (Add additional introductory material here.)
+Implement agile processes and functions to build, test, deploy and maintain software updates quickly into a live environment while maintaining organizational standards. (Add additional introductory material here.)
 
 == Organizational Value 
 
@@ -61,6 +61,7 @@ Test software functionality and new digital services to validate performance, us
 * Implement monitoring for network & infrastructure testing
 * Implement monitoring for program/feature availability (*Need better wording... Thinking of remote API/service availability*)
 * Use tools for bug reporting and tracking 
+* Explain testing for reliability vs testing for features.
 
 == Product Delivery 
 * Implement automated and dynamic DevOps environments to support delivery teams 
