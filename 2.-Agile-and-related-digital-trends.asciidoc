@@ -34,8 +34,7 @@ As educators and scholars we operate in society and must come to terms with ambi
 
 === Information Technology (IT)
 
-Information Technology has a problematic history of definition. 
-As noted in the 2005 core report, “Information technology is a label that has two meanings. In the broadest sense, the term information technology is often used to refer to all of computing. In academia, it refers to undergraduate degree programs that prepare students to meet the computer technology needs of business, government, healthcare, schools, and other kinds of organizations. In some nations, other names are used for such degree programs.” (Shackelford et al., 2005), p. 14. 
+Information Technology has a problematic history of definition. As noted in the 2005 ACM "Computing Curricula 2005: The Overview Report":  “Information technology is a label that has two meanings. In the broadest sense, the term information technology is often used to refer to all of computing. In academia, it refers to undergraduate degree programs that prepare students to meet the computer technology needs of business, government, healthcare, schools, and other kinds of organizations. In some nations, other names are used for such degree programs.” (Shackelford et al., 2005), p. 14. 
 Because of the ambiguity of the IT term in particular, we will qualify its use by (e.g.) using terms such as “the IT 2008 curriculum” or “the CC2005 IT discipline scope.” 
 
 === Agile and the Agile ecosystem
@@ -44,7 +43,9 @@ The term “Agile” is also contentious. Properly and strictly speaking, it ref
 However, those principles have proven remarkably influential, such that they have been claimed as inspiration in a variety of domains beyond the original intent of their authors. There are books on Agile Hiring (Sean Landis, 2011), Agile Contracts (Opelt, Gloger, Pfarl, & Mittermayr, 2013), and Agile Organization Design (Narayam, 2015). 
 
 Agile influences are seen “upstream”, e.g. in practices such as Lean UX and Lean Startup (Ries, 2011). Their “downstream” influence is seen in the current “DevOps” movement (Bass et al., 2015; Humble & Farley, 2011; Kim, Behr, & Spafford, 2013). Other industry themes may or may not be directly influenced by Agile, but seem at least consistent in spirit, e.g. Lean Accounting and Beyond Budgeting. 
+
 Conversely, various Agile thinkers and practitioners have brought in influences from fields other than software engineering. Lean thinking has long been seen as compatible with Agile principles (Poppendieck & Poppendieck, 2003, 2007). The Theory of Constraints (Goldratt & Cox, 2004) is reflected in works such as (Kim et al., 2013; Larman & Vodde, 2009). Product management approaches and insights (Reinertsen, 2009; Takeuchi & Nonaka, 1986) have influenced practices such as Scrum (Schwaber & Sutherland, 2012), Kanban (Anderson, 2010), and the Scaled Agile Framework (Leffingwell, 2011). Other influences include systems theory (seen e.g. in (Larman & Vodde, 2009)) and even control theory (as in (Kennaley, 2010)). 
+
 Because of this breadth, we strive to use the term “Agile ecosystem” when referring to concepts or practices not directly represented in the original Agile manifesto. We do capitalize the word “Agile” as we still recognize the central influence of the Agile Manifesto. 
 
 === DevOps
@@ -57,4 +58,5 @@ The Agile origins of DevOps are clear; a watershed moment in its evolution was a
 === Digital
 
 Finally, the term “digital” (as in “digital transformation”) has a great deal of currency (Westerman, Calméjane, Bonnet, Ferraris, & McAfee, 2011; Westerman, Tannou, Bonnet, Ferraris, & McAfee, 2012). This paper suggests a pragmatic definition of “digital transformation” as “the increasing IT component of all that we know, use, experience, and consume.” (“IT” being defined in the broadest sense of applied computing.)
-It is this paper’s contention that digital management necessarily implies DevOps and the Agile ecosystem, but is itself a broader concept. Where the ecosystem’s boundaries become unclear, we switch to the word “digital.” In particular, the concerns and practices of web-scale IT (Allspaw & Robbins, 2010; Limoncelli et al., 2014), while compatible, are not usually conflated with Agile, and seem to imply some distinction even from DevOps. Other frequently mentioned “digital” concerns include Internet of Things, social media, analytics, mobility, and Cloud. 
+
+It is our contention that digital management necessarily implies DevOps and the Agile ecosystem, but is itself a broader concept. Where the ecosystem’s boundaries become unclear, we switch to the word “digital.” In particular, the concerns and practices of web-scale IT (Allspaw & Robbins, 2010; Limoncelli et al., 2014), while compatible, are not usually conflated with Agile, and seem to imply some distinction even from DevOps. Other frequently mentioned “digital” concerns include Internet of Things, social media, analytics, mobility, and Cloud. 
