@@ -11,6 +11,8 @@ Style guide:
  === Competencies (three "===")
  * Learning objectives: bulleted plain text ("* " before each).
 
+Instructors interested in this competency area in particular are encouraged to review the notes on https://github.com/MN-ASG/digi-curr/wiki/Digital-labs-and-simulations[Digital Labs and Simulations]
+
 ==  Virtualization
 === Virtualization Basics
 * Explain the basic purpose of virtualization (concept, hypervisor, etc.)
