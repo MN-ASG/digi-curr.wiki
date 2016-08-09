@@ -4,11 +4,12 @@ See https://github.com/MN-ASG/digi-curr
 
 Digital transformation is accelerating throughout the economy. With the top four companies (by market capitalization) all technology companies, the New York Times recently questioned whether the term "technology company" remained meaningful. Information technology increasingly pervades every corner of the economy and society, and (in the words of venture capitalist Mark Andreessen), "Software is eating the world." 
 
-As General Electric CIO Jim Fowler notes:
+Significant changes are seen in how computing and technology work is performed. As General Electric CIO Jim Fowler notes:
 
 _“When I am in business meetings, I hear people talk about digital as a function or a role. It is not. Digital is a capability that needs to exist in every job. Twenty years ago, we broke ecommerce out into its own organization, and today ecommerce is just a part of the way we work. That's where digital and IT are headed; IT will be no longer be a distinct function, it will just be the way we work._
 
 _[W]e've moved to a flatter organizational model with "teams of teams" who are focused on outcomes. These are colocated groups of people who own a small, minimal viable product deliverable that they can produce in 90 days. The team focuses on one piece of work that they will own through its complete lifecycle…in [the “back office”] model, the CIO controls infrastructure, the network, storage, and makes the PCs run. The CIOs who choose to play that role will not be relevant for long…” (Heller, 2016)_
+
 
 
 == Goals
