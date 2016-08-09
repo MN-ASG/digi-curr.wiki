@@ -48,7 +48,7 @@ The next section discusses these areas in general, and is followed by the fully 
 * More attention is needed to questions of demand and work management in the context of complex, stressed digital organizations (e.g. applied queuing theory)
 * Courses teaching IT management should consider insights from operations management, human factors, systems theory, and other established domains.
 * In the interests of supporting organizations of all sizes, courses should teach a scalable (down as well as up) approach to IS/IT management concerns such as process management, governance, and resource management.
-* A more objective, critical approach to industry frameworks (ITIL, PMBOK, etc) as the basis for curricula guidance is needed. 
+* A more objective, critical approach to industry frameworks (CMMI, ITIL, PMBOK, etc) as the basis for curricula guidance is needed. 
 
 === Organization & Culture
 * Questions of collaboration and culture are becoming more and more critical. How are product-centric teams including business analysts, developers and engineers to be managed? Recent research by Google indicates that certain cultural factors, including psychological safety, are common across high-performing teams (Rozovsky, 2015). This is also suggested in the annual State of DevOps reports (Forsgren, 2016). 
