@@ -2,7 +2,9 @@ See https://github.com/MN-ASG/digi-curr
 
 == Executive Summary
 
-(to be written last)
+Digital transformation is accelerating throughout the economy. With the top four companies (by market capitalization) all technology companies, the New York Times recently questioned whether the term "technology company" remained meaningful. Information technology increasingly pervades every corner of the economy and society, and (in the words of venture capitalist Mark Andreessen), "Software is eating the world." 
+
+
 
 == Goals
 
