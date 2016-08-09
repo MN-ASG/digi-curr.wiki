@@ -4,6 +4,7 @@ Interested contributors:
 * Justin Opatrny
 * Mary Mosman
 * Pat Paulson
+* Charles Betz
 
 Style guide:
 
