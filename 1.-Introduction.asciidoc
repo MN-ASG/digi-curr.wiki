@@ -13,9 +13,8 @@ _[W]e've moved to a flatter organizational model with "teams of teams" who are f
 Fowler echoes the strategic concerns and directions of leading CIOs around the world. And beneath his words lie fundamentally new approaches to delivering IT and digital  value. These approaches carry a number of names, but the term “Agile” is prominent, with a number of variants (DevOps, Lean IT, Lean Product Development, Web-scale IT, Lean UX, and so forth). These trends, decades in the making, cannot be dismissed as "flavor of the month" or a fad. 
 
 Technologies come and go, and it is appropriate that education professionals focus on underlying principles and practices. Curricula are expensive to change, and commercial training exists for good reason. As stated in the joint ACM/IEEE/AIS publication Computing Curricula 2005: The Overview Report:
-Institutions tend to be cautious and conservative, and the complex nature of academic degree programs means that it is difficult to implement significant changes rapidly… the pace of change in computing is quite rapid, while
- the pace of institutional change generally can be quite slow . . .
- (Shackelford et al., 2005)
+
+_"Institutions tend to be cautious and conservative, and the complex nature of academic degree programs means that it is difficult to implement significant changes rapidly… the pace of change in computing is quite rapid, while the pace of institutional change generally can be quite slow . . ."_ (Shackelford et al., 2005)
 
 However, we are not faced today with merely another ephemeral technology cycle. Rather, we are experiencing a generational change in foundational models of IT-related delivery and execution, in response to accelerating digital transformation. 
 
