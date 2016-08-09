@@ -26,7 +26,9 @@ Startups; large, established firms; and now mid-size companies are embracing the
 
 This report is intended as a _reference for developing next generation computing-related curricula appropriate to the new digital economy_. It is not itself a curriculum. 
 
-The fundamental intent of this document is to *open a space* for institutional and faculty experimentation. The Agile movement that inspires so much of today's transformation emphasizes themes of experimentation and self-organization, and it would indeed be ironic for any report to attempt to mandate a standard "Agile Curriculum." However, these new developments are broad and complex, and it is our hope that this report is of service to faculty who may be starting to hear from local advisory boards and students about these new methods and approaches. 
+The fundamental intent of this document is to *open a space* for institutional and faculty experimentation. The Agile movement that inspires so much of today's transformation emphasizes themes of experimentation and self-organization, and it would indeed be ironic for any report to attempt to mandate a standard "Agile Curriculum." 
+
+However, these new developments are broad and complex, and it is our hope that this report is of service to faculty who may be starting to hear from local advisory boards and students about these new methods and approaches. 
 
 == Approach
 This discussion is not intended to be a comprehensive disciplinary model curriculum (e.g., Information Systems or Information Technology as a whole), but rather highlights certain topics of particular concern. 
