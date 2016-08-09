@@ -17,3 +17,5 @@ Digital Service Plays
 * Manage security and privacy through reusable processes
 * Use data to drive decisions
 * Default to open
+
+Also see https://18f.gsa.gov/tags/digital-acquisition-accelerator/
