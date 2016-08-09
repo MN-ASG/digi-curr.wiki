@@ -1,4 +1,6 @@
-In order to support digital competencies and learning objectives, a platform simulation can be effective. Abstract explanations of complex system interactions (e.g. narratives accompanied by architectural diagrams) come alive when supported with direct, hands-on experience. Fortunately, modern computing hardware combined with powerful open source software opens up educational possibilities unimaginable even ten years ago. 
+In order to support digital competencies and learning objectives, a platform simulation can be effective. Abstract explanations of complex system interactions (e.g. narratives accompanied by architectural diagrams) come alive when supported with direct, hands-on experience. Lab-centric "flipped" models further encourage experiential learning. 
+
+Fortunately, modern computing hardware combined with powerful open source software opens up educational possibilities unimaginable even ten years ago. 
 
 It is possible to create and operate complex digital pipelines entirely as virtualized infrastructure. The software required to do this is powerful, reliable, and free for academic use. While we do not endorse any particular products at this time, some faculty have found that HashiCorp Vagrant and Oracle VirtualBox are a useful combination. Once installed, launching any number of fully configured virtual machines (based on open source operating systems such as Ubuntu or CentOS) from online repositories is exceedingly simple and fast.
 
