@@ -80,6 +80,7 @@ Instructors interested in this competency area in particular are encouraged to r
 * Configure a virtual machine using Infrastructure as Code techniques
 ** All configurations, software installations, network settings should be defined through a configuration manager (examples: Chef, Puppet, Ansible, Salt Stack)
 ** Shell scripting is another approach, but less preferred.
+* Configure multiple virtual machines or containers via Infrastructure as Code to instantiate as a functioning distributed system.
 
 
 == Containerization
