@@ -53,8 +53,8 @@ The ease with which software can be downloaded and installed also raises some cl
 |====
 ||Laptop|On-campus|Cloud
 |Network requirements
-|Each laptop must have high bandwidth connection
-|Campus server must have high bandwidth connection; clients must have medium bandwidth to server
+|Each laptop must have high bandwidth connection to Internet
+|Campus server must have high bandwidth connection or be pre-loaded with appropriate images (note that this topology can work for remote or offline locations); clients must have medium bandwidth to server
 |Clients must have medium bandwidth to Cloud provider
 |Security
 |VMs on laptop should not be bridged to external network
