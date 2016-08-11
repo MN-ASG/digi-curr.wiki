@@ -109,9 +109,12 @@ Instructors interested in this competency area in particular are encouraged to r
 * Identify the basic elements of a monitoring system, such as event, alert, log, dashboard (Beyer 2016), chapter 5
 * Configure a basic monitoring capability using infrastructure as code techniques
 
-=== Load and capacity
-* Describe the role of a Content Delivery Network (
-* 
+=== Designing for scale
+* Identify the CAP theorem and its tradeoffs (Brewer and Fox, 1999, Limoncelli 2014 chapter 1)
+* Identify and define the axes (horizontal, functional, lookup) of the AKF Scaling Cube (Abbott 2015, Limoncelli 2014 chapter 5)
+* Identify types and methods of load balancing (Limoncelli 2014 chapter 5, Beyer 2016 ch. 19-20)
+* Describe the role of a Content Delivery Network (Allspaw 2010 chapter 9, Limoncelli 2014 chapter 5)
+* Describe approaches (rolling, canary, feature toggles, etc) for upgrading large-scale, live services (Limoncelli 2014 chapter 11)
 
 === Operational disruption
 
