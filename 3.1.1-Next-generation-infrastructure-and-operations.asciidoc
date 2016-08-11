@@ -92,6 +92,7 @@ Instructors interested in this competency area in particular are encouraged to r
 ** Use shell scripting to configure the VM
 ** Use policy-driven configuration manager to configure the VM (examples: Chef, Puppet, Ansible, Salt Stack)
 * Configure multiple virtual machines or containers via Infrastructure as Code to instantiate as a functioning distributed system within a contained sandbox network.
+* Upload infrastructure artifacts for collaboration into version control system.
 
 === Software-Defined Networking
 * Define concept of Software-Defined Networking
