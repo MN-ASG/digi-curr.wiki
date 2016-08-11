@@ -24,16 +24,7 @@ Product management is primarily covered in section 3.1.3; operations in section 
 * Identify and describe the importance of the Agile manifesto (Agile Alliance 2001)
 * Identify the core practices of eXtreme Programming (Beck, 2000)
 * Define and distinguish iterative and incremental development (Agile Alliance 2016)
-
-=== Application management approaches
-
-=== Design Considerations
 * Define and distinguish Behavior Driven Development, Acceptance Test Driven Development, and Test Driven Development (Agile Alliance 2016).
-
-* Design to facilitate alternative user inputs, data storage, outputs and processing requirements
-* Discuss design & development considerations for cloud vs data center
-* Mitigate security concerns with product/feature design
-* Identify the 12-factor approach to application architecture and development (Wiggins 2012)
 
 
 === Product Conception  
@@ -45,6 +36,15 @@ Design improved digital services and products in collaboration with a multi-disc
 * Identify and describe various approaches to describing system intent (traditional functional  and nonfunctional requirements, use cases, user stories, behavior-driven design)
 * Demonstrate the use of user stories and experiences to construct effective system requirements 
 * Compare and contrast traditional requirements with user stories (Cockburn 2001)
+
+=== Application design 
+* Identify the 12-factor approach to application architecture and development (Wiggins 2012)
+* Define refactoring, and explain the importance of test-driven development in supporting refactoring (Fowler 1999)
+
+* Design to facilitate alternative user inputs, data storage, outputs and processing requirements
+* Discuss design & development considerations for cloud vs data center
+* Mitigate security concerns with product/feature design
+
 
 === Product Development
 Construct improved digital services and products in collaboration with a multi-disciplinary team of business users, designers, developers, testers and operations analysts.
