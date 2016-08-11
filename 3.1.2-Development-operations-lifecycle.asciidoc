@@ -46,9 +46,7 @@ Design improved digital services and products in collaboration with a multi-disc
 === Development Considerations
 (*General thought here, don't replicate everything about software development, only things important for this style.*)
 
-* Implement DevOps approaches to improve the delivery and update of digital products and services (*Are these the items below? This doesn't seem to be specific enough...*) 
-* Use iterative development practices to write code to meet product/feature requirements 
-* Use configuration management to provide a standard desktop development environment 
+* Describe how infrastructure as code and virtualization can support a standard desktop development environment (Hashimoto, 2013) 
 * Use version control to maintain product/feature code
 * Use version control features such as branching and merging to support iterative product/feature development
 * Identify various branching strategies (release, feature, team, no branching) and their pros and cons (Humble 2011 chapter 14)
@@ -109,3 +107,7 @@ _see section 3.1.1 for in depth coverage of operations; the intent here is to fo
 * Implement procedures to manage staff workload and limit work-in-progress
 * Compare and contrast different organizational styles of DevOps implementations 
 * Review existing cloud environments to develop more efficient and effective uses of digital service technologies
+
+== Material needing citation or clearer instructional aspect
+
+* Implement DevOps approaches to improve the delivery and update of digital products and services (*Are these the items below? This doesn't seem to be specific enough...*) 
