@@ -84,7 +84,7 @@ Test software functionality and new digital services to validate performance, us
 
 === Configuration management
 
-== Feedback: importance and managing
+== Relationship to other competency areas
 
 === Product Delivery 
 * Implement automated and dynamic DevOps environments to support delivery teams 
