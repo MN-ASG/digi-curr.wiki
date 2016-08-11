@@ -16,9 +16,8 @@ Implement agile processes and functions to build, test, deploy and maintain soft
 
 == Organizational Value 
 
-* Describe the lifecycle of a digital product 
-* Describe the benefits to an organization in implementing the Development Operations Lifecycle
-* Describe the challenges to an organization in implementing the Development Operations Lifecycle
+* Describe benefits (faster feedback, better stability) to an organization in implementing continuous delivery (Humble 2011 chapter 1)
+* Describe the challenges to an organization in implementing continuous delivery
 
 == Product Conception  
 _See 3.1.3 for details on product management; intent here is product management's role within the end to end lifecycle_
