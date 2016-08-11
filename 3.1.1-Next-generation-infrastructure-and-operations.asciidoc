@@ -91,8 +91,8 @@ Instructors interested in this competency area in particular are encouraged to r
 ** Shell scripting is another approach, but less preferred.
 * Configure multiple virtual machines or containers via Infrastructure as Code to instantiate as a functioning distributed system.
 
-
-=== Software-Defined Networking(?)
+=== Software-Defined Networking
+* Define concept of Software-Defined Networking
 * Describe network function virtualization
 
 == Site reliability engineering
