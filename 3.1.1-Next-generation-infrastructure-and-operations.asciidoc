@@ -97,12 +97,13 @@ Instructors interested in this competency area in particular are encouraged to r
 
 == Site reliability engineering
 === Staffing concerns
-* Describe Google's approach to staffing Site Reliability Engineering teams (Beyer 2016), chapter 1
+* Describe Google's approach to staffing Site Reliability Engineering teams (Beyer 2016 chapter 1)
 * Describe Google's approach to managing the workloads for Site Reliability Engineering teams (Beyer 2016), chapter 1
 
 === Availability and risk
-* Describe how cost scales (exponentially) with increasing reliability (Beyer 2016), chapter 3
+* Describe how cost scales (exponentially) with increasing reliability (Beyer 2016 chapter 3)
 * Describe the opportunity cost of availability investments (Beyer 2016), chapter 3
+* Describe why Google implemented an "error budget" (Limoncelli 2014 chapter 19, Beyer 2016 chapter 1)
 
 === Automation and operations
 * Identify Google's definition  of "toil" (Beyer 2016), chapter 5
@@ -117,8 +118,13 @@ Instructors interested in this competency area in particular are encouraged to r
 * Describe approaches (rolling, canary, feature toggles, etc) for upgrading large-scale, live services (Limoncelli 2014 chapter 11)
 
 === Operational disruption
+* Identify key characteristics of complex systems and how they fail (Allspaw 2010, chapter 7)
+* Identify elements of an incident management process (Beyer 2016 ch. 14)
+* Identify and define the roles and responsibilities of the incident command post (Beyer 2016 ch. 14, Limoncelli 2014 chapter 15)
 
-=== Causal analysis and remediation
-* 
+=== Causal analysis, mitigation, and remediation
+* Identify elements of postmortem processes (Beyer 2016 ch. 15, Allspaw 2010 chapter 13)
+* Compare and contrast causal analysis approaches focusing on human failure and accountability, versus blameless approaches (Dekker 2014)
+
 
  feedback & control theory, e.g. http://shop.oreilly.com/product/0636920028970.do - increasing attention to this topic in SRE
