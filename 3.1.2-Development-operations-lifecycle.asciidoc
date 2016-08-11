@@ -14,9 +14,9 @@ Style guide:
 
 Implement agile processes and functions to build, test, deploy and maintain software updates quickly into a live environment while maintaining organizational standards.
 
-As one of five major competency areas, this section has a specific scope focused on the end to end delivery pipeline, its components, and its enabling of fast feedback. 
+As one of the five competency areas, this section has a specific scope focused on the end to end delivery pipeline, its components, and its enabling of fast feedback. 
 
-Product management is primarily covered in section 3.1.3; operations in section 3.1.2, and culture (including continual learning) is covered in 3.1.5
+Product management is primarily covered in section 3.1.3; operations in section 3.1.1, and culture (including continual learning) is covered in 3.1.5
 
 == Agile and related software development practices 
 
@@ -32,7 +32,6 @@ _See 3.1.3 for details on product management; intent here is product management'
  
 Design improved digital services and products in collaboration with a multi-disciplinary team of business users, designers, developers, testers and operations analysts. 
 
-* Describe the fundamental components of digital products (*is this meant to refer to technical components?*)
 * Identify and describe various approaches to describing system intent (traditional functional  and nonfunctional requirements, use cases, user stories, behavior-driven design)
 * Demonstrate the use of user stories and experiences to construct effective system requirements 
 * Compare and contrast traditional requirements with user stories (Cockburn 2001)
