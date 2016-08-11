@@ -129,5 +129,8 @@ Instructors interested in this competency area in particular are encouraged to r
 * Identify elements of postmortem processes (Beyer 2016 ch. 15, Allspaw 2010 chapter 13)
 * Compare and contrast causal analysis approaches focusing on human failure and accountability, versus blameless approaches (Dekker 2014)
 
+=== Security and privacy
+* Identify and describe privacy concerns (particularly with cloud or external data)
+
 
  feedback & control theory, e.g. http://shop.oreilly.com/product/0636920028970.do - increasing attention to this topic in SRE
