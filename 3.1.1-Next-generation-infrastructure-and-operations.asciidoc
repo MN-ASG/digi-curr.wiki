@@ -97,7 +97,18 @@ Instructors interested in this competency area in particular are encouraged to r
 
 == Site reliability engineering
 === Staffing concerns
-* Describe Google's approach to staffing Site Reliability Engineering teams (Beyer 2016)
-* Describe Google's approach to managing the workloads for Site Reliability Engineering teams (Beyer 2016)
+* Describe Google's approach to staffing Site Reliability Engineering teams (Beyer 2016), chapter 1
+* Describe Google's approach to managing the workloads for Site Reliability Engineering teams (Beyer 2016), chapter 1
+
+=== Availability and risk
+* Describe how cost scales (exponentially) with increasing reliability (Beyer 2016), chapter 3
+* Describe the opportunity cost of availability investments (Beyer 2016), chapter 3
+
+=== Automation and operations
+* Identify Google's definition  of "toil" (Beyer 2016), chapter 5
+* Identify the basic elements of a monitoring system, such as event, alert, log, dashboard (Beyer 2016), chapter 5
+
+=== Load and capacity
+
 
  feedback & control theory, e.g. http://shop.oreilly.com/product/0636920028970.do - increasing attention to this topic in SRE
