@@ -40,6 +40,15 @@ Instructors interested in this competency area in particular are encouraged to r
 * Describe unique requirements of VM guests
 * Identify common add-on security (e.g. hypervisor firewall, AV, etc.)
 
+=== Containerization
+* Describe the purpose of containerization
+* Describe the differences between containers and virtual machines
+* Describe the benefits of using containers versus virtual machines
+* Describe the basic components of a container solution
+* Install, configure, manage and destroy LXC Linux container
+
+ IDEA:  Check VM/cloud class learning objectives and certification objectives for additional ideas (but not to tie directly to any one)
+
 == Cloud
 
 === Cloud Basics (see CSA and NIST)
@@ -83,19 +92,11 @@ Instructors interested in this competency area in particular are encouraged to r
 * Configure multiple virtual machines or containers via Infrastructure as Code to instantiate as a functioning distributed system.
 
 
-== Containerization
-* Describe the purpose of containerization
-* Describe the differences between containers and virtual machines
-* Describe the benefits of using containers versus virtual machines
-* Describe the basic components of a container solution
-* Install, configure, manage and destroy LXC Linux container
-
- IDEA:  Check VM/cloud class learning objectives and certification objectives for additional ideas (but not to tie directly to any one)
-
-== Software-Defined Networking(?)
+=== Software-Defined Networking(?)
 * Describe network function virtualization
 
 == Site reliability engineering
+=== Staffing concerns
 * Describe Google's approach to staffing Site Reliability Engineering teams (Beyer 2016)
 * Describe Google's approach to managing the workloads for Site Reliability Engineering teams (Beyer 2016)
 
