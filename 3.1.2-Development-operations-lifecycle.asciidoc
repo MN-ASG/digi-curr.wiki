@@ -17,7 +17,8 @@ Implement agile processes and functions to build, test, deploy and maintain soft
 == Organizational Value 
 
 * Describe benefits (faster feedback, better stability) to an organization in implementing continuous delivery (Humble 2011 chapter 1)
-* Describe challenges to an organization in implementing continuous delivery
+* Describe challenges to an organization in implementing continuous delivery (Humble 2011)
+* List and describe the "Three Ways of DevOps" (Flow, Feedback, Continual Learning) according to Kim et al (Kim 2013, Kim 2016)
 
 == Product Conception  
 _See 3.1.3 for details on product management; intent here is product management's role within the end to end lifecycle_
