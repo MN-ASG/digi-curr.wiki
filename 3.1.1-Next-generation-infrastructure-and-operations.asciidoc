@@ -107,8 +107,13 @@ Instructors interested in this competency area in particular are encouraged to r
 === Automation and operations
 * Identify Google's definition  of "toil" (Beyer 2016), chapter 5
 * Identify the basic elements of a monitoring system, such as event, alert, log, dashboard (Beyer 2016), chapter 5
+* Configure a basic monitoring capability using infrastructure as code techniques
 
 === Load and capacity
 
+=== Operational disruption
+
+=== Causal analysis and remediation
+* 
 
  feedback & control theory, e.g. http://shop.oreilly.com/product/0636920028970.do - increasing attention to this topic in SRE
