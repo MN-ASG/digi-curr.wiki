@@ -90,11 +90,13 @@ Instructors interested in this competency area in particular are encouraged to r
 * Describe the basic components of a container solution
 * Install, configure, manage and destroy LXC Linux container
 
-IDEA:  Check VM/cloud class learning objectives and certification objectives for additional ideas (but not to tie directly to any one)
+ IDEA:  Check VM/cloud class learning objectives and certification objectives for additional ideas (but not to tie directly to any one)
 
-=== Software-Defined Networking(?)
+== Software-Defined Networking(?)
 * Describe network function virtualization
 
 == Site reliability engineering
+* Describe Google's approach to staffing Site Reliability Engineering teams (Beyer 2016)
+* Describe Google's approach to managing the workloads for Site Reliability Engineering teams (Beyer 2016)
 
 cbetz suggestion: feedback & control theory, e.g. http://shop.oreilly.com/product/0636920028970.do - increasing attention to this topic in SRE
