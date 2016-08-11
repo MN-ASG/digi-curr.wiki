@@ -18,8 +18,7 @@ As one of five major competency areas, this section has a specific scope focused
 
 Product management is primarily covered in section 3.1.3; operations in section 3.1.2, and culture (including continual learning) is covered in 3.1.5
 
-== Agile software development practices and related
-_see also section 3.1.1_
+== Agile and related software development practices 
 
 === Core Agile practices
 * Identify and describe the importance of the Agile manifesto (Agile Alliance 2001)
