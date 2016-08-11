@@ -110,6 +110,8 @@ Instructors interested in this competency area in particular are encouraged to r
 * Configure a basic monitoring capability using infrastructure as code techniques
 
 === Load and capacity
+* Describe the role of a Content Delivery Network (
+* 
 
 === Operational disruption
 
