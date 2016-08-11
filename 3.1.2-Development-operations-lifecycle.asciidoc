@@ -63,6 +63,18 @@ Construct improved digital services and products in collaboration with a multi-d
 * Describe challenges to an organization in implementing continuous delivery (Humble 2011)
 * List and describe the "Three Ways of DevOps" (Flow, Feedback, Continual Learning) according to Kim et al (Kim 2013, Kim 2016)
 
+== Product Testing
+Test software functionality and new digital services to validate performance, user and  organizational requirements
+
+* Compare and contrast various automated testing tools
+* Explain A/B testing and how it is implemented
+* Develop and execute unit, integration and system testing
+* Validate each new release and deployment for reliability of new features
+* Implement monitoring for network & infrastructure testing
+* Implement monitoring for program/feature availability (*Need better wording... Thinking of remote API/service availability*)
+* Use tools for bug reporting and tracking 
+* Explain testing for reliability vs testing for features.
+
 === Pipeline overview
 * Identify the core components to a Continuous Delivery pipeline (Kim 2016 Part III)
 
@@ -75,17 +87,7 @@ Construct improved digital services and products in collaboration with a multi-d
 
 == Feedback: importance and managing
 
-== Product Testing
-Test software functionality and new digital services to validate performance, user and  organizational requirements
 
-* Compare and contrast various automated testing tools
-* Explain A/B testing and how it is implemented
-* Develop and execute unit, integration and system testing
-* Validate each new release and deployment for reliability of new features
-* Implement monitoring for network & infrastructure testing
-* Implement monitoring for program/feature availability (*Need better wording... Thinking of remote API/service availability*)
-* Use tools for bug reporting and tracking 
-* Explain testing for reliability vs testing for features.
 
 == Product Delivery 
 * Implement automated and dynamic DevOps environments to support delivery teams 
