@@ -46,7 +46,6 @@ Design improved digital services and products in collaboration with a multi-disc
 === Product Development
 Construct improved digital services and products in collaboration with a multi-disciplinary team of business users, designers, developers, testers and operations analysts.
 
-
 === Development Considerations
 (*General thought here, don't replicate everything about software development, only things important for this style.*)
 
@@ -82,7 +81,17 @@ Test software functionality and new digital services to validate performance, us
 === Pipeline overview
 * Identify the core components to a Continuous Delivery pipeline (Kim 2016 Part III)
 
-=== Configuration management
+=== Source control
+
+=== Build management
+
+=== Automated testing
+
+=== Code analysis
+
+=== Package management
+
+=== Deployment
 
 == Relationship to other competency areas
 
