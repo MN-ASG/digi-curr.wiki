@@ -100,4 +100,4 @@ Instructors interested in this competency area in particular are encouraged to r
 * Describe Google's approach to staffing Site Reliability Engineering teams (Beyer 2016)
 * Describe Google's approach to managing the workloads for Site Reliability Engineering teams (Beyer 2016)
 
-cbetz suggestion: feedback & control theory, e.g. http://shop.oreilly.com/product/0636920028970.do - increasing attention to this topic in SRE
+ feedback & control theory, e.g. http://shop.oreilly.com/product/0636920028970.do - increasing attention to this topic in SRE
