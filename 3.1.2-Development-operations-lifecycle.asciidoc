@@ -10,6 +10,7 @@ Style guide:
  === Competencies (three "===")
  * Learning objectives: bulleted plain text ("* " before each).
 
+ Proposal - rename as "continuous delivery" 
 
 Implement agile processes and functions to build, test, deploy and maintain software updates quickly into a live environment while maintaining organizational standards. (Add additional introductory material here.)
 
@@ -71,8 +72,9 @@ Test software functionality and new digital services to validate performance, us
 * Maintain continuous testing and integration of new qualities into feature releases
 * Manage software releases from development stage to software deployment 
 
-
 == Operations management
+_see section 3.1.1 for in depth coverage of operations; the intent here is to focus on the end to end pipeline aspects_
+
 * Manage the end to end processes for development, testing, deployment, and support of digital services
 * Implement security architecture in all DevOps developments to protect against security breaches
 * Identify and resolve issues with middleware and database systems in a timely manner, escalating serious issues to relevant specialists 
