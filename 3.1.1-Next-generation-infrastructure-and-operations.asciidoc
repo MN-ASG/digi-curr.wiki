@@ -130,6 +130,7 @@ Instructors interested in this competency area in particular are encouraged to r
 === Causal analysis, mitigation, and remediation
 * Identify elements of postmortem processes (Beyer 2016 ch. 15, Allspaw 2010 chapter 13)
 * Compare and contrast causal analysis approaches focusing on human failure and accountability, versus blameless approaches (Dekker 2014)
+* Describe the motivation behind Netflix's Chaos Monkey tool (Izrailevsky 2011). 
 
 === Security and privacy
 * Identify and describe privacy concerns (particularly with cloud or external data)
