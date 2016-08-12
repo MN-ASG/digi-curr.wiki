@@ -18,7 +18,7 @@ In person, extended session @ MNSCU office & remote
 ** Goal: content complete by OOB 8/22
 ** Charlie to highlight some particular content/approach
 
-** Seminar
+** Seminar - 
 * New directions '17
 * Production/communication strategy/logistics
 * Advisory board engagement & discussions
@@ -32,7 +32,6 @@ Survey data should available - Amos to follow up w/Eri
 Cutoff - as close to publication as technically possible - 
 Pro forma writeup - leave extended analysis to the community
 Can we do this annually?
-
 
 
 == Deliverables
@@ -60,13 +59,23 @@ Charlie to draft summary w/Firasat.
 Outline: 
 
 * 10 minute video intro (faculty/alumni/notables)
-* How can we find someone to produce - students at tech college in media program? Pat says WSU has... Firasat & Mary have contacts as well - 
-* 
+** How can we find someone to produce - students at tech college in media program? Pat says WSU has... Firasat & Mary have contacts as well - 
+
+* 45 minutes "What faculty need to know" - Intro to the new Agile/digital/DevOps world - what's all this you're hearing about?
+** 5 major competency areas?
+** Firasat: Present as DOL pyramid
+** David: Agile & systems analysis - large scale/package systems (David)
+** Mary L: Agile practices (standups, code reviews in class)
+* 45 minute technical session (labs, sims, etc)
+** Github (Mary)
+** Vagrant/Virtualbox (Charlie)
+
+
+Prerecorded w/ 5 min QA
 
 Two audiences: faculty / business
 
-
-
+Ongoing meeting: 2-3 meeting between now & November (monthly) 1-2PM
 
 
 
