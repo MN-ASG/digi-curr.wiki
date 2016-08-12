@@ -47,18 +47,19 @@ Design improved digital services and products in collaboration with a multi-disc
 (*General thought here, don't replicate everything about software development, only things important for this style.*)
 
 * Describe how infrastructure as code and virtualization can support a standard desktop development environment (Hashimoto, 2013) 
-* Use version control to maintain product/feature code
-* Use version control features such as branching and merging to support iterative product/feature development
-* Identify various branching strategies (release, feature, team, no branching) and their pros and cons (Humble 2011 chapter 14)
-* Explain the practice of test driven development 
-* Implement unit tests to validate functionality of code 
-* Use tools to calculate test code coverage 
+* Demonstrate the use of version control to track the evolution of a software module over time. (Chacon 2009)
+* Identify various source code branching and merging strategies (release, feature, team, no branching) and their pros and cons (Humble 2011 chapter 14)
+* Implement one or more automated unit tests to validate functionality of code (Acharya, 2014)
+* Implement an automated build of a given source module (Holzner 2009; Sonatype 2009)
+* Demonstrate the use of tools to calculate test code coverage 
 * Use automation tools (e.g. static analyzers) to review code for best practices and common errors
+
 * Utilize planning tools to break down product/feature into small development tasks
  
 === Product Testing
 Test software functionality and new digital services to validate performance, user and  organizational requirements
 
+* Explain the practice of test driven development 
 * Compare and contrast various automated testing tools
 * Explain A/B testing and how it is implemented
 * Develop and execute unit, integration and system testing
