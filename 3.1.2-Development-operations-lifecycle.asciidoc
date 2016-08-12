@@ -81,11 +81,10 @@ Design improved digital services and products in collaboration with a multi-disc
 
 === Deployment and integration testing
 * Explain A/B testing and how it is implemented
-* Implement monitoring for network & infrastructure testing
 * Explain testing for reliability vs testing for features
 * Describe the architecture required for performance or load testing 
 
-* Implement monitoring for program/feature availability (*Need better wording... Thinking of remote API/service availability*)
+
 
 == Relationship to other competency areas
 
