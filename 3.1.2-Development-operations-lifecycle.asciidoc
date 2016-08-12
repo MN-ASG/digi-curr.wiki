@@ -87,31 +87,22 @@ Design improved digital services and products in collaboration with a multi-disc
 * Describe the architecture required for performance or load testing 
 * Implement a load testing environment (e.g. with JMeter)
 
-== Relationship to other competency areas
+== Material needing citation, more specificity, or clearer instructional aspect
 
-=== Product Delivery 
+* Implement DevOps approaches to improve the delivery and update of digital products and services (*Are these the items below? This doesn't seem to be specific enough...*) 
+* Design to facilitate alternative user inputs, data storage, outputs and processing requirements (?)
+* Mitigate security concerns with product/feature design (?)
+* Develop and execute unit, integration and system testing
+* Validate each new release and deployment for reliability of new features
+* Implement automated and dynamic DevOps environments to support delivery teams 
 * Use configuration management, version control, test and scripting tools to develop , deploy and digital product and service updates
 * Apply DevOps tools for continuous software integration and code management, using the specified version and source control systems
 * Upgrade databases for DevOps projects in line with organizational requirements
 * Maintain continuous testing and integration of new qualities into feature releases
 * Manage software releases from development stage to software deployment 
-
-=== Relationship to Operations management
-_see section 3.1.1 for in depth coverage of operations; the intent here is to focus on the end to end pipeline aspects_
-
 * Manage the end to end processes for development, testing, deployment, and support of digital services
 * Implement security architecture in all DevOps developments to protect against security breaches
 * Identify and resolve issues with middleware and database systems in a timely manner, escalating serious issues to relevant specialists 
 * Implement procedures to manage staff workload and limit work-in-progress
 * Compare and contrast different organizational styles of DevOps implementations 
 * Review existing cloud environments to develop more efficient and effective uses of digital service technologies
-
-== Material needing citation or clearer instructional aspect
-
-* Implement DevOps approaches to improve the delivery and update of digital products and services (*Are these the items below? This doesn't seem to be specific enough...*) 
-
-* Design to facilitate alternative user inputs, data storage, outputs and processing requirements (?)
-* Mitigate security concerns with product/feature design (?)
-* Develop and execute unit, integration and system testing
-* Validate each new release and deployment for reliability of new features
-* Implement automated and dynamic DevOps environments to support delivery teams 
