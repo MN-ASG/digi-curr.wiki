@@ -32,7 +32,7 @@ _See 3.1.3 for details on product management_
 Design improved digital services and products in collaboration with a multi-disciplinary team of business users, designers, developers, testers and operations analysts. 
 
 * Identify and describe various approaches to describing system intent (traditional functional  and nonfunctional requirements, use cases, user stories, behavior-driven design)
-* Demonstrate the use of user stories and experiences to construct effective system requirements 
+* Construct effective system requirements using user stories and experiences 
 * Compare and contrast traditional requirements with user stories (Cockburn 2001)
 
 === Application design 
@@ -54,7 +54,7 @@ Design improved digital services and products in collaboration with a multi-disc
 * Describe how infrastructure as code and virtualization can support a standard desktop development environment (Hashimoto, 2013) 
 
 === Source control
-* Demonstrate the use of version control to track the evolution of a software module over time. (Chacon 2009)
+* Track the evolution of a software module over time using version control (Chacon 2009)
 * Identify various source code branching and merging strategies (release, feature, team, no branching) and their pros and cons (Humble 2011 chapter 14)
 
 === Automated unit testing
@@ -65,13 +65,13 @@ Design improved digital services and products in collaboration with a multi-disc
 
 === Build management
 * Install a build choreography manager and demonstrate using it to control heterogeneous builds (Smart 2011)
-* Demonstrate integration of a source repository and a build choreography manager (Smart 2011)
+* Integrate a source repository and build choreography manager (Smart 2011)
 
 === Code analysis and peer review
-* Demonstrate the use of tools to calculate test code coverage 
-* Demonstrate the use of automation tools (e.g. static analyzers) to review code for best practices and common errors
+* Use tools to calculate test code coverage 
+* Use automation tools (e.g. static analyzers) to review code for best practices and common errors
 * Describe peer review workflow (DeLuccia 2015)
-* Demonstrate the integration of code coverage, static analysis, and peer review with automated build choreography
+* Discuss the integration of code coverage, static analysis, and peer review with automated build choreography
 
 === Package management
 * Describe the functions of a package manager (Humble 2011 chapter 6)
