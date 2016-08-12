@@ -39,12 +39,13 @@ Interested contributors:
 
 == Industry approaches and practices
 
-=== Cadenced approaches
+=== Timeboxed approaches
 * Describe origins and characteristics of classical project management
 * Compare and contrast business process management with project management
 * Describe basic practices of Scrum
 * Describe Scrum’s origins in product development
 * Describe Scrum’s origins and approach in terms of process control 
+ Reinertsen on cadence
 
 === Continuous flow approaches
 * Identify basic practices of business process management
