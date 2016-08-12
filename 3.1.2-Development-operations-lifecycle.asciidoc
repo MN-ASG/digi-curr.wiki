@@ -58,7 +58,8 @@ Test software functionality and new digital services to validate performance, us
 * List and describe the "Three Ways of DevOps" (Flow, Feedback, Continual Learning) according to Kim et al (Kim 2013, Kim 2016)
 
 === Pipeline overview
-* Identify the core components to a Continuous Delivery pipeline (Kim 2016 Part III)
+* Identify the core components to a Continuous Delivery pipeline (Kim 2016 Part III, Bass 2015, Farcic 2016)
+* Describe various ways in which an automated DevOps toolchain supports goals of auditability (DeLuccia 2015)
 
 === Development environment
 * Describe how infrastructure as code and virtualization can support a standard desktop development environment (Hashimoto, 2013) 
@@ -67,17 +68,18 @@ Test software functionality and new digital services to validate performance, us
 * Demonstrate the use of version control to track the evolution of a software module over time. (Chacon 2009)
 * Identify various source code branching and merging strategies (release, feature, team, no branching) and their pros and cons (Humble 2011 chapter 14)
 
-=== Build management
+=== Automated testing
 * Implement one or more automated unit tests to validate functionality of code (Acharya, 2014)
 * Implement an automated build (language-specific) of a given source module (Holzner 2009; Sonatype 2009)
-* Install a build manager and demonstrate using it to control heterogeneous builds (Smart 2011)
 
-=== Automated testing
+=== Build management
+* Install a build choreography manager and demonstrate using it to control heterogeneous builds (Smart 2011)
 
 === Code analysis and peer review
 * Demonstrate the use of tools to calculate test code coverage 
-* Use automation tools (e.g. static analyzers) to review code for best practices and common errors
-
+* Demonstrate the use of automation tools (e.g. static analyzers) to review code for best practices and common errors
+* Describe peer review workflow (DeLuccia 2015)
+* Demonstrate the integration of code coverage, static analysis, and peer review with automated build choreography
 
 === Package management
 
