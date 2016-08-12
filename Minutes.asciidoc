@@ -25,13 +25,13 @@ In person, extended session @ MNSCU office & remote
 * What is the future of this effort?
 
 == Survey
-57 respondents
-Firasat & Mary L sending out next week when faculty are back
-Reminder to advisory group - Charlie
-Survey data should available - Amos to follow up w/Eri
-Cutoff - as close to publication as technically possible - 
-Pro forma writeup - leave extended analysis to the community
-Can we do this annually?
+* 57 respondents
+* Firasat & Mary L sending out next week when faculty are back
+* Reminder to advisory group - Charlie
+* Survey data should available - Amos to follow up w/Eri
+* Cutoff - as close to publication as technically possible - 
+* Pro forma writeup - leave extended analysis to the community
+* Can we do this annually?
 
 
 == Deliverables
@@ -44,13 +44,11 @@ Friday 11/18 1-4 online conference - need 1 person from each New Directions proj
 
 Ideal if those presenting could be here @ Advance-IT.
 
-Drop-in videos for folks who can't be online - 
+All presenters prepare a drop in video & answer questions in real time 
+
+Risk: Do people have the ability to produce a drop-in?
 
 Intro video of conversations w/faculty
-
-Content/presenters?
-
-Seminar planning committee - 
 
 Digital/Agile/DevOps curricula webinar (need for ongoing education re: "digital" term)
 
@@ -72,14 +70,14 @@ Outline:
 ** Vagrant/Virtualbox (Charlie)
 ** Demos
 
-
 Prerecorded w/ 5 min QA
 
 Two audiences: faculty / business
 
 Ongoing meeting: 2-3 meeting between now & November (monthly) 1-2PM
+9/16, 10/14, 11/4 - charlie to get out
 
-
+== Ongoing presence
 
 = 2016-08-05
 
