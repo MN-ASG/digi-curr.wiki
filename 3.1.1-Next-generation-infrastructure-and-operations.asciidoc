@@ -97,7 +97,9 @@ Instructors interested in this competency area in particular are encouraged to r
 
 === Software-Defined Networking
 * Define concept of Software-Defined Networking
+* Describe the main SDN components
 * Describe network function virtualization
+* 
 
 == Site reliability engineering
 === Staffing concerns
