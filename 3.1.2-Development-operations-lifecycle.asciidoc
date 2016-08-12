@@ -44,9 +44,7 @@ Design improved digital services and products in collaboration with a multi-disc
 === Product testing
 Test software functionality and new digital services to validate performance, user and  organizational requirements
 
-* Explain the practice of test driven development 
-* Compare and contrast various automated testing tools
-* Explain A/B testing and how it is implemented
+
 * Implement monitoring for network & infrastructure testing
 * Implement monitoring for program/feature availability (*Need better wording... Thinking of remote API/service availability*)
 * Use tools for bug reporting and tracking 
@@ -69,6 +67,9 @@ Test software functionality and new digital services to validate performance, us
 * Identify various source code branching and merging strategies (release, feature, team, no branching) and their pros and cons (Humble 2011 chapter 14)
 
 === Automated testing
+* Explain the practice of test driven development 
+* Compare and contrast various automated testing tools
+* Explain A/B testing and how it is implemented
 * Implement one or more automated unit tests to validate functionality of code (Acharya, 2014)
 * Implement an automated build (language-specific) of a given source module (Holzner 2009; Sonatype 2009)
 
