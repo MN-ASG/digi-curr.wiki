@@ -40,8 +40,7 @@ Design improved digital services and products in collaboration with a multi-disc
 * Define refactoring, and explain the importance of test-driven development in supporting refactoring (Fowler 1999)
 * Describe the fundamental architectural components of digital products (Limoncelli 2014 chapter 1)
 * Discuss design & development considerations for cloud vs data center (Allspaw 2010 chapter 2)
-* Design to facilitate alternative user inputs, data storage, outputs and processing requirements (?)
-* Mitigate security concerns with product/feature design (?)
+
 
 === Development Techniques
 _Intent is to focus only on things important for this style._
@@ -110,3 +109,6 @@ _see section 3.1.1 for in depth coverage of operations; the intent here is to fo
 == Material needing citation or clearer instructional aspect
 
 * Implement DevOps approaches to improve the delivery and update of digital products and services (*Are these the items below? This doesn't seem to be specific enough...*) 
+
+* Design to facilitate alternative user inputs, data storage, outputs and processing requirements (?)
+* Mitigate security concerns with product/feature design (?)
