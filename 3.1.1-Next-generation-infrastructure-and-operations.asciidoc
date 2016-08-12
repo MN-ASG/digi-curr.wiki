@@ -97,9 +97,12 @@ Instructors interested in this competency area in particular are encouraged to r
 
 === Software-Defined Networking
 * Define concept of Software-Defined Networking
-* Describe the main SDN components
+* Describe the main SDN components (e.g. controller, API, layers/plane (management, control, and data/forwarding), )
+* Describe the basic SDN architecture
 * Describe network function virtualization
-* 
+
+Is it worth looking into 5G further?  This seems to be a newer perspective on the consolidation and holistic view of multiple aspects of SDN and approaches to the overall move towards software
+http://sdn.ieee.org/images/files/pdf/towards-5g-software-defined-ecosystems.pdf
 
 == Site reliability engineering
 === Staffing concerns
