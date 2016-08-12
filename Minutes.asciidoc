@@ -62,6 +62,7 @@ Outline:
 ** How can we find someone to produce - students at tech college in media program? Pat says WSU has... Firasat & Mary have contacts as well - 
 
 * 45 minutes "What faculty need to know" - Intro to the new Agile/digital/DevOps world - what's all this you're hearing about?
+** Survey results
 ** 5 major competency areas?
 ** Firasat: Present as DOL pyramid
 ** David: Agile & systems analysis - large scale/package systems (David)
@@ -69,6 +70,7 @@ Outline:
 * 45 minute technical session (labs, sims, etc)
 ** Github (Mary)
 ** Vagrant/Virtualbox (Charlie)
+** Demos
 
 
 Prerecorded w/ 5 min QA
