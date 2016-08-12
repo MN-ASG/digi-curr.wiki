@@ -24,28 +24,27 @@ Instructors interested in this competency area in particular are encouraged to r
 * Install Type 1 or Type 2 hypervisor
 * Configure basic settings for a virtual machine (RAM, vCPU, VNIC, storage)
 * Change IP network for virtual networks
-* Demonstrate working virtual machine
+* Demonstrate working with a virtual machine (e.g. migrating to another host)
 
 === Virtualization engineering
-* Install, manage, clone and destroy a virtual machine.  
+* Install, manage, clone, and decommission a virtual machine
 * Design/Build/Demonstrate a server-client network with virtual software
-* Configure network settings on virtual machine
 * Design/build virtual networking infrastructure
 * Design/build high availability VM infrastructure
 * Design/build VM storage infrastructure
 * Design/build/demonstrate various other VM devices-network monitoring, firewall, intrusion prevention device, intrusion detection device, software defined networking device
 
 === Virtualization Security
-* Identify common built-in hypervisor-level security options (NSX, etc.)
-* Describe unique requirements of VM guests
-* Identify common add-on security (e.g. hypervisor firewall, AV, etc.)
+* Identify common built-in hypervisor-level security options
+* Describe unique security requirements of VM guests
+* Identify common add-on security options (e.g. hypervisor-level firewall, AV, NSX, etc.)
 
 === Containerization
 * Describe the purpose of containerization
 * Describe the differences between containers and virtual machines
 * Describe the benefits of using containers versus virtual machines
 * Describe the basic components of a container solution
-* Install, configure, manage and destroy LXC Linux container
+* Install, configure, manage, and decommission a container (e.g. LXC Linux or Docker)
 * Describe the purpose and value of container orchestration tooling (Mesos, Swarm, Fleet, Kubernetes)
 
  IDEA:  Check VM/cloud class learning objectives and certification objectives for additional ideas (but not to tie directly to any one)
