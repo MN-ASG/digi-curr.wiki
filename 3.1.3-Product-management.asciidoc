@@ -32,12 +32,12 @@ Interested contributors:
 * Distinguish between product management (market-facing) and product ownership (interface to delivery organizations)
 
 === Understanding Lean product management
-* Describe Reinertsen's concepts/concerns of Lean product management
+* Describe Reinertsen's concepts/concerns of Lean product management (Reinertsen 2009)
 ** Economic foundation
 ** Fast feedback
 ** Managing queues
 ** Limiting invisible work in process
-* Describe concepts of Lean startup (Eric Ries)
+* Describe concepts of Lean startup (Ries 2011)
 * Define and distinguish lean production from lean product development
 
 == Organizing and managing the product team
