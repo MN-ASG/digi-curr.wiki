@@ -52,7 +52,6 @@ Instructors interested in this competency area in particular are encouraged to r
 == Cloud
 
 === Cloud Basics (NIST 2011)
- cite needed on "CSA"
 
 * Explain the basic purpose of the cloud.
 * Describe the basics characteristics of cloud services (elasticity, scalability, multi-tenancy, etc.)
