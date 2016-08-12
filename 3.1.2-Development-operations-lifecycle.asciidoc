@@ -43,8 +43,8 @@ Design improved digital services and products in collaboration with a multi-disc
 * Design to facilitate alternative user inputs, data storage, outputs and processing requirements (?)
 * Mitigate security concerns with product/feature design (?)
 
-=== Development Considerations
-(*General thought here, don't replicate everything about software development, only things important for this style.*)
+=== Development Techniques
+_Intent is to focus only on things important for this style._
 
 * Describe how infrastructure as code and virtualization can support a standard desktop development environment (Hashimoto, 2013) 
 * Demonstrate the use of version control to track the evolution of a software module over time. (Chacon 2009)
@@ -54,7 +54,6 @@ Design improved digital services and products in collaboration with a multi-disc
 * Demonstrate the use of tools to calculate test code coverage 
 * Use automation tools (e.g. static analyzers) to review code for best practices and common errors
 
- 
 === Product Testing
 Test software functionality and new digital services to validate performance, user and  organizational requirements
 
