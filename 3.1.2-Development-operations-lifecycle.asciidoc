@@ -54,7 +54,6 @@ Design improved digital services and products in collaboration with a multi-disc
 * Demonstrate the use of tools to calculate test code coverage 
 * Use automation tools (e.g. static analyzers) to review code for best practices and common errors
 
-* Utilize planning tools to break down product/feature into small development tasks
  
 === Product Testing
 Test software functionality and new digital services to validate performance, user and  organizational requirements
