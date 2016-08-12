@@ -42,7 +42,7 @@ Design improved digital services and products in collaboration with a multi-disc
 * Discuss design & development considerations for cloud vs data center (Allspaw 2010 chapter 2)
 
 == Continuous Delivery pipelines
-* Describe benefits (faster feedback, better stability) to an organization in implementing continuous delivery (Humble 2011 chapter 1)
+* Describe benefits (faster feedback, better stability) to an organization in implementing continuous delivery (Humble 2011 chapter 1, Bass 2015, Kim 2016)
 * Describe challenges to an organization in implementing continuous delivery (Humble 2011)
 * List and describe the "Three Ways of DevOps" (Flow, Feedback, Continual Learning) according to Kim et al (Kim 2013, Kim 2016)
 
