@@ -65,6 +65,7 @@ Design improved digital services and products in collaboration with a multi-disc
 
 === Build management
 * Install a build choreography manager and demonstrate using it to control heterogeneous builds (Smart 2011)
+* Demonstrate integration of a source repository and a build choreography manager (Smart 2011)
 
 === Code analysis and peer review
 * Demonstrate the use of tools to calculate test code coverage 
@@ -78,10 +79,11 @@ Design improved digital services and products in collaboration with a multi-disc
 * Describe the role and value of a package manager in controlling external resources (e.g. open source libraries - ensures availability and consistency)
 * Describe interaction of package manager with build manager and deployment toolsets 
 
-=== Deployment and testing
+=== Deployment and integration testing
 * Explain A/B testing and how it is implemented
 * Implement monitoring for network & infrastructure testing
-* Explain testing for reliability vs testing for features.
+* Explain testing for reliability vs testing for features
+* Describe the architecture required for performance or load testing 
 
 * Implement monitoring for program/feature availability (*Need better wording... Thinking of remote API/service availability*)
 
