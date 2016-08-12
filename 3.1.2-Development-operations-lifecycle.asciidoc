@@ -73,10 +73,10 @@ Design improved digital services and products in collaboration with a multi-disc
 * Demonstrate the integration of code coverage, static analysis, and peer review with automated build choreography
 
 === Package management
-* Describe the functions of a package manager
-* Describe the role and value of a package manager with large multi-team codebases
-* Describe the role and value of a package manager in controlling external resources (e.g. open source libraries)
-* Describe interaction of package manager with build manager and deployment toolsets
+* Describe the functions of a package manager (Humble 2011 chapter 6)
+* Describe the role and value of a package manager with large multi-team codebases (saves build time, ensures that teams are working with other teams "blessed" versions)
+* Describe the role and value of a package manager in controlling external resources (e.g. open source libraries - ensures availability and consistency)
+* Describe interaction of package manager with build manager and deployment toolsets 
 
 === Deployment and testing
 * Explain A/B testing and how it is implemented
