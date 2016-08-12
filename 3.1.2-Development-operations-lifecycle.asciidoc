@@ -78,18 +78,18 @@ Design improved digital services and products in collaboration with a multi-disc
 * Describe the role and value of a package manager with large multi-team codebases (saves build time, ensures that teams are working with other teams "blessed" versions)
 * Describe the role and value of a package manager in controlling external resources (e.g. open source libraries - ensures availability and consistency)
 * Describe interaction of package manager with build manager and deployment toolsets 
+* Install and utilize a package manager as part of a DevOps toolchain
 
 === Deployment and integration testing
+* Describe architecture alternatives for deployment into pre-production and production environments (Humble 2011)
 * Explain A/B testing and how it is implemented
 * Explain testing for reliability vs testing for features
 * Describe the architecture required for performance or load testing 
-
-
+* Implement a load testing environment (e.g. with JMeter)
 
 == Relationship to other competency areas
 
 === Product Delivery 
-* Implement automated and dynamic DevOps environments to support delivery teams 
 * Use configuration management, version control, test and scripting tools to develop , deploy and digital product and service updates
 * Apply DevOps tools for continuous software integration and code management, using the specified version and source control systems
 * Upgrade databases for DevOps projects in line with organizational requirements
@@ -114,3 +114,4 @@ _see section 3.1.1 for in depth coverage of operations; the intent here is to fo
 * Mitigate security concerns with product/feature design (?)
 * Develop and execute unit, integration and system testing
 * Validate each new release and deployment for reliability of new features
+* Implement automated and dynamic DevOps environments to support delivery teams 
