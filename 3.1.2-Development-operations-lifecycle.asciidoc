@@ -41,13 +41,6 @@ Design improved digital services and products in collaboration with a multi-disc
 * Describe the fundamental architectural components of digital products (Limoncelli 2014 chapter 1)
 * Discuss design & development considerations for cloud vs data center (Allspaw 2010 chapter 2)
 
-=== Development techniques
-_Intent is to focus only on things important for this style._
-
-
-* Demonstrate the use of tools to calculate test code coverage 
-* Use automation tools (e.g. static analyzers) to review code for best practices and common errors
-
 === Product testing
 Test software functionality and new digital services to validate performance, user and  organizational requirements
 
@@ -82,6 +75,9 @@ Test software functionality and new digital services to validate performance, us
 === Automated testing
 
 === Code analysis and peer review
+* Demonstrate the use of tools to calculate test code coverage 
+* Use automation tools (e.g. static analyzers) to review code for best practices and common errors
+
 
 === Package management
 
