@@ -25,6 +25,7 @@ In person, extended session @ MNSCU office & remote
 * What is the future of this effort?
 
 
+
 == Survey
 * 57 respondents
 * Firasat & Mary L sending out next week when faculty are back
@@ -83,12 +84,22 @@ in conjunction w/"Main Street Agile"
 pre-conf workshop 17th
 
 == Report: Charlie/Firasat final production
-MS Word
+MS Word or Google Docs
+
 Need pictures & bios from all
 snapshot taken on 8/22 for production 
 Leave survey up - 
 
 == Ongoing presence
+
+Advance-IT to own Google Group
+Charlie to seed mailing list w/attendees from conferences etc
+
+Github & ongoing delivery
+
+Amos: Need papers written! SIG CSCI ED, SIGITE
+
+Charlie: willing to assist, but need others to identify opportunities
 
 
 = 2016-08-05
