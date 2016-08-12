@@ -83,6 +83,7 @@ Instructors interested in this competency area in particular are encouraged to r
 === Automation & configuration
 * Identify basic components of an automation manager
 * Identify basic components of an configuration manager
+* Compare and contrast imperative versus declarative (policy-based) approaches to configuration management (Taylor 2015)
 * Define immutability and explain why it is important (Wiggins 2011)
 * Describe the basic automation process
 * Write and execute a basic recipe
