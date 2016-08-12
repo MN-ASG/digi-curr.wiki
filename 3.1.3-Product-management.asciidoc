@@ -86,6 +86,7 @@ _from memory, need to review w/respect to Scrum guidance_
 === Delivering products
 
 * Demonstrate the use of Kanban to manage development tasks for products and features (Anderson, 2010)
+* Demonstrate use of defect/ALM tools for bug & issue reporting and tracking 
 * Interface with DevOps team
 * Importance of keeping all perspectives engaged
 * Describe microservices as one approach to delivering products
