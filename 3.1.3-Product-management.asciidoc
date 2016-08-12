@@ -84,6 +84,8 @@ _from memory, need to review w/respect to Scrum guidance_
 * Describe Reinertsen's view of product development as information creation
 
 === Delivering products
+
+* Demonstrate the use of Kanban to manage development tasks for products and features (Anderson, 2010)
 * Interface with DevOps team
 * Importance of keeping all perspectives engaged
 * Describe microservices as one approach to delivering products
