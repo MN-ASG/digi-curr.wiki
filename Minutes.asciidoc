@@ -10,12 +10,48 @@ Agenda
 * going forward/ maintaining continuity
 
 == Last mtg's minutes
-== Main st. Agile
+Reviewed, to review as needed.
+
+== Main St. Agile/New Directions
+Still planned 5/17-19, still in discussion between WSU/Advance IT
+17th is last day of Secure360
+
 == Report status
+Basically to go, more feedback coming in, up to us when we cut off & go to production.
+
+Recommendation: Next Friday cutoff 9/16
+Charlie to send final note to adv group - do you want your name associated.
+
 == Report production and distribution
-== Survey status
-== 11/18 online conf
+Advance-IT can produce (Sharon)
+Report to be distributed to CSCI/MIS/IT/CIS/SE (all computing related) faculty
+Other management/industrial engineering/ops rsrch as appropriate
+Technical advisory boards - vary by institution - ask faculty
+
+Front matter: 
+- Preface by local CIO, MHTA, Adv-IT dir
+- 1-2 pages of shorter quotes by adv board & other interested parties
+
 == going forward/ maintaining continuity
+Advance-IT will purchase domain name
+Charlie to discuss w/David Yates & Firasat further re: foundation, 501c3, etc...
+Charlie also to run by Dave Lounsbury (CTO Open Group)
+Certification - custom training aspect - further discussion on business model
+Linda.com, Coursera, Udemy, ??
+How to coordinate efforts?
+
+Grant writing - NSF ideas? (Amos)
+
+Advance IT - project goes to non-profit to co-write a grant
+
+Developing & training curricula - actual courses 
+
+== Survey status
+
+
+== 11/18 online conf
+
+
 
 
 
