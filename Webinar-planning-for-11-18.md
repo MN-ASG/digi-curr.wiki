@@ -1,4 +1,4 @@
-== Seminar
+= Seminar
 
 Friday 11/18 1-4 online conference - need 1 person from each New Directions project. Firasat to set up funding etc. BLOCK YOUR CALENDARS
 
