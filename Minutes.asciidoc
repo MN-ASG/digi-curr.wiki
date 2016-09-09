@@ -14,6 +14,7 @@ Reviewed, to review as needed.
 
 == Main St. Agile/New Directions
 Still planned 5/17-19, still in discussion between WSU/Advance IT
+Framework/schedule in progress
 17th is last day of Secure360
 
 == Report status
@@ -23,14 +24,17 @@ Recommendation: Next Friday cutoff 9/16
 Charlie to send final note to adv group - do you want your name associated.
 
 == Report production and distribution
-Advance-IT can produce (Sharon)
+Advance-IT can produce (Sharon) - Firasat / Charlie to meet
+Press release - route through ACM, AIS, IEEE?
 Report to be distributed to CSCI/MIS/IT/CIS/SE (all computing related) faculty
 Other management/industrial engineering/ops rsrch as appropriate
 Technical advisory boards - vary by institution - ask faculty
+Report to include descriptive statistics only - no hypothesis/peer review
 
 Front matter: 
 - Preface by local CIO, MHTA, Adv-IT dir
-- 1-2 pages of shorter quotes by adv board & other interested parties
+- 1-2 pages of shorter quotes by adv board, students, indu & other interested parties
+- Pre-production review copy as PDF, no copy/print, for people to distribute for quotes/generate interest
 
 == going forward/ maintaining continuity
 Advance-IT will purchase domain name
@@ -39,21 +43,15 @@ Charlie also to run by Dave Lounsbury (CTO Open Group)
 Certification - custom training aspect - further discussion on business model
 Linda.com, Coursera, Udemy, ??
 How to coordinate efforts?
-
 Grant writing - NSF ideas? (Amos)
-
 Advance IT - project goes to non-profit to co-write a grant
-
 Developing & training curricula - actual courses 
 
 == Survey status
-
+Charlie to send email out w/next report from Eri
+Leave survey open for now
 
 == 11/18 online conf
-
-
-
-
 
 
 
