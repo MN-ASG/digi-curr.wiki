@@ -14,7 +14,7 @@ Employers now seek “T-shaped” professionals who can be more flexible in term
 Web- and Cloud-scale engineers point to the influence of complex systems research (Allspaw & Robbins, 2010, Chapter 7). Systems thinking is a guiding influence (e.g. as discussed in (Larman & Vodde, 2009, Chapter 2, “Systems Thinking”). The Cynefin framework by Dr. Dave Snowden has emerged in the Agile world as a foundational sense-making artifact explaining the overall relationships between simple, complicated, complex, and chaotic modes of operation (Snowden & Boone, 2007).
 
 == REVIEW START
-Security remains an important element in the overall development process, but traditional security processes can interfere with the pace and dynamic nature of agile development techniques (Securosis, 2014; Bartsch, 2011).  Scaling and integrating security requires new approaches including building requirements into the process, adaptable testing, and developer education and awareness (Securosis, 2014; Bartsch, 2011).
+Security remains an important element in the overall development process, but traditional security processes can interfere with the pace and dynamic nature of agile development techniques.  Scaling and integrating security requires new approaches including building requirements into the process, adaptable testing, and integrating with developer education/awareness and tools (Securosis, 2014; Bartsch, 2011).
 
 == REVIEW END
 
