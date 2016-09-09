@@ -52,9 +52,9 @@ Charlie to send email out w/next report from Eri
 Leave survey open for now
 
 == 11/18 online conf
+Created web planning page
 
-
-
+https://github.com/MN-ASG/digi-curr/wiki/11-18-Webinar-planning
 
 = 2016-08-12
 In person, extended session @ MNSCU office & remote
