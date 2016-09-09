@@ -46,6 +46,7 @@ Instructors interested in this competency area in particular are encouraged to r
 * Describe the basic components of a container solution
 * Install, configure, manage, and decommission a container (e.g. LXC Linux or Docker)
 * Describe the purpose and value of container orchestration tooling (Mesos, Swarm, Fleet, Kubernetes)
+* Describe the potential security concerns associated with containers and the container daemon
 
  IDEA:  Check VM/cloud class learning objectives and certification objectives for additional ideas (but not to tie directly to any one)
 
@@ -58,7 +59,9 @@ Instructors interested in this competency area in particular are encouraged to r
 * Describe the basic service models of IAAS, PAAS, and SAAS
 * Describe the basic deployment models (public, private, community, and hybrid)
 * Identify current generation cloud providers by name
-* Describe how virtualization is being used  in the cloud 
+* Describe how virtualization is being used in the cloud 
+* Describe the security considerations when moving or processing internal data at a cloud service provider
+* Describe the security considerations of the IAAS, PAAS, and SAAS service models
 
 === Cloud practice
 * Set up account in a cloud
@@ -78,6 +81,7 @@ Instructors interested in this competency area in particular are encouraged to r
 * Use VC software to download a repository
 * Use VC software to upload a repository change
 * Describe security components within version control (change control, automated testing, etc.)
+* Configure appropriate user controls for a repository
 
 === Automation & configuration
 * Identify basic components of an automation manager
@@ -93,12 +97,17 @@ Instructors interested in this competency area in particular are encouraged to r
 ** Use policy-driven configuration manager to configure the VM (examples: Chef, Puppet, Ansible, Salt Stack)
 * Configure multiple virtual machines or containers via Infrastructure as Code to instantiate as a functioning distributed system within a contained sandbox network.
 * Upload infrastructure artifacts for collaboration into version control system.
+* Configure various security roles within the automation and/or configuration manager
+* Configure automation and configuration manager security features
 
 === Software-Defined Networking
 * Define concept of Software-Defined Networking
 * Describe the main SDN components (e.g. controller, API, layers/plane (management, control, and data/forwarding), )
 * Describe the basic SDN architecture
 * Describe network function virtualization
+* Describe the potential security concerns of the various SDN components
+* Describe the potential security advantages when using SDN
+* Use the main SDN components to build a small network
 
 Is it worth looking into 5G further?  This seems to be a newer perspective on the consolidation and holistic view of multiple aspects of SDN and approaches to the overall move towards software
 http://sdn.ieee.org/images/files/pdf/towards-5g-software-defined-ecosystems.pdf
