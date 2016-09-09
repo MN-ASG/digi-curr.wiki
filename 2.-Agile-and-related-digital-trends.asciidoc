@@ -15,6 +15,7 @@ Web- and Cloud-scale engineers point to the influence of complex systems researc
 
 == REVIEW START
 Security remains an important element in the overall development process, but traditional security processes can interfere with the pace and dynamic nature of agile development techniques (Securosis, 2014; Bartsch, 2011).  Scaling and integrating security requires new approaches including building requirements into the process, adaptable testing, and developer education and awareness (Securosis, 2014; Bartsch, 2011).
+
 == REVIEW END
 
 A recent watershed moment was the emergency drafting of Google site reliability engineers to intervene in the failing Healthcare.gov initiative, which was being run according to the accepted “best practice” wisdom. This remarkably successful turnaround raised the visibility of the new IT practices worldwide (Brill, 2014) and has resulted in their advocacy even in the US federal government (Schwartz, 2014), long a bastion of the legacy practices. Two new agencies have been created to assist in their adoption (Balter, 2015; Lee, 2016). 
