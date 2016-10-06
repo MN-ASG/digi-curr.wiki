@@ -20,7 +20,7 @@
 
 == Special interest groups
 
-AIS SigED  http://ais-siged.org/
-ACM SIGITE http://www.sigite.org/
-IEEE Software Engineering Education http://conferences.computer.org/cseet/
+* AIS SigED  http://ais-siged.org/
+* ACM SIGITE http://www.sigite.org/
+* IEEE Software Engineering Education http://conferences.computer.org/cseet/
 
