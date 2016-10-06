@@ -28,4 +28,5 @@
 * IEEE Education Society (puts on FIE) http://ieee-edusociety.org/
 
 == Journals
-IEEE http://ieee-edusociety.org/publications/publications
+* IEEE http://ieee-edusociety.org/publications/publications
+* ACM Transactions on Computing Education http://toce.acm.org/
