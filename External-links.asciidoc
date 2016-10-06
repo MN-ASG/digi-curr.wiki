@@ -25,3 +25,6 @@
 * IEEE Software Engineering Education http://conferences.computer.org/cseet/
 * IEEE Frontiers in Education http://fie-conference.org/
 * IEEE Education Society (puts on FIE) http://ieee-edusociety.org/
+
+== Journals
+IEEE http://ieee-edusociety.org/publications/publications
