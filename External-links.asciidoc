@@ -23,4 +23,5 @@
 * AIS SigED  http://ais-siged.org/
 * ACM SIGITE http://www.sigite.org/
 * IEEE Software Engineering Education http://conferences.computer.org/cseet/
+* IEEE Frontiers in Education http://fie-conference.org/
 
