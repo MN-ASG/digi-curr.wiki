@@ -30,3 +30,4 @@
 == Journals
 * IEEE http://ieee-edusociety.org/publications/publications
 * ACM Transactions on Computing Education http://toce.acm.org/
+* Journal of Information Systems Education http://www.jise.org/
