@@ -21,13 +21,13 @@
 == Special interest groups
 
 * ACM SIGCSE http://sigcse.org/sigcse/
-* AIS SigED  http://ais-siged.org/
 * ACM SIGITE http://www.sigite.org/
+* AIS SigED  http://ais-siged.org/
 * IEEE Software Engineering Education http://conferences.computer.org/cseet/
 * IEEE Frontiers in Education http://fie-conference.org/
 * IEEE Education Society (puts on FIE) http://ieee-edusociety.org/
 
 == Journals
-* IEEE Education Society http://ieee-edusociety.org/publications/publications
 * ACM Transactions on Computing Education http://toce.acm.org/
+* IEEE Education Society http://ieee-edusociety.org/publications/publications
 * Journal of Information Systems Education http://www.jise.org/
