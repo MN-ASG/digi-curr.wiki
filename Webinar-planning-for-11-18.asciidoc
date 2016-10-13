@@ -62,8 +62,9 @@ Timeline/todos:
 
 firm up location/URL at least
 final date confirmation
-abstract
+abstract overall
 graphic
+photos and bios and abstracts
 
 * identify publicity channels
 ** direct mail
