@@ -62,9 +62,10 @@ Logo vs report vs event titles
 
 Event: 
 
-Dynamic IT Curriculum: Renewal for Agile, DevOps, and Digital Transformation
 
-Renewing IT Curriculum: Responding to Agile, DevOps, and Digital Transformation
+==>> Renewing IT Curriculum: Responding to Agile, DevOps, and Digital Transformation
+
+Dynamic IT Curriculum: Renewal for Agile, DevOps, and Digital Transformation
 
 Dynamic IT Curriculum Renewal: Responding to Agile, DevOps, and Digital Transformation
 
