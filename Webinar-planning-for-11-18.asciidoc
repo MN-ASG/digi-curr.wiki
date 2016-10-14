@@ -20,23 +20,21 @@ Outline:
 
 * 10 minute video intro (faculty/alumni/notables)
 
-* 45 minutes "What faculty need to know" - Intro to the new Agile/digital/DevOps world - what's all this you're hearing about?
-** Survey results - Amos?
-** 5 major competency areas - why we chose, what they are 
-** Firasat: Present as DOL pyramid - 
-** David: Agile & systems analysis - large scale/package systems (David) 
-** Mary L: Agile practices (standups, code reviews in class) - 10 min
+* introduce web site, continue conversation
 
-* New & existing courses
+* 45 minutes "What faculty need to know" - Intro to the new Agile/digital/DevOps world - what's all this you're hearing about? (7-8 minutes ea)
+** Survey results - Amos?
+** 5 major competency areas - why we chose, what they are (Charlie)
+** Firasat: Curricula challenges: new/added courses
+** David: Agile & systems analysis - large scale/package systems (David) 
 
 * 45 minute technical session (labs, sims, etc)
+** Mary L: Agile practices (standups, code reviews in class) - 10 min
 ** Github (Mary) 
 ** Use of website dev / class (Pat)
-** Vagrant/Virtualbox/Calavera (Charlie)
-** Demos
-** Sharing over Github
+** Vagrant/Virtualbox/Calavera (Charlie or ?)
 
-Prerecorded w/ 5 min QA
+7-8 Prerecorded w/ 5 min QA
 
 Two audiences: faculty / business
 
@@ -60,22 +58,44 @@ Meetup or Eventbrite?
 
 Timeline/todos: 
 
-* firm up location/URL at least
-* final date confirmation
-* abstract overall
-* graphic
+Logo vs report vs event titles
+
+Event: 
+
+Dynamic IT Curriculum: Renewal for Agile, DevOps, and Digital Transformation
+
+Renewing IT Curriculum: Responding to Agile, DevOps, and Digital Transformation
+
+Dynamic IT Curriculum Renewal: Responding to Agile, DevOps, and Digital Transformation
+
+Dynamic IT Curriculum Renewal: Responding to Agile, DevOps, and the Digital Transformation
+
+
+
+* firm up location/URL at least - WebEx URL - require an email - 
+* final date confirmation 1-4 11/18
+* abstract overall - Charlie to write up
+* graphic - done
 * photos and bios and abstracts
 
 * identify publicity channels
 ** direct mail
-** meetup - approve
+** meetup.com - under Agile Study Group
+** Amos to promote via ACM SIGITE
+** David will post to ISWorld (AIS)
+
 
 need location/WebEx room...
-
-
 
 Related rollout issues: 
 
 * press release
+
+Firasat: we have dynamicit.education url
+
+What do we want on the website? 
+Will produce the webinar from Advance-IT studio - whoever can be there in person
+Registration URL - those emails to go into MailChimp - 
+
 
 
