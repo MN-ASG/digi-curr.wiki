@@ -71,25 +71,28 @@ Dynamic IT Curriculum Renewal: Responding to Agile, DevOps, and Digital Transfor
 Dynamic IT Curriculum Renewal: Responding to Agile, DevOps, and the Digital Transformation
 
 
-
-* firm up location/URL at least - WebEx URL - require an email - 
+* what is the registration form? MailChimp, Advance-IT, or New Directions? (Firasat & Charlie settle)
+* firm up location/URL at least - WebEx URL - require an email - (WebEx URL)
 * final date confirmation 1-4 11/18
 * abstract overall - Charlie to write up
 * graphic - done
 * photos and bios and abstracts
 
 * identify publicity channels
-** direct mail
-** meetup.com - under Agile Study Group
+** direct email - Firasat to coordinate
+** meetup.com - under Agile Study Group (Charlie)
 ** Amos to promote via ACM SIGITE
 ** David will post to ISWorld (AIS)
-
 
 need location/WebEx room...
 
 Related rollout issues: 
 
-* press release
+* press release - Sharon Hansen to assist w/
+* Word template is ready 
+
+400 printed copies, Advance IT to fund - reports to deans
+copies to team & advisors
 
 Firasat: we have dynamicit.education url
 
@@ -97,5 +100,6 @@ What do we want on the website?
 Will produce the webinar from Advance-IT studio - whoever can be there in person
 Registration URL - those emails to go into MailChimp - 
 
+plan to update & re-issue for New Directions spring - have budget to print 200 additional 
 
 
