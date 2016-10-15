@@ -76,36 +76,6 @@ Dynamic IT Curriculum Renewal: Responding to Agile, DevOps, and the Digital Tran
 * final date confirmation 1-4 11/18
 * abstract overall - Charlie to write up
 
-This summer, a group of faculty from the Minnesota State System and other institutions, working under the sponsorship of Advance-IT Minnesota, developed a working paper entitled:
-
-Renewing the IT Curriculum: Responding to Agile, DevOps, and Digital Transformation
-
-The report identifies five competency areas IT, IS, and computing educators should consider in designing next-generation curricula: 
-
-●	Dynamic infrastructure and operations
-●	Continuous delivery
-●	Product management
-●	Resource and execution management
-●	Organization and culture
-
-On Friday, November 18th, Advance-IT will host a virtual conference featuring several report authors presenting on their approaches to the new digital world. Come and hear presentations on:
-
-* 10 minute video intro (faculty/alumni/notables)
-
-* Introducing the dynamicit.education community portal
-
-* Report overview 
-** Survey results 
-** Competency area overview 
-** Curricula challenges: new/added courses
-** Agile & systems analysis 
-
-* Technical session
-** Agile in the classroom
-** Github in the classroom 
-** Basic web development for incoming students
-** Virtual labs and simulations
-
 Questions and discussion will be moderated via WebEx. 
 
 * photos and bios and abstracts
@@ -133,4 +103,36 @@ Registration URL - those emails to go into MailChimp -
 
 plan to update & re-issue for New Directions spring - have budget to print 200 additional 
 
+== Followup
 
+This summer, a group of faculty from the Minnesota State System and other institutions, working under the sponsorship of Advance-IT Minnesota, developed a working paper entitled:
+
+Renewing the IT Curriculum: Responding to Agile, DevOps, and Digital Transformation
+
+The report, to be released November 1, identifies five competency areas IT, IS, and computing educators should consider in designing next-generation curricula: 
+
+●	Dynamic infrastructure and operations
+●	Continuous delivery
+●	Product management
+●	Resource and execution management
+●	Organization and culture
+
+On Friday, November 18th, Advance-IT will host a virtual conference featuring several report authors presenting on their approaches to the new digital world. Come and hear presentations on:
+
+* 10 minute video intro (faculty/alumni/notables)
+
+* Introducing the dynamicit.education community portal
+
+* Report overview 
+** Survey results 
+** Competency area overview 
+** Curricula challenges: new/added courses
+** Agile & systems analysis 
+
+* Technical session
+** Agile in the classroom
+** Github in the classroom 
+** Basic web development for incoming students
+** Virtual labs and simulations
+
+Questions and discussion will be moderated via WebEx. 
