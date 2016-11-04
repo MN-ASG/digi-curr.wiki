@@ -145,8 +145,6 @@ Questions and discussion will be moderated via WebEx.
 ** Review outline & confirm speakers
 ** Publicity status
 
-
-
 Outline:
 
 * introductory comments (Charlie & Firasat - some slides?)
@@ -154,20 +152,20 @@ Outline:
 ** overview of webinar program
 
 * 45 minutes "What faculty need to know" - Intro to the new Agile/digital/DevOps world - what’s all this you’re hearing about? (7-8 minutes ea)
-** Survey results - Amos - need to reconfirm with him
+** Survey results - Amos - need to reconfirm with him (Charlie to reconfirm)
 ** 5 major competency areas - why we chose, what they are (Charlie)
-** Firasat: Curricula challenges: changed/added 
+** Firasat: Curricula challenges: changed/added courses
 ** Agile & systems analysis - large scale/package systems (David)
-** Q&A
+** Q&A - virtual panel
 
 * Intermission 
 ** introduce web site
 
 * 45 minute technical session (labs, sims, etc)
 ** Mary L: Agile practices (standups, code reviews in class) - 10 min
-** Github (Mary) <- Charlie to follow up w/Jason Baker
-** Use of website dev / class (Pat)
-** Vagrant/Virtualbox/Calavera (Charlie)
-** Q&A
+** Use of website dev / class (Pat) (Charlie to reconfirm)
+** Github <- Charlie to follow up w/Jason Baker
+** Vagrant/Virtualbox/Calavera (Charlie if time)
+** Q&A - virtual panel
 
-Two audiences: faculty / business
+Others? Firasat to follow up w/Justin
