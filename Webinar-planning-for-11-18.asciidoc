@@ -136,3 +136,38 @@ On Friday, November 18th, Advance-IT will host a virtual conference featuring se
 ** Virtual labs and simulations
 
 Questions and discussion will be moderated via WebEx. 
+
+==============
+11/4 final prep meeting
+
+* Agenda: 
+
+** Review outline & confirm speakers
+** Publicity status
+
+
+
+Outline:
+
+* introductory comments (Charlie & Firasat - some slides?)
+** why we did this - high level
+** overview of webinar program
+
+* 45 minutes "What faculty need to know" - Intro to the new Agile/digital/DevOps world - what’s all this you’re hearing about? (7-8 minutes ea)
+** Survey results - Amos - need to reconfirm with him
+** 5 major competency areas - why we chose, what they are (Charlie)
+** Firasat: Curricula challenges: changed/added 
+** Agile & systems analysis - large scale/package systems (David)
+** Q&A
+
+* Intermission 
+** introduce web site
+
+* 45 minute technical session (labs, sims, etc)
+** Mary L: Agile practices (standups, code reviews in class) - 10 min
+** Github (Mary) <- Charlie to follow up w/Jason Baker
+** Use of website dev / class (Pat)
+** Vagrant/Virtualbox/Calavera (Charlie)
+** Q&A
+
+Two audiences: faculty / business
