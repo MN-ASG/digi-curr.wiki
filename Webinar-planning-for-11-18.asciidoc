@@ -137,7 +137,8 @@ On Friday, November 18th, Advance-IT will host a virtual conference featuring se
 
 Questions and discussion will be moderated via WebEx. 
 
-==============
+------
+
 11/4 final prep meeting
 
 * Agenda: 
@@ -147,25 +148,45 @@ Questions and discussion will be moderated via WebEx.
 
 Outline:
 
+1:00 Overview
+
 * introductory comments (Charlie & Firasat - some slides?)
-** why we did this - high level
 ** overview of webinar program
-
-* 45 minutes "What faculty need to know" - Intro to the new Agile/digital/DevOps world - what’s all this you’re hearing about? (7-8 minutes ea)
-** Survey results - Amos - need to reconfirm with him (Charlie to reconfirm)
+** why we did this - high level
 ** 5 major competency areas - why we chose, what they are (Charlie)
-** Firasat: Curricula challenges: changed/added courses
-** Agile & systems analysis - large scale/package systems (David)
-** Q&A - virtual panel
-
-* Intermission 
 ** introduce web site
 
-* 45 minute technical session (labs, sims, etc)
-** Mary L: Agile practices (standups, code reviews in class) - 10 min
-** Use of website dev / class (Pat) (Charlie to reconfirm)
-** Github <- Charlie to follow up w/Jason Baker
+1:40 Q&A 
+
+1:50 break
+
+2:00 Agile for faculty
+
+** Agile & systems analysis - large scale/package systems (David)
+** Survey results - Amos - need to reconfirm with him (Charlie to reconfirm)
+** Curricula challenges: changed/added courses (Firasat)
+2:40 Q&A - virtual panel
+
+2:50 break
+
+3:00 Technical session (labs, sims, etc)
+** Mary L: Agile practices (standups, code reviews in class) - 10-15?
+** Use of website dev / class (Pat) <- (Charlie to reconfirm) -10-15?
+** Github <- Charlie to follow up w/Jason Baker +/or Aric Aune - if neither available, then Calavera
 ** Vagrant/Virtualbox/Calavera (Charlie if time)
 ** Q&A - virtual panel
 
-Others? Firasat to follow up w/Justin
+== Publicity status
+
+* Sent out Webinar landing page & actual session link
+http://advanceitmn.org/dynamic-it-digital-transformation-education/
+* Mailchimp list created - reminder to be sent out week-of, after we sweep from download list
+* David to send out to IS World
+* Firasat to send out to MNSCU IT faculty
+* Charlie to post to Agile Study Group discussion list & other channels
+
+
+
+
+
+
